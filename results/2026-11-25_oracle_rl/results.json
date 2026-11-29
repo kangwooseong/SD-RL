@@ -1,0 +1,1532 @@
+{
+  "pooled": {
+    "prompts": 71,
+    "mean_prompt_tokens_per_second": {
+      "confidence": 70.18977345049963,
+      "fixed20": 69.09717601333968,
+      "gain_ppo": 70.56691843102752,
+      "default": 69.07740204242033,
+      "oracle_ppo": 70.35400463054697
+    },
+    "mean_prompt_latency_s": {
+      "confidence": 3.0236999544997136,
+      "fixed20": 3.042545129516339,
+      "gain_ppo": 3.0040561460437334,
+      "default": 3.0661857013613587,
+      "oracle_ppo": 2.992573752690231
+    },
+    "mean_cycles_per_prompt": {
+      "confidence": 60.436619718309856,
+      "fixed20": 64.01408450704226,
+      "gain_ppo": 60.32394366197183,
+      "default": 62.0,
+      "oracle_ppo": 60.014084507042256
+    },
+    "paired_comparisons": {
+      "fixed20_vs_default": {
+        "speedup": 1.0002862581732186,
+        "speedup_ci95": [
+          0.9935196625191747,
+          1.0073764144500308
+        ],
+        "latency_ratio": 0.9922899086527853,
+        "latency_ratio_ci95": [
+          0.9786140621219789,
+          1.0036055366613794
+        ],
+        "different_token_sequences": 11,
+        "same_output_speedup": 0.9994802805225228
+      },
+      "confidence_vs_default": {
+        "speedup": 1.0161032606205456,
+        "speedup_ci95": [
+          1.005008655344747,
+          1.028753502966333
+        ],
+        "latency_ratio": 0.9861437789489457,
+        "latency_ratio_ci95": [
+          0.9719630582716716,
+          1.0019677707222696
+        ],
+        "different_token_sequences": 8,
+        "same_output_speedup": 1.0157694355112417
+      },
+      "confidence_vs_fixed20": {
+        "speedup": 1.015812475996834,
+        "speedup_ci95": [
+          1.0051022400602074,
+          1.0271259273933646
+        ],
+        "latency_ratio": 0.9938061148760606,
+        "latency_ratio_ci95": [
+          0.9797905617395567,
+          1.010138591377086
+        ],
+        "different_token_sequences": 8,
+        "same_output_speedup": 1.0151858442619595
+      },
+      "oracle_ppo_vs_default": {
+        "speedup": 1.0184807556506348,
+        "speedup_ci95": [
+          1.006958958563884,
+          1.0318298538551294
+        ],
+        "latency_ratio": 0.9759923384162791,
+        "latency_ratio_ci95": [
+          0.9602375513586848,
+          0.990711180016014
+        ],
+        "different_token_sequences": 10,
+        "same_output_speedup": 1.0192096353345343
+      },
+      "oracle_ppo_vs_fixed20": {
+        "speedup": 1.0181892906443044,
+        "speedup_ci95": [
+          1.0084507994205716,
+          1.0285435939900844
+        ],
+        "latency_ratio": 0.9835757976631717,
+        "latency_ratio_ci95": [
+          0.9733149565810382,
+          0.9933882508553873
+        ],
+        "different_token_sequences": 7,
+        "same_output_speedup": 1.0186290106469276
+      },
+      "oracle_ppo_vs_confidence": {
+        "speedup": 1.0023398163574806,
+        "speedup_ci95": [
+          0.9959650232604371,
+          1.0086699898682718
+        ],
+        "latency_ratio": 0.98970592245333,
+        "latency_ratio_ci95": [
+          0.9773234189549129,
+          0.9982689027609777
+        ],
+        "different_token_sequences": 5,
+        "same_output_speedup": 1.0038766396652987
+      },
+      "gain_ppo_vs_default": {
+        "speedup": 1.0215630053326625,
+        "speedup_ci95": [
+          1.0107861871698378,
+          1.0340494492923549
+        ],
+        "latency_ratio": 0.9797371844470998,
+        "latency_ratio_ci95": [
+          0.9672476148273023,
+          0.9915838474401802
+        ],
+        "different_token_sequences": 9,
+        "same_output_speedup": 1.0204580540120742
+      },
+      "gain_ppo_vs_confidence": {
+        "speedup": 1.0053732183762334,
+        "speedup_ci95": [
+          1.0006467213380492,
+          1.0113490747079312
+        ],
+        "latency_ratio": 0.9935033869922354,
+        "latency_ratio_ci95": [
+          0.9870056235784143,
+          0.9983882103747642
+        ],
+        "different_token_sequences": 4,
+        "same_output_speedup": 1.0043420301784354
+      },
+      "oracle_ppo_vs_gain_ppo": {
+        "speedup": 0.9969828100019891,
+        "speedup_ci95": [
+          0.9923175024601493,
+          0.9998024776609592
+        ],
+        "latency_ratio": 0.9961777034798021,
+        "latency_ratio_ci95": [
+          0.9854905579348332,
+          1.001801749154218
+        ],
+        "different_token_sequences": 3,
+        "same_output_speedup": 0.9997159720479107
+      }
+    }
+  },
+  "datasets": {
+    "coco_caption": {
+      "measurement": {
+        "prompts": 20,
+        "mean_prompt_tokens_per_second": {
+          "confidence": 84.20866137898766,
+          "fixed20": 82.76958629591633,
+          "gain_ppo": 84.7355816629626,
+          "default": 82.69096550286066,
+          "oracle_ppo": 84.77697037384473
+        },
+        "mean_prompt_latency_s": {
+          "confidence": 2.7598149002034917,
+          "fixed20": 2.806749580896576,
+          "gain_ppo": 2.739507346544997,
+          "default": 2.802205454892828,
+          "oracle_ppo": 2.7382777433493173
+        },
+        "mean_cycles_per_prompt": {
+          "confidence": 52.45,
+          "fixed20": 57.6,
+          "gain_ppo": 52.6,
+          "default": 55.2,
+          "oracle_ppo": 52.6
+        },
+        "paired_comparisons": {
+          "fixed20_vs_default": {
+            "speedup": 1.0009507785110205,
+            "speedup_ci95": [
+              0.992637659998081,
+              1.009173595824186
+            ],
+            "latency_ratio": 1.0016216248511733,
+            "latency_ratio_ci95": [
+              0.9931404829758369,
+              1.0117896982996089
+            ],
+            "different_token_sequences": 3,
+            "same_output_speedup": 1.0027434570672105
+          },
+          "confidence_vs_default": {
+            "speedup": 1.018353829428615,
+            "speedup_ci95": [
+              1.0051255563189256,
+              1.031411022166932
+            ],
+            "latency_ratio": 0.9848724316001456,
+            "latency_ratio_ci95": [
+              0.9723834028402689,
+              0.9974865561702996
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0157733149418386
+          },
+          "confidence_vs_fixed20": {
+            "speedup": 1.0173865201878185,
+            "speedup_ci95": [
+              1.0035422510120477,
+              1.02933380839859
+            ],
+            "latency_ratio": 0.9832779236834902,
+            "latency_ratio_ci95": [
+              0.9720489692602647,
+              0.9962975931608389
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.015911994061682
+          },
+          "oracle_ppo_vs_default": {
+            "speedup": 1.0252265148713484,
+            "speedup_ci95": [
+              1.0098113065711034,
+              1.0409060189590522
+            ],
+            "latency_ratio": 0.9771866436731508,
+            "latency_ratio_ci95": [
+              0.9632285575227153,
+              0.9912479333953672
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0231941627728713
+          },
+          "oracle_ppo_vs_fixed20": {
+            "speedup": 1.0242526774357872,
+            "speedup_ci95": [
+              1.012529747290758,
+              1.036427100202913
+            ],
+            "latency_ratio": 0.9756045790428562,
+            "latency_ratio_ci95": [
+              0.9640103309614896,
+              0.986997319519905
+            ],
+            "different_token_sequences": 4,
+            "same_output_speedup": 1.0222515340400802
+          },
+          "oracle_ppo_vs_confidence": {
+            "speedup": 1.0067488187741087,
+            "speedup_ci95": [
+              0.9948969552889914,
+              1.022848067284853
+            ],
+            "latency_ratio": 0.9921961589334899,
+            "latency_ratio_ci95": [
+              0.9785513332025951,
+              1.0021602082029304
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.0058090374507818
+          },
+          "gain_ppo_vs_default": {
+            "speedup": 1.0247259921040734,
+            "speedup_ci95": [
+              1.0094653967532743,
+              1.0402874426129862
+            ],
+            "latency_ratio": 0.9776254420466006,
+            "latency_ratio_ci95": [
+              0.9637437961217165,
+              0.9917498556317724
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0226919104100254
+          },
+          "gain_ppo_vs_confidence": {
+            "speedup": 1.0062573169475229,
+            "speedup_ci95": [
+              0.9943222529530065,
+              1.0226913838237601
+            ],
+            "latency_ratio": 0.9926416972178107,
+            "latency_ratio_ci95": [
+              0.9790052598926962,
+              1.0026486607071465
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.0053499912825439
+          },
+          "oracle_ppo_vs_gain_ppo": {
+            "speedup": 1.0004884454684781,
+            "speedup_ci95": [
+              0.9998433379505669,
+              1.001137530397931
+            ],
+            "latency_ratio": 0.9995511590077573,
+            "latency_ratio_ci95": [
+              0.9989761004911515,
+              1.0001053424529984
+            ],
+            "different_token_sequences": 0,
+            "same_output_speedup": 1.0004884454684781
+          }
+        },
+        "policy_audit": {
+          "confidence": {
+            "prompts": 2,
+            "verified_cycles": 27,
+            "depth_histogram": {
+              "2": 2,
+              "3": 5,
+              "4": 9,
+              "5": 6,
+              "6": 5
+            }
+          },
+          "oracle_ppo": {
+            "prompts": 2,
+            "verified_cycles": 28,
+            "depth_histogram": {
+              "2": 2,
+              "3": 5,
+              "4": 13,
+              "5": 5,
+              "6": 3
+            }
+          },
+          "gain_ppo": {
+            "prompts": 2,
+            "verified_cycles": 28,
+            "depth_histogram": {
+              "2": 1,
+              "3": 6,
+              "4": 13,
+              "5": 5,
+              "6": 3
+            }
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "coco_caption",
+          "num_samples": 20,
+          "num_shards": 2,
+          "sample_ids_sha256": "59e6e555a448407c63c32258f5c74e9f229292c59f8eab32354f6b3e0e2ea7b5",
+          "splits_sha256": "7a01be8f8cdf1255804387ae68afb8b2ca298ec9ee8b6cfe7a0bcf27824c4fda",
+          "checkpoint_sha256": "d993636d98241d403d5187319c9de98fa29e290098822e72c45ce0209ccba2ed",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "confidence_threshold": 0.1,
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "fixed20": [
+              3,
+              20
+            ],
+            "confidence": [
+              3,
+              20
+            ],
+            "oracle_ppo": [
+              3,
+              20
+            ],
+            "gain_ppo": [
+              3,
+              20
+            ]
+          },
+          "max_depth": 6,
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 2,
+          "seed": 0,
+          "audit_prompts": 1
+        },
+        "shard_sessions": [
+          {
+            "shard": 0,
+            "sessions": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "1",
+                  "omp_num_threads": "4",
+                  "torch_num_threads": 4,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795610753.6499052,
+                "previous_prompts": 0,
+                "model_dtype": "torch.float16"
+              }
+            ]
+          },
+          {
+            "shard": 1,
+            "sessions": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "2",
+                  "omp_num_threads": "4",
+                  "torch_num_threads": 4,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795610753.6185,
+                "previous_prompts": 0,
+                "model_dtype": "torch.float16"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sqa": {
+      "measurement": {
+        "prompts": 20,
+        "mean_prompt_tokens_per_second": {
+          "fixed20": 50.68025986572606,
+          "oracle_ppo": 50.82803265663108,
+          "gain_ppo": 50.87506287374767,
+          "default": 51.57059467195627,
+          "confidence": 50.45190215779492
+        },
+        "mean_prompt_latency_s": {
+          "fixed20": 1.205736149000586,
+          "oracle_ppo": 1.208932992251357,
+          "gain_ppo": 1.208238064951729,
+          "default": 1.1991917499952252,
+          "confidence": 1.2169924533576704
+        },
+        "mean_cycles_per_prompt": {
+          "fixed20": 19.6,
+          "oracle_ppo": 18.8,
+          "gain_ppo": 18.8,
+          "default": 18.8,
+          "confidence": 18.9
+        },
+        "paired_comparisons": {
+          "fixed20_vs_default": {
+            "speedup": 0.9827356110222563,
+            "speedup_ci95": [
+              0.973669353517247,
+              0.9935268023334864
+            ],
+            "latency_ratio": 1.005457341584769,
+            "latency_ratio_ci95": [
+              0.9837095790673777,
+              1.0210324926581864
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 0.9846180634128489
+          },
+          "confidence_vs_default": {
+            "speedup": 0.9783075506249749,
+            "speedup_ci95": [
+              0.9632248295745036,
+              0.9960246942582721
+            ],
+            "latency_ratio": 1.0148439174656732,
+            "latency_ratio_ci95": [
+              0.9900785231634499,
+              1.0352840443009959
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 0.9771963147052906
+          },
+          "confidence_vs_fixed20": {
+            "speedup": 0.9954941488355395,
+            "speedup_ci95": [
+              0.9805430061726839,
+              1.0123572997548207
+            ],
+            "latency_ratio": 1.009335628169077,
+            "latency_ratio_ci95": [
+              0.992952539571378,
+              1.0239342738791948
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 0.9935809693083169
+          },
+          "oracle_ppo_vs_default": {
+            "speedup": 0.9856010577336043,
+            "speedup_ci95": [
+              0.9692714322549739,
+              1.0034732639966306
+            ],
+            "latency_ratio": 1.0081231731757416,
+            "latency_ratio_ci95": [
+              0.9838011285382683,
+              1.029018752447555
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 0.9851100955382928
+          },
+          "oracle_ppo_vs_fixed20": {
+            "speedup": 1.0029157859745892,
+            "speedup_ci95": [
+              0.9893806917983683,
+              1.0176927743926107
+            ],
+            "latency_ratio": 1.0026513622017725,
+            "latency_ratio_ci95": [
+              0.9870434358660651,
+              1.018025127068541
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0014937305388443
+          },
+          "oracle_ppo_vs_confidence": {
+            "speedup": 1.0074552292926393,
+            "speedup_ci95": [
+              1.0016060771488338,
+              1.0163706721319135
+            ],
+            "latency_ratio": 0.9933775586824081,
+            "latency_ratio_ci95": [
+              0.988238470016497,
+              0.9979348646356486
+            ],
+            "different_token_sequences": 0,
+            "same_output_speedup": 1.0074552292926393
+          },
+          "gain_ppo_vs_default": {
+            "speedup": 0.986513015747968,
+            "speedup_ci95": [
+              0.9705219816607611,
+              1.0045936732311433
+            ],
+            "latency_ratio": 1.0075436767777464,
+            "latency_ratio_ci95": [
+              0.9829717430925106,
+              1.0281706401327144
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 0.9858946060027635
+          },
+          "gain_ppo_vs_confidence": {
+            "speedup": 1.008387408558537,
+            "speedup_ci95": [
+              1.0025823005179764,
+              1.017324088065101
+            ],
+            "latency_ratio": 0.992806538461444,
+            "latency_ratio_ci95": [
+              0.9877309382535245,
+              0.9972566077358658
+            ],
+            "different_token_sequences": 0,
+            "same_output_speedup": 1.008387408558537
+          },
+          "oracle_ppo_vs_gain_ppo": {
+            "speedup": 0.9990755742703787,
+            "speedup_ci95": [
+              0.9982312168817646,
+              0.9998943725962398
+            ],
+            "latency_ratio": 1.0005751575950024,
+            "latency_ratio_ci95": [
+              0.9998339633327998,
+              1.0013974282032008
+            ],
+            "different_token_sequences": 0,
+            "same_output_speedup": 0.9990755742703787
+          }
+        },
+        "policy_audit": {
+          "confidence": {
+            "prompts": 1,
+            "verified_cycles": 3,
+            "depth_histogram": {
+              "4": 2,
+              "6": 1
+            }
+          },
+          "oracle_ppo": {
+            "prompts": 1,
+            "verified_cycles": 3,
+            "depth_histogram": {
+              "4": 2,
+              "6": 1
+            }
+          },
+          "gain_ppo": {
+            "prompts": 1,
+            "verified_cycles": 3,
+            "depth_histogram": {
+              "4": 2,
+              "6": 1
+            }
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "sqa",
+          "num_samples": 20,
+          "num_shards": 1,
+          "sample_ids_sha256": "a3cfd65b54c480f82c9d5bb235167ff37d5a4c76f759aa460f82e7355ec6aeca",
+          "splits_sha256": "7a01be8f8cdf1255804387ae68afb8b2ca298ec9ee8b6cfe7a0bcf27824c4fda",
+          "checkpoint_sha256": "d993636d98241d403d5187319c9de98fa29e290098822e72c45ce0209ccba2ed",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "confidence_threshold": 0.1,
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "fixed20": [
+              3,
+              20
+            ],
+            "confidence": [
+              3,
+              20
+            ],
+            "oracle_ppo": [
+              3,
+              20
+            ],
+            "gain_ppo": [
+              3,
+              20
+            ]
+          },
+          "max_depth": 6,
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 2,
+          "seed": 0,
+          "audit_prompts": 1
+        },
+        "shard": 0,
+        "sessions": [
+          {
+            "environment": {
+              "host": "node60",
+              "python": "3.10.12",
+              "torch": "2.7.0+cu128",
+              "cuda_visible_devices": "0",
+              "omp_num_threads": "4",
+              "torch_num_threads": 4,
+              "transformers": "4.51.3",
+              "gpu": "NVIDIA RTX A6000",
+              "cuda": "12.8",
+              "cudnn": 90701
+            },
+            "started": 1795610753.6138272,
+            "previous_prompts": 0,
+            "model_dtype": "torch.float16"
+          }
+        ]
+      }
+    },
+    "textvqa": {
+      "measurement": {
+        "prompts": 11,
+        "mean_prompt_tokens_per_second": {
+          "default": 82.43967076418545,
+          "gain_ppo": 86.32373724989709,
+          "fixed20": 84.37605019828054,
+          "confidence": 85.82998682841153,
+          "oracle_ppo": 85.95770100329445
+        },
+        "mean_prompt_latency_s": {
+          "default": 4.399559113085905,
+          "gain_ppo": 4.296147421378092,
+          "fixed20": 4.364226348359477,
+          "confidence": 4.356830291920977,
+          "oracle_ppo": 4.306267127463467
+        },
+        "mean_cycles_per_prompt": {
+          "default": 93.27272727272727,
+          "gain_ppo": 90.63636363636364,
+          "fixed20": 96.45454545454545,
+          "confidence": 91.81818181818181,
+          "oracle_ppo": 90.81818181818181
+        },
+        "paired_comparisons": {
+          "fixed20_vs_default": {
+            "speedup": 1.0234884421073684,
+            "speedup_ci95": [
+              1.008463426500749,
+              1.0415338338572813
+            ],
+            "latency_ratio": 0.9919690214818717,
+            "latency_ratio_ci95": [
+              0.9644225482075347,
+              1.0215217957095915
+            ],
+            "different_token_sequences": 4,
+            "same_output_speedup": 1.0122447799512422
+          },
+          "confidence_vs_default": {
+            "speedup": 1.041124813245845,
+            "speedup_ci95": [
+              1.0147425983064438,
+              1.0769449656558876
+            ],
+            "latency_ratio": 0.9902879311161346,
+            "latency_ratio_ci95": [
+              0.9422647365186908,
+              1.0463950128291104
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.0462365961080404
+          },
+          "confidence_vs_fixed20": {
+            "speedup": 1.0172316270637733,
+            "speedup_ci95": [
+              0.9852067388872932,
+              1.0555698512945264
+            ],
+            "latency_ratio": 0.9983052995312032,
+            "latency_ratio_ci95": [
+              0.9569760426929027,
+              1.033806502761638
+            ],
+            "different_token_sequences": 3,
+            "same_output_speedup": 1.0298999924576693
+          },
+          "oracle_ppo_vs_default": {
+            "speedup": 1.0426739967117549,
+            "speedup_ci95": [
+              1.0159573251442915,
+              1.0784184665093506
+            ],
+            "latency_ratio": 0.9787951512357334,
+            "latency_ratio_ci95": [
+              0.9405502976940717,
+              1.0171981871461595
+            ],
+            "different_token_sequences": 3,
+            "same_output_speedup": 1.0447804602267041
+          },
+          "oracle_ppo_vs_fixed20": {
+            "speedup": 1.0187452577040177,
+            "speedup_ci95": [
+              0.9896314763162379,
+              1.0560012645788706
+            ],
+            "latency_ratio": 0.9867194741359379,
+            "latency_ratio_ci95": [
+              0.9545925408790273,
+              1.0121213999231595
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0262302209024015
+          },
+          "oracle_ppo_vs_confidence": {
+            "speedup": 1.0014879901489235,
+            "speedup_ci95": [
+              0.9945828730638796,
+              1.0091690764235284
+            ],
+            "latency_ratio": 0.988394506769917,
+            "latency_ratio_ci95": [
+              0.9683839998725974,
+              1.0021623040336711
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.0007803716436825
+          },
+          "gain_ppo_vs_default": {
+            "speedup": 1.0471140465471025,
+            "speedup_ci95": [
+              1.0203821489379803,
+              1.0817009694568778
+            ],
+            "latency_ratio": 0.9764949875544964,
+            "latency_ratio_ci95": [
+              0.9388069826701521,
+              1.015654850697175
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.0497376195849961
+          },
+          "gain_ppo_vs_confidence": {
+            "speedup": 1.0057526563818848,
+            "speedup_ci95": [
+              1.0013458210027635,
+              1.011752371844481
+            ],
+            "latency_ratio": 0.9860717846514676,
+            "latency_ratio_ci95": [
+              0.9667950604607433,
+              0.9988427093725115
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0032606514179208
+          },
+          "oracle_ppo_vs_gain_ppo": {
+            "speedup": 0.9957597266028576,
+            "speedup_ci95": [
+              0.991228585617801,
+              0.9990478892874279
+            ],
+            "latency_ratio": 1.002355530453871,
+            "latency_ratio_ci95": [
+              1.0008928392175214,
+              1.0042861228467301
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 0.9976649742342372
+          }
+        },
+        "policy_audit": {
+          "confidence": {
+            "prompts": 1,
+            "verified_cycles": 17,
+            "depth_histogram": {
+              "2": 5,
+              "3": 4,
+              "4": 3,
+              "5": 1,
+              "6": 4
+            }
+          },
+          "oracle_ppo": {
+            "prompts": 1,
+            "verified_cycles": 17,
+            "depth_histogram": {
+              "2": 5,
+              "3": 4,
+              "4": 3,
+              "5": 1,
+              "6": 4
+            }
+          },
+          "gain_ppo": {
+            "prompts": 1,
+            "verified_cycles": 17,
+            "depth_histogram": {
+              "2": 6,
+              "3": 3,
+              "4": 3,
+              "5": 1,
+              "6": 4
+            }
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "textvqa",
+          "num_samples": 11,
+          "num_shards": 1,
+          "sample_ids_sha256": "9595707327ac6305cd7320d4e06925f9a69ba3dce6ec2e096b5fee1a2faa95bd",
+          "splits_sha256": "7a01be8f8cdf1255804387ae68afb8b2ca298ec9ee8b6cfe7a0bcf27824c4fda",
+          "checkpoint_sha256": "d993636d98241d403d5187319c9de98fa29e290098822e72c45ce0209ccba2ed",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "confidence_threshold": 0.1,
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "fixed20": [
+              3,
+              20
+            ],
+            "confidence": [
+              3,
+              20
+            ],
+            "oracle_ppo": [
+              3,
+              20
+            ],
+            "gain_ppo": [
+              3,
+              20
+            ]
+          },
+          "max_depth": 6,
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 2,
+          "seed": 0,
+          "audit_prompts": 1
+        },
+        "shard": 0,
+        "sessions": [
+          {
+            "environment": {
+              "host": "node60",
+              "python": "3.10.12",
+              "torch": "2.7.0+cu128",
+              "cuda_visible_devices": "3",
+              "omp_num_threads": "4",
+              "torch_num_threads": 4,
+              "transformers": "4.51.3",
+              "gpu": "NVIDIA RTX A6000",
+              "cuda": "12.8",
+              "cudnn": 90701
+            },
+            "started": 1795610753.6028242,
+            "previous_prompts": 0,
+            "model_dtype": "torch.float16"
+          }
+        ]
+      }
+    },
+    "docvqa": {
+      "measurement": {
+        "prompts": 20,
+        "mean_prompt_tokens_per_second": {
+          "default": 65.62139815547314,
+          "oracle_ppo": 66.87497785615402,
+          "gain_ppo": 67.42386040599402,
+          "confidence": 67.30663945686481,
+          "fixed20": 65.43830107665922
+        },
+        "mean_prompt_latency_s": {
+          "default": 4.463804522747523,
+          "oracle_ppo": 4.307979166344739,
+          "gain_ppo": 4.3537728252005765,
+          "confidence": 4.361070824356284,
+          "fixed20": 4.38822498828813
+        },
+        "mean_cycles_per_prompt": {
+          "default": 94.8,
+          "oracle_ppo": 91.7,
+          "gain_ppo": 92.9,
+          "confidence": 92.7,
+          "fixed20": 97.0
+        },
+        "paired_comparisons": {
+          "fixed20_vs_default": {
+            "speedup": 0.9972097961341798,
+            "speedup_ci95": [
+              0.980805204414339,
+              1.0108431043648562
+            ],
+            "latency_ratio": 0.9830683592719528,
+            "latency_ratio_ci95": [
+              0.9537323322071043,
+              1.0025801759931874
+            ],
+            "different_token_sequences": 3,
+            "same_output_speedup": 1.0015263977422657
+          },
+          "confidence_vs_default": {
+            "speedup": 1.0256812769730832,
+            "speedup_ci95": [
+              1.0070307265945844,
+              1.0522506406268175
+            ],
+            "latency_ratio": 0.9769851708631709,
+            "latency_ratio_ci95": [
+              0.9567806810968782,
+              0.9922830750392674
+            ],
+            "different_token_sequences": 3,
+            "same_output_speedup": 1.0263838955960132
+          },
+          "confidence_vs_fixed20": {
+            "speedup": 1.0285511443522486,
+            "speedup_ci95": [
+              1.0048990639525255,
+              1.0561214042395937
+            ],
+            "latency_ratio": 0.9938120392631832,
+            "latency_ratio_ci95": [
+              0.9675680497227769,
+              1.025145636615932
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.023588225109056
+          },
+          "oracle_ppo_vs_default": {
+            "speedup": 1.0191032153522672,
+            "speedup_ci95": [
+              0.9956936343440601,
+              1.0480066806048316
+            ],
+            "latency_ratio": 0.9650913574712561,
+            "latency_ratio_ci95": [
+              0.9318835899529774,
+              0.9893610134391272
+            ],
+            "different_token_sequences": 4,
+            "same_output_speedup": 1.026422589660329
+          },
+          "oracle_ppo_vs_fixed20": {
+            "speedup": 1.0219546772434047,
+            "speedup_ci95": [
+              1.0038079628414134,
+              1.0455526584771
+            ],
+            "latency_ratio": 0.9817133756456059,
+            "latency_ratio_ci95": [
+              0.9626682762059878,
+              0.9967862985720979
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0228028235362423
+          },
+          "oracle_ppo_vs_confidence": {
+            "speedup": 0.9935866416122672,
+            "speedup_ci95": [
+              0.977657934672256,
+              1.0022268197656605
+            ],
+            "latency_ratio": 0.9878260041742428,
+            "latency_ratio_ci95": [
+              0.9611321632404941,
+              1.0013104381220295
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0005986621490386
+          },
+          "gain_ppo_vs_default": {
+            "speedup": 1.0274675990025448,
+            "speedup_ci95": [
+              1.00889574107668,
+              1.053999467454404
+            ],
+            "latency_ratio": 0.9753502428284604,
+            "latency_ratio_ci95": [
+              0.9553385945828796,
+              0.9903606097918395
+            ],
+            "different_token_sequences": 4,
+            "same_output_speedup": 1.0257770284106438
+          },
+          "gain_ppo_vs_confidence": {
+            "speedup": 1.0017415956297198,
+            "speedup_ci95": [
+              0.9974899144107422,
+              1.0052883126282257
+            ],
+            "latency_ratio": 0.9983265579832025,
+            "latency_ratio_ci95": [
+              0.994884788613855,
+              1.0022861699756627
+            ],
+            "different_token_sequences": 1,
+            "same_output_speedup": 1.0006299295219085
+          },
+          "oracle_ppo_vs_gain_ppo": {
+            "speedup": 0.9918592239225862,
+            "speedup_ci95": [
+              0.9754600731185745,
+              1.0012813418149682
+            ],
+            "latency_ratio": 0.9894818446679685,
+            "latency_ratio_ci95": [
+              0.9631958424629283,
+              1.0030138902954595
+            ],
+            "different_token_sequences": 2,
+            "same_output_speedup": 1.0006549080046365
+          }
+        },
+        "policy_audit": {
+          "confidence": {
+            "prompts": 2,
+            "verified_cycles": 23,
+            "depth_histogram": {
+              "1": 2,
+              "2": 6,
+              "3": 4,
+              "4": 5,
+              "5": 3,
+              "6": 3
+            }
+          },
+          "oracle_ppo": {
+            "prompts": 2,
+            "verified_cycles": 23,
+            "depth_histogram": {
+              "1": 3,
+              "2": 7,
+              "3": 3,
+              "4": 4,
+              "5": 4,
+              "6": 2
+            }
+          },
+          "gain_ppo": {
+            "prompts": 2,
+            "verified_cycles": 23,
+            "depth_histogram": {
+              "1": 3,
+              "2": 7,
+              "3": 3,
+              "4": 4,
+              "5": 4,
+              "6": 2
+            }
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "docvqa",
+          "num_samples": 20,
+          "num_shards": 2,
+          "sample_ids_sha256": "6950e0a827fb926549f330ef0600de88ab6320617c68759c4ebae7cbf5199cc3",
+          "splits_sha256": "7a01be8f8cdf1255804387ae68afb8b2ca298ec9ee8b6cfe7a0bcf27824c4fda",
+          "checkpoint_sha256": "d993636d98241d403d5187319c9de98fa29e290098822e72c45ce0209ccba2ed",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "confidence_threshold": 0.1,
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "fixed20": [
+              3,
+              20
+            ],
+            "confidence": [
+              3,
+              20
+            ],
+            "oracle_ppo": [
+              3,
+              20
+            ],
+            "gain_ppo": [
+              3,
+              20
+            ]
+          },
+          "max_depth": 6,
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 2,
+          "seed": 0,
+          "audit_prompts": 1
+        },
+        "shard_sessions": [
+          {
+            "shard": 0,
+            "sessions": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "4",
+                  "omp_num_threads": "4",
+                  "torch_num_threads": 4,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795610752.1224632,
+                "previous_prompts": 0,
+                "model_dtype": "torch.float16"
+              }
+            ]
+          },
+          {
+            "shard": 1,
+            "sessions": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "5",
+                  "omp_num_threads": "4",
+                  "torch_num_threads": 4,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795610753.6175117,
+                "previous_prompts": 0,
+                "model_dtype": "torch.float16"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "training": {
+    "protocol": {
+      "version": 1,
+      "candidate_budget": 20,
+      "max_depth": 6,
+      "policies": {
+        "oracle": {
+          "weights": [
+            -0.24000002443790436,
+            12.19758129119873,
+            -0.06049247458577156,
+            -0.32345446944236755,
+            -0.017000645399093628
+          ],
+          "bias": 6.890171051025391
+        },
+        "gain": {
+          "weights": [
+            -0.14319869875907898,
+            12.125666618347168,
+            -0.08832183480262756,
+            -0.12304142117500305,
+            -0.09405770152807236
+          ],
+          "bias": 6.817850589752197
+        }
+      },
+      "confidence_threshold": 0.1,
+      "splits_sha256": "7a01be8f8cdf1255804387ae68afb8b2ca298ec9ee8b6cfe7a0bcf27824c4fda"
+    },
+    "selected": {
+      "oracle": {
+        "policy": {
+          "weights": [
+            -0.24000002443790436,
+            12.19758129119873,
+            -0.06049247458577156,
+            -0.32345446944236755,
+            -0.017000645399093628
+          ],
+          "bias": 6.890171051025391
+        },
+        "seed": 1,
+        "update": 20,
+        "cycles": 7301,
+        "validation_vs_fixed20": 1.0356250256849666
+      },
+      "gain": {
+        "policy": {
+          "weights": [
+            -0.14319869875907898,
+            12.125666618347168,
+            -0.08832183480262756,
+            -0.12304142117500305,
+            -0.09405770152807236
+          ],
+          "bias": 6.817850589752197
+        },
+        "seed": 2,
+        "update": 8,
+        "cycles": 2674,
+        "validation_vs_fixed20": 1.0362992728121718
+      }
+    },
+    "test": {
+      "coco_caption": {
+        "prompts": 20,
+        "arms": {
+          "default": {
+            "mean_prompt_tok_s": 81.78418690965546,
+            "mean_wall_s": 2.8523120863009144,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0
+          },
+          "fixed20": {
+            "mean_prompt_tok_s": 82.92388155737261,
+            "mean_wall_s": 2.81259226307935,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0139353913119675
+          },
+          "confidence": {
+            "mean_prompt_tok_s": 85.96682334615693,
+            "mean_wall_s": 2.719784967619483,
+            "mean_prompt_depth": 4.090183501995112,
+            "speedup_vs_default": 1.0511423613115076
+          },
+          "clairvoyant": {
+            "mean_prompt_tok_s": 93.58922909280486,
+            "mean_wall_s": 2.494134076577592,
+            "mean_prompt_depth": 2.773846054732526,
+            "speedup_vs_default": 1.1443438228002447
+          },
+          "oracle": {
+            "mean_prompt_tok_s": 86.01036619616022,
+            "mean_wall_s": 2.715605413222053,
+            "mean_prompt_depth": 3.9591409394404677,
+            "speedup_vs_default": 1.0516747729139044
+          },
+          "gain": {
+            "mean_prompt_tok_s": 86.02190399633443,
+            "mean_wall_s": 2.715198083359226,
+            "mean_prompt_depth": 3.954308525438699,
+            "speedup_vs_default": 1.051815849087798
+          }
+        }
+      },
+      "sqa": {
+        "prompts": 20,
+        "arms": {
+          "default": {
+            "mean_prompt_tok_s": 52.22228998056708,
+            "mean_wall_s": 1.1906211625070626,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0
+          },
+          "fixed20": {
+            "mean_prompt_tok_s": 52.182384032302664,
+            "mean_wall_s": 1.1927273339250266,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 0.9992358445353647
+          },
+          "confidence": {
+            "mean_prompt_tok_s": 52.20938891824712,
+            "mean_wall_s": 1.1916171137644642,
+            "mean_prompt_depth": 4.092554122386747,
+            "speedup_vs_default": 0.9997529587016433
+          },
+          "clairvoyant": {
+            "mean_prompt_tok_s": 57.09072571994077,
+            "mean_wall_s": 1.0913410138669417,
+            "mean_prompt_depth": 2.285217868276958,
+            "speedup_vs_default": 1.0932252442622743
+          },
+          "oracle": {
+            "mean_prompt_tok_s": 52.62741092063105,
+            "mean_wall_s": 1.1832620855234093,
+            "mean_prompt_depth": 3.957462899041846,
+            "speedup_vs_default": 1.0077576249569813
+          },
+          "gain": {
+            "mean_prompt_tok_s": 52.620608323127534,
+            "mean_wall_s": 1.1833432508658515,
+            "mean_prompt_depth": 3.9602406768196246,
+            "speedup_vs_default": 1.0076273626206103
+          }
+        }
+      },
+      "textvqa": {
+        "prompts": 11,
+        "arms": {
+          "default": {
+            "mean_prompt_tok_s": 83.30909341076502,
+            "mean_wall_s": 4.430019792168728,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0
+          },
+          "fixed20": {
+            "mean_prompt_tok_s": 85.15713373468067,
+            "mean_wall_s": 4.334362640556474,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0221829364389272
+          },
+          "confidence": {
+            "mean_prompt_tok_s": 88.1618175016042,
+            "mean_wall_s": 4.207099031037173,
+            "mean_prompt_depth": 3.79298149884449,
+            "speedup_vs_default": 1.0582496326891024
+          },
+          "clairvoyant": {
+            "mean_prompt_tok_s": 96.5069374872845,
+            "mean_wall_s": 3.829027813346055,
+            "mean_prompt_depth": 2.45954746773693,
+            "speedup_vs_default": 1.1584202100417298
+          },
+          "oracle": {
+            "mean_prompt_tok_s": 88.3621686302581,
+            "mean_wall_s": 4.197396799302959,
+            "mean_prompt_depth": 3.6942046807546194,
+            "speedup_vs_default": 1.0606545457718322
+          },
+          "gain": {
+            "mean_prompt_tok_s": 88.36383147885611,
+            "mean_wall_s": 4.197398141017721,
+            "mean_prompt_depth": 3.692533003312642,
+            "speedup_vs_default": 1.0606745057609515
+          }
+        }
+      },
+      "docvqa": {
+        "prompts": 20,
+        "arms": {
+          "default": {
+            "mean_prompt_tok_s": 65.57134438574678,
+            "mean_wall_s": 4.565421320753731,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0
+          },
+          "fixed20": {
+            "mean_prompt_tok_s": 66.79125894671444,
+            "mean_wall_s": 4.478041654964209,
+            "mean_prompt_depth": 3.0,
+            "speedup_vs_default": 1.0186043853819906
+          },
+          "confidence": {
+            "mean_prompt_tok_s": 69.17140010464439,
+            "mean_wall_s": 4.337674649922093,
+            "mean_prompt_depth": 3.702194044481417,
+            "speedup_vs_default": 1.0549028810164238
+          },
+          "clairvoyant": {
+            "mean_prompt_tok_s": 76.02606297148195,
+            "mean_wall_s": 3.941347242394369,
+            "mean_prompt_depth": 2.1744526204535775,
+            "speedup_vs_default": 1.1594403574255174
+          },
+          "oracle": {
+            "mean_prompt_tok_s": 69.16272572428342,
+            "mean_wall_s": 4.337735890329455,
+            "mean_prompt_depth": 3.5796426791644813,
+            "speedup_vs_default": 1.0547705918214678
+          },
+          "gain": {
+            "mean_prompt_tok_s": 69.15184051236777,
+            "mean_wall_s": 4.338349973038511,
+            "mean_prompt_depth": 3.5735114954526024,
+            "speedup_vs_default": 1.0546045861978586
+          }
+        }
+      }
+    },
+    "training_setup": {
+      "updates": 20,
+      "rollout_decisions": 1024,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "lr": 0.005,
+      "gamma": 1.0,
+      "gae_lambda": 0.9,
+      "confidence_initialization": 0.1,
+      "oracle_reward_scale": 100.0,
+      "gain_reward_scale": 0.25,
+      "gain_reference": "fixed20 training decode rate, EMA 0.5 per rollout",
+      "gain_credited_tokens": "committed tokens up to the common generation cap",
+      "cost_fit_split": "train",
+      "terminal_unused_tree": "same budget as last verified tree"
+    },
+    "random_initialization_selected": {
+      "oracle": {
+        "policy": {
+          "weights": [
+            0.23478180170059204,
+            -0.5933151841163635,
+            0.20873156189918518,
+            -0.2553254961967468,
+            0.5948302745819092
+          ],
+          "bias": 0.19065244495868683
+        },
+        "seed": 0,
+        "update": 4,
+        "cycles": 2098,
+        "validation_vs_fixed20": 0.9680094228581049
+      },
+      "gain": {
+        "policy": {
+          "weights": [
+            0.10728529840707779,
+            0.6045399904251099,
+            0.8829082250595093,
+            -0.43833842873573303,
+            0.8350352048873901
+          ],
+          "bias": 0.4659613370895386
+        },
+        "seed": 1,
+        "update": 20,
+        "cycles": 8668,
+        "validation_vs_fixed20": 0.9697548126735254
+      }
+    }
+  },
+  "depth_audit": {
+    "confidence": {
+      "2": 13,
+      "3": 13,
+      "4": 19,
+      "5": 10,
+      "6": 13,
+      "1": 2
+    },
+    "gain_ppo": {
+      "2": 14,
+      "3": 12,
+      "4": 22,
+      "5": 10,
+      "6": 10,
+      "1": 3
+    },
+    "oracle_ppo": {
+      "2": 14,
+      "3": 12,
+      "4": 22,
+      "5": 10,
+      "6": 10,
+      "1": 3
+    }
+  },
+  "evaluation_gpus": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ]
+}
