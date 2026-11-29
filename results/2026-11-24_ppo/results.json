@@ -1,0 +1,1788 @@
+{
+  "checkpoint": {
+    "path": "rl_ckpt/ppo_20261124/seed_2/policy_best.pt",
+    "sha256": "f652a7076cfd5aec8081ab08962a6f5cf017f4e6219f2bc526279a310417f751"
+  },
+  "training": {
+    "selected": {
+      "seed_directory": "seed_2",
+      "checkpoint": "policy_best.pt"
+    },
+    "seeds": {
+      "seed_0": {
+        "args": {
+          "base_model_path": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model_path": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "num_q": 2,
+          "top_k": 8,
+          "depth": 3,
+          "total_token": 30,
+          "temperature": 0.0,
+          "max_new_token": 256,
+          "dataset": "scienceqa",
+          "train_num": 1200,
+          "val_dataset": null,
+          "val_num": 20,
+          "val_every": 2,
+          "llava_pretrain_dir": null,
+          "llava_pretrain_skip": 68000,
+          "textvqa_dir": null,
+          "scienceqa_dir": "vispec/data/scienceqa",
+          "train": "both",
+          "depth_mode": null,
+          "size_mode": null,
+          "resume": null,
+          "max_depth": 6,
+          "min_depth": 1,
+          "size_choices": "10,20,30,40,50,60",
+          "no_visual": false,
+          "reward_mode": "gain",
+          "time_source": "measured",
+          "gamma": 0.97,
+          "gae_lambda": 0.9,
+          "rate_init": null,
+          "rate_ema": 0.5,
+          "calib_prompts": 16,
+          "skip_calib": false,
+          "total_cycles": 8000,
+          "rollout": 1024,
+          "lr": 0.0003,
+          "epochs": 4,
+          "minibatch": 256,
+          "ent_coef": 0.01,
+          "save_dir": "rl_ckpt/ppo_20261124/seed_0",
+          "save_every": 2,
+          "seed": 0,
+          "model": "llava-hf/llava-v1.6-vicuna-7b-hf"
+        },
+        "number_of_updates": 8,
+        "last_cycles": 8310,
+        "best_validation": {
+          "update": 8,
+          "cycles": 8310,
+          "val_tokens_per_sec": 90.12541967732498,
+          "val_speedup_vs_vispec": 0.8849784552676692,
+          "val_mean_depth": 4.496828752642706,
+          "val_mean_size": 19.0
+        },
+        "last_validation": {
+          "update": 8,
+          "cycles": 8310,
+          "val_tokens_per_sec": 90.12541967732498,
+          "val_speedup_vs_vispec": 0.8849784552676692,
+          "val_mean_depth": 4.496828752642706,
+          "val_mean_size": 19.0
+        },
+        "baseline_validation_toks_per_second": 101.83911160872927
+      },
+      "seed_1": {
+        "args": {
+          "base_model_path": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model_path": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "num_q": 2,
+          "top_k": 8,
+          "depth": 3,
+          "total_token": 30,
+          "temperature": 0.0,
+          "max_new_token": 256,
+          "dataset": "scienceqa",
+          "train_num": 1200,
+          "val_dataset": null,
+          "val_num": 20,
+          "val_every": 2,
+          "llava_pretrain_dir": null,
+          "llava_pretrain_skip": 68000,
+          "textvqa_dir": null,
+          "scienceqa_dir": "vispec/data/scienceqa",
+          "train": "both",
+          "depth_mode": null,
+          "size_mode": null,
+          "resume": null,
+          "max_depth": 6,
+          "min_depth": 1,
+          "size_choices": "10,20,30,40,50,60",
+          "no_visual": false,
+          "reward_mode": "gain",
+          "time_source": "measured",
+          "gamma": 0.97,
+          "gae_lambda": 0.9,
+          "rate_init": null,
+          "rate_ema": 0.5,
+          "calib_prompts": 16,
+          "skip_calib": false,
+          "total_cycles": 8000,
+          "rollout": 1024,
+          "lr": 0.0003,
+          "epochs": 4,
+          "minibatch": 256,
+          "ent_coef": 0.01,
+          "save_dir": "rl_ckpt/ppo_20261124/seed_1",
+          "save_every": 2,
+          "seed": 1,
+          "model": "llava-hf/llava-v1.6-vicuna-7b-hf"
+        },
+        "number_of_updates": 8,
+        "last_cycles": 8323,
+        "best_validation": {
+          "update": 6,
+          "cycles": 6262,
+          "val_tokens_per_sec": 94.86479316667253,
+          "val_speedup_vs_vispec": 0.9277479297218486,
+          "val_mean_depth": 3.9468085106382977,
+          "val_mean_size": 19.0
+        },
+        "last_validation": {
+          "update": 8,
+          "cycles": 8323,
+          "val_tokens_per_sec": 94.1929846327503,
+          "val_speedup_vs_vispec": 0.921177852924013,
+          "val_mean_depth": 3.9957627118644066,
+          "val_mean_size": 19.0
+        },
+        "baseline_validation_toks_per_second": 102.25276729543798
+      },
+      "seed_2": {
+        "args": {
+          "base_model_path": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model_path": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "num_q": 2,
+          "top_k": 8,
+          "depth": 3,
+          "total_token": 30,
+          "temperature": 0.0,
+          "max_new_token": 256,
+          "dataset": "scienceqa",
+          "train_num": 1200,
+          "val_dataset": null,
+          "val_num": 20,
+          "val_every": 2,
+          "llava_pretrain_dir": null,
+          "llava_pretrain_skip": 68000,
+          "textvqa_dir": null,
+          "scienceqa_dir": "vispec/data/scienceqa",
+          "train": "both",
+          "depth_mode": null,
+          "size_mode": null,
+          "resume": null,
+          "max_depth": 6,
+          "min_depth": 1,
+          "size_choices": "10,20,30,40,50,60",
+          "no_visual": false,
+          "reward_mode": "gain",
+          "time_source": "measured",
+          "gamma": 0.97,
+          "gae_lambda": 0.9,
+          "rate_init": null,
+          "rate_ema": 0.5,
+          "calib_prompts": 16,
+          "skip_calib": false,
+          "total_cycles": 8000,
+          "rollout": 1024,
+          "lr": 0.0003,
+          "epochs": 4,
+          "minibatch": 256,
+          "ent_coef": 0.01,
+          "save_dir": "rl_ckpt/ppo_20261124/seed_2",
+          "save_every": 2,
+          "seed": 2,
+          "model": "llava-hf/llava-v1.6-vicuna-7b-hf"
+        },
+        "number_of_updates": 8,
+        "last_cycles": 8292,
+        "best_validation": {
+          "update": 6,
+          "cycles": 6223,
+          "val_tokens_per_sec": 95.48652254766066,
+          "val_speedup_vs_vispec": 0.9358857661542473,
+          "val_mean_depth": 2.922268907563025,
+          "val_mean_size": 26.16386554621849
+        },
+        "last_validation": {
+          "update": 8,
+          "cycles": 8292,
+          "val_tokens_per_sec": 95.47011601559444,
+          "val_speedup_vs_vispec": 0.9357249618917918,
+          "val_mean_depth": 3.411764705882353,
+          "val_mean_size": 26.363834422657952
+        },
+        "baseline_validation_toks_per_second": 102.02796751577384
+      },
+      "seed_3": {
+        "args": {
+          "base_model_path": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model_path": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "num_q": 2,
+          "top_k": 8,
+          "depth": 3,
+          "total_token": 30,
+          "temperature": 0.0,
+          "max_new_token": 256,
+          "dataset": "scienceqa",
+          "train_num": 1200,
+          "val_dataset": null,
+          "val_num": 20,
+          "val_every": 2,
+          "llava_pretrain_dir": null,
+          "llava_pretrain_skip": 68000,
+          "textvqa_dir": null,
+          "scienceqa_dir": "vispec/data/scienceqa",
+          "train": "both",
+          "depth_mode": null,
+          "size_mode": null,
+          "resume": null,
+          "max_depth": 6,
+          "min_depth": 1,
+          "size_choices": "10,20,30,40,50,60",
+          "no_visual": false,
+          "reward_mode": "gain",
+          "time_source": "measured",
+          "gamma": 0.97,
+          "gae_lambda": 0.9,
+          "rate_init": null,
+          "rate_ema": 0.5,
+          "calib_prompts": 16,
+          "skip_calib": false,
+          "total_cycles": 8000,
+          "rollout": 1024,
+          "lr": 0.0003,
+          "epochs": 4,
+          "minibatch": 256,
+          "ent_coef": 0.01,
+          "save_dir": "rl_ckpt/ppo_20261124/seed_3",
+          "save_every": 2,
+          "seed": 3,
+          "model": "llava-hf/llava-v1.6-vicuna-7b-hf"
+        },
+        "number_of_updates": 8,
+        "last_cycles": 8259,
+        "best_validation": {
+          "update": 6,
+          "cycles": 6187,
+          "val_tokens_per_sec": 92.58854362939617,
+          "val_speedup_vs_vispec": 0.913543685567086,
+          "val_mean_depth": 4.6247191011235955,
+          "val_mean_size": 27.831460674157302
+        },
+        "last_validation": {
+          "update": 8,
+          "cycles": 8259,
+          "val_tokens_per_sec": 91.40716212732141,
+          "val_speedup_vs_vispec": 0.90188734484543,
+          "val_mean_depth": 4.735229759299781,
+          "val_mean_size": 23.551422319474835
+        },
+        "baseline_validation_toks_per_second": 101.35097542918427
+      }
+    }
+  },
+  "datasets": {
+    "coco_caption": {
+      "measurement": {
+        "prompts": 100,
+        "mean_prompt_tokens_per_second": {
+          "default_aa": 83.9510808202143,
+          "ppo": 79.45187501595778,
+          "default": 83.94514531487566,
+          "tuned": 86.08360184187501
+        },
+        "mean_prompt_latency_s": {
+          "default_aa": 2.7790243251458744,
+          "ppo": 2.930993830531952,
+          "default": 2.7792063757311554,
+          "tuned": 2.744306023271638
+        },
+        "paired_comparisons": {
+          "ppo_vs_default": {
+            "speedup": 0.9464737325539939,
+            "speedup_ci95": [
+              0.9393334451215819,
+              0.9535601879395406
+            ],
+            "different_token_sequences": 15,
+            "different_token_counts": 14
+          },
+          "ppo_vs_tuned": {
+            "speedup": 0.9229617873320531,
+            "speedup_ci95": [
+              0.9161809560505444,
+              0.9297796545538471
+            ],
+            "different_token_sequences": 20,
+            "different_token_counts": 19
+          },
+          "tuned_vs_default": {
+            "speedup": 1.0254744514287046,
+            "speedup_ci95": [
+              1.0188525892036628,
+              1.0320574387410817
+            ],
+            "different_token_sequences": 19,
+            "different_token_counts": 17
+          },
+          "default_aa_vs_default": {
+            "speedup": 1.0000707069517407,
+            "speedup_ci95": [
+              0.9999027972806241,
+              1.000240458575799
+            ],
+            "different_token_sequences": 0,
+            "different_token_counts": 0
+          }
+        },
+        "policy_audit": {
+          "prompts": 10,
+          "verified_cycles_excluding_first": 163,
+          "depth_histogram": {
+            "1": 63,
+            "2": 40,
+            "3": 32,
+            "4": 20,
+            "5": 5,
+            "6": 3
+          },
+          "candidate_budget_histogram": {
+            "10": 16,
+            "20": 71,
+            "30": 76
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "coco_caption",
+          "num_samples": 100,
+          "num_shards": 5,
+          "sample_ids_sha256": "3e0888a917439bd41ffeb672814450c82b497f84600e30e9396d8ecb9e2fd9a5",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "checkpoint_sha256": "f652a7076cfd5aec8081ab08962a6f5cf017f4e6219f2bc526279a310417f751",
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "default_aa": [
+              3,
+              30
+            ],
+            "ppo": [
+              3,
+              30
+            ],
+            "tuned": [
+              5,
+              30
+            ]
+          },
+          "tuned_budget": [
+            5,
+            30
+          ],
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 3,
+          "seed": 0
+        },
+        "checkpoint": {
+          "path": "rl_ckpt/ppo_20261124/seed_2/policy_best.pt",
+          "trained": {
+            "depth": true,
+            "size": true
+          },
+          "depth_mode": "policy",
+          "size_mode": "policy",
+          "min_depth": 1,
+          "max_depth": 6,
+          "size_choices": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "use_visual": true
+        },
+        "shard_sessions": [
+          {
+            "shard": 0,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "0",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493900.6119184,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 1,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "1",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493897.939764,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 2,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "2",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493893.5981085,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 3,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "3",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493898.3098898,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 4,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "4",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493900.366949,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          }
+        ]
+      },
+      "historical_outputs": {
+        "matched_prompt_ids": 100,
+        "comparison_token_limit": 513,
+        "different_from_historical_target": {
+          "default": 21,
+          "ppo": 21
+        },
+        "historical_default_vs_historical_target_different": 23
+      },
+      "matching_output_throughput": {
+        "default": {
+          "prompts": 85,
+          "speedup": 0.9466174296057912,
+          "speedup_ci95": [
+            0.939845471988163,
+            0.9532383545764177
+          ]
+        },
+        "tuned": {
+          "prompts": 80,
+          "speedup": 0.9233663622720255,
+          "speedup_ci95": [
+            0.9160017065177947,
+            0.9301364550009747
+          ]
+        }
+      },
+      "paired_latency_change": {
+        "default": {
+          "pct_change": 5.4615395289191015,
+          "pct_change_ci95": [
+            4.546078105356699,
+            6.301518557769392
+          ]
+        },
+        "tuned": {
+          "pct_change": 6.802732846745463,
+          "pct_change_ci95": [
+            4.6064409169007,
+            8.37976616733287
+          ]
+        }
+      }
+    },
+    "sqa": {
+      "measurement": {
+        "prompts": 100,
+        "mean_prompt_tokens_per_second": {
+          "default_aa": 52.71263852272653,
+          "default": 52.70988489121694,
+          "ppo": 50.71447297716182
+        },
+        "mean_prompt_latency_s": {
+          "default_aa": 1.1998095184494741,
+          "default": 1.1998955546482466,
+          "ppo": 1.2330827664688695
+        },
+        "paired_comparisons": {
+          "ppo_vs_default": {
+            "speedup": 0.9621434970276778,
+            "speedup_ci95": [
+              0.9535803848971851,
+              0.9701506502452663
+            ],
+            "different_token_sequences": 6,
+            "different_token_counts": 6
+          },
+          "ppo_vs_tuned": {
+            "speedup": 0.9621434970276778,
+            "speedup_ci95": [
+              0.9535803848971851,
+              0.9701506502452663
+            ],
+            "different_token_sequences": 6,
+            "different_token_counts": 6
+          },
+          "tuned_vs_default": {
+            "speedup": 1.0,
+            "speedup_ci95": [
+              1.0,
+              1.0
+            ],
+            "different_token_sequences": 0,
+            "different_token_counts": 0
+          },
+          "default_aa_vs_default": {
+            "speedup": 1.00005224127344,
+            "speedup_ci95": [
+              0.9994962003195778,
+              1.000550123766828
+            ],
+            "different_token_sequences": 0,
+            "different_token_counts": 0
+          }
+        },
+        "policy_audit": {
+          "prompts": 10,
+          "verified_cycles_excluding_first": 88,
+          "depth_histogram": {
+            "1": 33,
+            "2": 12,
+            "3": 6,
+            "4": 7,
+            "5": 3,
+            "6": 27
+          },
+          "candidate_budget_histogram": {
+            "10": 7,
+            "20": 27,
+            "30": 54
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "sqa",
+          "num_samples": 100,
+          "num_shards": 5,
+          "sample_ids_sha256": "afcac420da12430fa3574e641327a60e1f71a6d3150e79d2c8e68b6efcd5f580",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "checkpoint_sha256": "f652a7076cfd5aec8081ab08962a6f5cf017f4e6219f2bc526279a310417f751",
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "default_aa": [
+              3,
+              30
+            ],
+            "ppo": [
+              3,
+              30
+            ]
+          },
+          "tuned_budget": [
+            3,
+            30
+          ],
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 3,
+          "seed": 0
+        },
+        "checkpoint": {
+          "path": "rl_ckpt/ppo_20261124/seed_2/policy_best.pt",
+          "trained": {
+            "depth": true,
+            "size": true
+          },
+          "depth_mode": "policy",
+          "size_mode": "policy",
+          "min_depth": 1,
+          "max_depth": 6,
+          "size_choices": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "use_visual": true
+        },
+        "shard_sessions": [
+          {
+            "shard": 0,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "0",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493792.9179518,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 1,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "1",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493792.8310692,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 2,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "2",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493792.755028,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 3,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "3",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493792.9627702,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 4,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "4",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795493792.6677547,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          }
+        ]
+      },
+      "historical_outputs": {
+        "matched_prompt_ids": 100,
+        "comparison_token_limit": 513,
+        "different_from_historical_target": {
+          "default": 8,
+          "ppo": 12
+        },
+        "historical_default_vs_historical_target_different": 8
+      },
+      "matching_output_throughput": {
+        "default": {
+          "prompts": 94,
+          "speedup": 0.9638878345207433,
+          "speedup_ci95": [
+            0.9550752516679228,
+            0.972717153092613
+          ]
+        },
+        "tuned": {
+          "prompts": 94,
+          "speedup": 0.9638878345207433,
+          "speedup_ci95": [
+            0.9550752516679228,
+            0.972717153092613
+          ]
+        }
+      },
+      "paired_latency_change": {
+        "default": {
+          "pct_change": 2.765841717811157,
+          "pct_change_ci95": [
+            1.424373788702571,
+            4.008916210974189
+          ]
+        },
+        "tuned": {
+          "pct_change": 2.765841717811157,
+          "pct_change_ci95": [
+            1.424373788702571,
+            4.008916210974189
+          ]
+        }
+      }
+    },
+    "textvqa": {
+      "measurement": {
+        "prompts": 100,
+        "mean_prompt_tokens_per_second": {
+          "default_aa": 78.86113692595698,
+          "default": 78.87024260005933,
+          "tuned": 80.4610160025757,
+          "ppo": 78.21296593605157
+        },
+        "mean_prompt_latency_s": {
+          "default_aa": 4.356194294406451,
+          "default": 4.3556697166000955,
+          "tuned": 4.3212627592380155,
+          "ppo": 4.419448644631193
+        },
+        "paired_comparisons": {
+          "ppo_vs_default": {
+            "speedup": 0.99166635422512,
+            "speedup_ci95": [
+              0.9762705207204134,
+              1.0099365745723767
+            ],
+            "different_token_sequences": 19,
+            "different_token_counts": 34
+          },
+          "ppo_vs_tuned": {
+            "speedup": 0.9720603818071081,
+            "speedup_ci95": [
+              0.9629036425817846,
+              0.981873490755045
+            ],
+            "different_token_sequences": 24,
+            "different_token_counts": 36
+          },
+          "tuned_vs_default": {
+            "speedup": 1.02016950056288,
+            "speedup_ci95": [
+              1.0095390325226627,
+              1.0321443682521054
+            ],
+            "different_token_sequences": 19,
+            "different_token_counts": 32
+          },
+          "default_aa_vs_default": {
+            "speedup": 0.999884548673845,
+            "speedup_ci95": [
+              0.9997274821472509,
+              1.0000388471822657
+            ],
+            "different_token_sequences": 0,
+            "different_token_counts": 0
+          }
+        },
+        "policy_audit": {
+          "prompts": 10,
+          "verified_cycles_excluding_first": 169,
+          "depth_histogram": {
+            "1": 60,
+            "2": 42,
+            "3": 30,
+            "4": 13,
+            "5": 11,
+            "6": 13
+          },
+          "candidate_budget_histogram": {
+            "10": 8,
+            "20": 44,
+            "30": 117
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "textvqa",
+          "num_samples": 100,
+          "num_shards": 5,
+          "sample_ids_sha256": "73e614eb8dd748744c0981abcc6fe8e2f11194650d7ca365b18c76daf83a470e",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "checkpoint_sha256": "f652a7076cfd5aec8081ab08962a6f5cf017f4e6219f2bc526279a310417f751",
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "default_aa": [
+              3,
+              30
+            ],
+            "ppo": [
+              3,
+              30
+            ],
+            "tuned": [
+              4,
+              30
+            ]
+          },
+          "tuned_budget": [
+            4,
+            30
+          ],
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 3,
+          "seed": 0
+        },
+        "checkpoint": {
+          "path": "rl_ckpt/ppo_20261124/seed_2/policy_best.pt",
+          "trained": {
+            "depth": true,
+            "size": true
+          },
+          "depth_mode": "policy",
+          "size_mode": "policy",
+          "min_depth": 1,
+          "max_depth": 6,
+          "size_choices": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "use_visual": true
+        },
+        "shard_sessions": [
+          {
+            "shard": 0,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "0",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494170.8661318,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 1,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "1",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494171.81407,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 2,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "2",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494159.811567,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 3,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "3",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494159.1051567,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 4,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "4",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494167.1093338,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          }
+        ]
+      },
+      "historical_outputs": {
+        "matched_prompt_ids": 100,
+        "comparison_token_limit": 513,
+        "different_from_historical_target": {
+          "default": 25,
+          "ppo": 28
+        },
+        "historical_default_vs_historical_target_different": 25
+      },
+      "matching_output_throughput": {
+        "default": {
+          "prompts": 65,
+          "speedup": 0.9725242774860351,
+          "speedup_ci95": [
+            0.9636770994930094,
+            0.9845749208094823
+          ]
+        },
+        "tuned": {
+          "prompts": 60,
+          "speedup": 0.962400968652926,
+          "speedup_ci95": [
+            0.9550617084755828,
+            0.9700389539228483
+          ]
+        }
+      },
+      "paired_latency_change": {
+        "default": {
+          "pct_change": 1.4642737438981257,
+          "pct_change_ci95": [
+            -0.7764526785190351,
+            3.6836609924073116
+          ]
+        },
+        "tuned": {
+          "pct_change": 2.2721572573497273,
+          "pct_change_ci95": [
+            1.1943169677844256,
+            3.3197218939591044
+          ]
+        }
+      }
+    },
+    "docvqa": {
+      "measurement": {
+        "prompts": 100,
+        "mean_prompt_tokens_per_second": {
+          "tuned": 71.71736368642834,
+          "default_aa": 70.83181310636898,
+          "default": 70.83018812573268,
+          "ppo": 70.46060074903141
+        },
+        "mean_prompt_latency_s": {
+          "tuned": 4.472738261552877,
+          "default_aa": 4.52460332094226,
+          "default": 4.524742734767496,
+          "ppo": 4.568983009074
+        },
+        "paired_comparisons": {
+          "ppo_vs_default": {
+            "speedup": 0.9947820641666912,
+            "speedup_ci95": [
+              0.9804379063512697,
+              1.0093828410872354
+            ],
+            "different_token_sequences": 23,
+            "different_token_counts": 43
+          },
+          "ppo_vs_tuned": {
+            "speedup": 0.9824761693292031,
+            "speedup_ci95": [
+              0.9729340875475633,
+              0.9913535235357637
+            ],
+            "different_token_sequences": 19,
+            "different_token_counts": 42
+          },
+          "tuned_vs_default": {
+            "speedup": 1.012525387609035,
+            "speedup_ci95": [
+              1.003989629796055,
+              1.0214779445359845
+            ],
+            "different_token_sequences": 20,
+            "different_token_counts": 37
+          },
+          "default_aa_vs_default": {
+            "speedup": 1.0000229419217894,
+            "speedup_ci95": [
+              0.9998220061156868,
+              1.000216321801765
+            ],
+            "different_token_sequences": 0,
+            "different_token_counts": 0
+          }
+        },
+        "policy_audit": {
+          "prompts": 10,
+          "verified_cycles_excluding_first": 153,
+          "depth_histogram": {
+            "1": 38,
+            "2": 34,
+            "3": 28,
+            "4": 15,
+            "5": 15,
+            "6": 23
+          },
+          "candidate_budget_histogram": {
+            "10": 3,
+            "20": 29,
+            "30": 121
+          }
+        }
+      },
+      "metadata": {
+        "protocol": {
+          "dataset": "docvqa",
+          "num_samples": 100,
+          "num_shards": 5,
+          "sample_ids_sha256": "77aaf2c7614756761c9fe533057ba0caffc785d0ea144963344733c2785e9564",
+          "base_model": "llava-hf/llava-v1.6-vicuna-7b-hf",
+          "spec_model": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+          "checkpoint_sha256": "f652a7076cfd5aec8081ab08962a6f5cf017f4e6219f2bc526279a310417f751",
+          "budgets": {
+            "default": [
+              3,
+              30
+            ],
+            "default_aa": [
+              3,
+              30
+            ],
+            "ppo": [
+              3,
+              30
+            ],
+            "tuned": [
+              4,
+              30
+            ]
+          },
+          "tuned_budget": [
+            4,
+            30
+          ],
+          "max_new_tokens": 512,
+          "temperature": 0.0,
+          "batch_size": 1,
+          "top_k": 8,
+          "num_q": 2,
+          "warmup": 3,
+          "seed": 0
+        },
+        "checkpoint": {
+          "path": "rl_ckpt/ppo_20261124/seed_2/policy_best.pt",
+          "trained": {
+            "depth": true,
+            "size": true
+          },
+          "depth_mode": "policy",
+          "size_mode": "policy",
+          "min_depth": 1,
+          "max_depth": 6,
+          "size_choices": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "use_visual": true
+        },
+        "shard_sessions": [
+          {
+            "shard": 0,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "0",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494556.58787,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 1,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "1",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494529.8127255,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 2,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "2",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494568.9050705,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 3,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "3",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494561.9741993,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          },
+          {
+            "shard": 4,
+            "environments": [
+              {
+                "environment": {
+                  "host": "node60",
+                  "python": "3.10.12",
+                  "torch": "2.7.0+cu128",
+                  "cuda_visible_devices": "4",
+                  "omp_num_threads": "6",
+                  "torch_num_threads": 6,
+                  "transformers": "4.51.3",
+                  "gpu": "NVIDIA RTX A6000",
+                  "cuda": "12.8",
+                  "cudnn": 90701
+                },
+                "started": 1795494594.7788029,
+                "previous_prompts": 0,
+                "draft_dtype": "torch.float16",
+                "policy_dtype": "torch.float32"
+              }
+            ]
+          }
+        ]
+      },
+      "historical_outputs": {
+        "matched_prompt_ids": 100,
+        "comparison_token_limit": 513,
+        "different_from_historical_target": {
+          "default": 33,
+          "ppo": 29
+        },
+        "historical_default_vs_historical_target_different": 33
+      },
+      "matching_output_throughput": {
+        "default": {
+          "prompts": 53,
+          "speedup": 0.9758927970936518,
+          "speedup_ci95": [
+            0.9678729710895159,
+            0.984069536199458
+          ]
+        },
+        "tuned": {
+          "prompts": 56,
+          "speedup": 0.9742628759096713,
+          "speedup_ci95": [
+            0.9644782533793285,
+            0.985159440656938
+          ]
+        }
+      },
+      "paired_latency_change": {
+        "default": {
+          "pct_change": 0.9777412087225823,
+          "pct_change_ci95": [
+            -0.34882847526598315,
+            2.3110195258377875
+          ]
+        },
+        "tuned": {
+          "pct_change": 2.1518081741654926,
+          "pct_change_ci95": [
+            0.9887171547125817,
+            3.3627860195357684
+          ]
+        }
+      }
+    }
+  },
+  "pooled": {
+    "measurement": {
+      "prompts": 400,
+      "mean_prompt_tokens_per_second": {
+        "default_aa": 71.5891673438167,
+        "ppo": 69.70997866955065,
+        "default": 71.58886523297114,
+        "tuned": 72.742966605524
+      },
+      "mean_prompt_latency_s": {
+        "default_aa": 3.2149078647360145,
+        "ppo": 3.2881270626765033,
+        "default": 3.2148785954367485,
+        "tuned": 3.1845506496776945
+      },
+      "paired_comparisons": {
+        "ppo_vs_default": {
+          "speedup": 0.9737544860180973,
+          "speedup_ci95": [
+            0.9670758636679085,
+            0.9808230523216352
+          ],
+          "different_token_sequences": 63,
+          "different_token_counts": 97
+        },
+        "ppo_vs_tuned": {
+          "speedup": 0.9583054131896921,
+          "speedup_ci95": [
+            0.9532519590439339,
+            0.9634987998650372
+          ],
+          "different_token_sequences": 69,
+          "different_token_counts": 103
+        },
+        "tuned_vs_default": {
+          "speedup": 1.0161212413242908,
+          "speedup_ci95": [
+            1.0117992008869698,
+            1.0206976680085245
+          ],
+          "different_token_sequences": 58,
+          "different_token_counts": 86
+        },
+        "default_aa_vs_default": {
+          "speedup": 1.000004220081497,
+          "speedup_ci95": [
+            0.9998801333974432,
+            1.000132128041755
+          ],
+          "different_token_sequences": 0,
+          "different_token_counts": 0
+        }
+      }
+    },
+    "matching_output_throughput": {
+      "default": {
+        "prompts": 297,
+        "speedup": 0.9617214119317073,
+        "speedup_ci95": [
+          0.9573102874609092,
+          0.9663804956159664
+        ]
+      },
+      "tuned": {
+        "prompts": 290,
+        "speedup": 0.9509606667590286,
+        "speedup_ci95": [
+          0.9461217723634776,
+          0.955737706278845
+        ]
+      }
+    },
+    "paired_latency_change": {
+      "default": {
+        "pct_change": 2.2784209439113745,
+        "pct_change_ci95": [
+          1.3496225429661335,
+          3.177343095846341
+        ]
+      },
+      "tuned": {
+        "pct_change": 3.2524655561465776,
+        "pct_change_ci95": [
+          2.5388482511033983,
+          3.9656873349014132
+        ]
+      }
+    }
+  },
+  "scienceqa_image_overlap_sensitivity": {
+    "excluded_ids": [
+      "5090",
+      "9058",
+      "605",
+      "4512",
+      "536",
+      "8972",
+      "5828",
+      "17366",
+      "16223",
+      "8014",
+      "2148",
+      "15576",
+      "7936",
+      "17846",
+      "14136",
+      "4708",
+      "3434",
+      "14937"
+    ],
+    "retained": {
+      "prompts": 82,
+      "mean_prompt_tokens_per_second": {
+        "default_aa": 48.63953892573425,
+        "default": 48.64107482363785,
+        "ppo": 46.71392962517645
+      },
+      "mean_prompt_latency_s": {
+        "default_aa": 1.1291666166088827,
+        "default": 1.1291905370592026,
+        "ppo": 1.1691156259238176
+      },
+      "paired_comparisons": {
+        "ppo_vs_default": {
+          "speedup": 0.960380291647567,
+          "speedup_ci95": [
+            0.9514873697686153,
+            0.9700262357475202
+          ],
+          "different_token_sequences": 3,
+          "different_token_counts": 3
+        },
+        "ppo_vs_tuned": {
+          "speedup": 0.960380291647567,
+          "speedup_ci95": [
+            0.9514873697686153,
+            0.9700262357475202
+          ],
+          "different_token_sequences": 3,
+          "different_token_counts": 3
+        },
+        "tuned_vs_default": {
+          "speedup": 1.0,
+          "speedup_ci95": [
+            1.0,
+            1.0
+          ],
+          "different_token_sequences": 0,
+          "different_token_counts": 0
+        },
+        "default_aa_vs_default": {
+          "speedup": 0.9999684238494078,
+          "speedup_ci95": [
+            0.9993787246591935,
+            1.0005895766928472
+          ],
+          "different_token_sequences": 0,
+          "different_token_counts": 0
+        }
+      }
+    },
+    "retained_matching_output_throughput": {
+      "default": {
+        "prompts": 79,
+        "speedup": 0.9609823208154517,
+        "speedup_ci95": [
+          0.951603758440376,
+          0.9707202064943099
+        ]
+      },
+      "tuned": {
+        "prompts": 79,
+        "speedup": 0.9609823208154517,
+        "speedup_ci95": [
+          0.951603758440376,
+          0.9707202064943099
+        ]
+      }
+    },
+    "retained_paired_latency_change": {
+      "default": {
+        "pct_change": 3.535726483202173,
+        "pct_change_ci95": [
+          2.5367181048329135,
+          4.513940442689912
+        ]
+      },
+      "tuned": {
+        "pct_change": 3.535726483202173,
+        "pct_change_ci95": [
+          2.5367181048329135,
+          4.513940442689912
+        ]
+      }
+    },
+    "multiple_choice_grading_full": {
+      "prompts": 100,
+      "arms": {
+        "default_aa": {
+          "correct": 57,
+          "total": 100,
+          "accuracy": 0.57,
+          "accuracy_pct": 57.0,
+          "parsed": 99,
+          "parse_counts": {
+            "choice_letter": 97,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        },
+        "default": {
+          "correct": 57,
+          "total": 100,
+          "accuracy": 0.57,
+          "accuracy_pct": 57.0,
+          "parsed": 99,
+          "parse_counts": {
+            "choice_letter": 97,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        },
+        "ppo": {
+          "correct": 57,
+          "total": 100,
+          "accuracy": 0.57,
+          "accuracy_pct": 57.0,
+          "parsed": 99,
+          "parse_counts": {
+            "choice_letter": 97,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        },
+        "historical_target": {
+          "correct": 57,
+          "total": 100,
+          "accuracy": 0.57,
+          "accuracy_pct": 57.0,
+          "parsed": 99,
+          "parse_counts": {
+            "choice_letter": 97,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        }
+      },
+      "option_agreement": {
+        "default_aa": {
+          "default": 100,
+          "historical_target": 100
+        },
+        "default": {
+          "default": 100,
+          "historical_target": 100
+        },
+        "ppo": {
+          "default": 100,
+          "historical_target": 100
+        },
+        "historical_target": {
+          "default": 100,
+          "historical_target": 100
+        }
+      }
+    },
+    "multiple_choice_grading_retained": {
+      "prompts": 82,
+      "arms": {
+        "default_aa": {
+          "correct": 48,
+          "total": 82,
+          "accuracy": 0.5853658536585366,
+          "accuracy_pct": 58.53658536585366,
+          "parsed": 81,
+          "parse_counts": {
+            "choice_letter": 79,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        },
+        "default": {
+          "correct": 48,
+          "total": 82,
+          "accuracy": 0.5853658536585366,
+          "accuracy_pct": 58.53658536585366,
+          "parsed": 81,
+          "parse_counts": {
+            "choice_letter": 79,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        },
+        "ppo": {
+          "correct": 48,
+          "total": 82,
+          "accuracy": 0.5853658536585366,
+          "accuracy_pct": 58.53658536585366,
+          "parsed": 81,
+          "parse_counts": {
+            "choice_letter": 79,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        },
+        "historical_target": {
+          "correct": 48,
+          "total": 82,
+          "accuracy": 0.5853658536585366,
+          "accuracy_pct": 58.53658536585366,
+          "parsed": 81,
+          "parse_counts": {
+            "choice_letter": 79,
+            "unparsed": 1,
+            "choice_text": 2
+          },
+          "letter_choice_text_conflicts": 0
+        }
+      },
+      "option_agreement": {
+        "default_aa": {
+          "default": 82,
+          "historical_target": 82
+        },
+        "default": {
+          "default": 82,
+          "historical_target": 82
+        },
+        "ppo": {
+          "default": 82,
+          "historical_target": 82
+        },
+        "historical_target": {
+          "default": 82,
+          "historical_target": 82
+        }
+      }
+    }
+  }
+}

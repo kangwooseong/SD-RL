@@ -87,6 +87,10 @@ def validate(model, ctrl, pool, args, use_policy):
 
 
 def main():
+    import setproctitle
+
+    setproctitle.setproctitle("JSH")
+
     p = argparse.ArgumentParser()
     p.add_argument("--base-model-path", type=str, required=True)
     p.add_argument("--spec-model-path", type=str, required=True)
@@ -258,7 +262,8 @@ def main():
 
         if trainer.num_ready() >= args.rollout:
             summ = ctrl.summary()
-            cycles_done += summ["cycles"]
+            rollout_cycles = summ.pop("cycles")
+            cycles_done += rollout_cycles
             ctrl.reset_stats()
             stats = trainer.update()
             rate_used = ctrl.rate_ref
@@ -267,7 +272,7 @@ def main():
             else:
                 ctrl.update_rate(0.0)
             n_update += 1
-            rec = {"update": n_update, "cycles": cycles_done,
+            rec = {"update": n_update, "cycles": cycles_done, "rollout_cycles": rollout_cycles,
                    "elapsed_min": round((time.time() - t_start) / 60, 1),
                    "rate_ref": rate_used, **summ, **stats}
             if val_pool is not None and n_update % args.val_every == 0:

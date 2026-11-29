@@ -97,17 +97,21 @@ def create_one_example(
     return text
 
 
-def build_prompt(problems, shot_qids, test_qid, args):
+def load_processor(model_path):
     from transformers import AutoProcessor
 
-    if "Qwen2.5-VL" in args.model:
+    if "Qwen2.5-VL" in model_path:
         min_pixels = 256 * 28 * 28
         max_pixels = 1280 * 28 * 28
-        processor = AutoProcessor.from_pretrained(
-            args.model, use_fast=True, min_pixels=min_pixels, max_pixels=max_pixels
+        return AutoProcessor.from_pretrained(
+            model_path, use_fast=True, min_pixels=min_pixels, max_pixels=max_pixels
         )
-    else:
-        processor = AutoProcessor.from_pretrained(args.model)
+    return AutoProcessor.from_pretrained(model_path)
+
+
+def build_prompt(problems, shot_qids, test_qid, args, *, processor=None):
+    if processor is None:
+        processor = load_processor(args.model)
 
     examples = [
         {
