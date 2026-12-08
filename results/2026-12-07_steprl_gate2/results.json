@@ -1,0 +1,416 @@
+{
+  "gate0": {
+    "n": 600,
+    "same_answer": 1.0,
+    "same_text": 1.0,
+    "stepwise_overhead": 0.0048897655216531,
+    "verdict": "pass",
+    "note": "step-wise generation with the KV cache must reproduce plain generation"
+  },
+  "gate0l": {
+    "n": 100,
+    "same_answer": 1.0,
+    "same_text": 0.95,
+    "acc_l_only": 0.83,
+    "acc_rewrite_all": 0.83,
+    "acc_diff_ci": [
+      0.0,
+      0.0
+    ],
+    "time_ratio_rewrite_all_over_l_only": 1.245495890698527,
+    "mean_l_steps": 14.03,
+    "mean_tokens_per_l_step": 17.501781895937278,
+    "l_steps_cut_by_token_limit": 0.0,
+    "verdict": "pass",
+    "note": "if this fails, L's lines are longer than the per-step token limit or L does not write one step per line; fix that before the threshold sweep"
+  },
+  "gate1": {
+    "n": 600,
+    "acc_s": 0.61,
+    "acc_l": 0.845,
+    "acc_gap": 0.235,
+    "acc_gap_ci": [
+      0.19333333333333336,
+      0.275
+    ],
+    "time_s": 2.2119771037770746,
+    "time_l": 27.19560478379135,
+    "time_ratio_l_over_s": 12.294704469297324,
+    "format_fail_s": 0.16833333333333333,
+    "format_fail_l": 0.695,
+    "verdict": "pass",
+    "mean_steps": 7.9383333333333335,
+    "mean_tokens_per_step": 15.057526768843166
+  },
+  "main": {
+    "rows": [
+      {
+        "method": "accept_all",
+        "n": 600,
+        "acc": 0.61,
+        "time": 2.22279315315381,
+        "no_answer": 0.16833333333333333,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 12.234878780873006,
+        "speedup_ci": [
+          11.705442582320034,
+          12.799992453846786
+        ],
+        "acc_minus_l": -0.235,
+        "acc_minus_l_ci": [
+          -0.275,
+          -0.19333333333333336
+        ],
+        "dominated_by": "s_only",
+        "keeps_accuracy": false
+      },
+      {
+        "method": "l_only",
+        "n": 600,
+        "acc": 0.845,
+        "time": 27.19560478379135,
+        "no_answer": 0.028333333333333332,
+        "l_tokens": 250.33166666666668,
+        "keeps_accuracy": true
+      },
+      {
+        "method": "m_only",
+        "n": 600,
+        "acc": 0.855,
+        "time": 2.961412625912344,
+        "no_answer": 0.0,
+        "l_tokens": 99.53833333333333,
+        "speedup_vs_l": 9.183321684330632,
+        "speedup_ci": [
+          8.881801514881372,
+          9.479404049831347
+        ],
+        "acc_minus_l": 0.010000000000000009,
+        "acc_minus_l_ci": [
+          -0.016666666666666607,
+          0.036666666666666625
+        ],
+        "keeps_accuracy": true
+      },
+      {
+        "method": "rewrite_all",
+        "n": 100,
+        "acc": 0.83,
+        "time": 33.36246342051774,
+        "no_answer": 0.01,
+        "l_tokens": 245.55,
+        "speedup_vs_l": 0.8028930544597442,
+        "speedup_ci": [
+          0.7981860684328014,
+          0.8075643089955075
+        ],
+        "acc_minus_l": 0.0,
+        "acc_minus_l_ci": [
+          0.0,
+          0.0
+        ],
+        "dominated_by": "l_only,m_only",
+        "keeps_accuracy": false
+      },
+      {
+        "method": "s_only",
+        "n": 600,
+        "acc": 0.61,
+        "time": 2.2119771037770746,
+        "no_answer": 0.16833333333333333,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 12.294704469297324,
+        "speedup_ci": [
+          11.74476203586316,
+          12.869801287373727
+        ],
+        "acc_minus_l": -0.235,
+        "acc_minus_l_ci": [
+          -0.275,
+          -0.19333333333333336
+        ],
+        "keeps_accuracy": false
+      }
+    ],
+    "fastest_within_tol": "m_only",
+    "tol": 0.01
+  },
+  "by_dataset": {
+    "chartqa": {
+      "gate0": {
+        "n": 300,
+        "same_answer": 1.0,
+        "same_text": 1.0,
+        "stepwise_overhead": 0.0033701438518096705,
+        "verdict": "pass",
+        "note": "step-wise generation with the KV cache must reproduce plain generation"
+      },
+      "gate0l": {
+        "n": 50,
+        "same_answer": 1.0,
+        "same_text": 1.0,
+        "acc_l_only": 0.74,
+        "acc_rewrite_all": 0.74,
+        "acc_diff_ci": [
+          0.0,
+          0.0
+        ],
+        "time_ratio_rewrite_all_over_l_only": 1.2390082380318008,
+        "mean_l_steps": 11.36,
+        "mean_tokens_per_l_step": 19.25176056338028,
+        "l_steps_cut_by_token_limit": 0.0,
+        "verdict": "pass",
+        "note": "if this fails, L's lines are longer than the per-step token limit or L does not write one step per line; fix that before the threshold sweep"
+      },
+      "gate1": {
+        "n": 300,
+        "acc_s": 0.5066666666666667,
+        "acc_l": 0.7833333333333333,
+        "acc_gap": 0.2766666666666666,
+        "acc_gap_ci": [
+          0.21000000000000008,
+          0.3400833333333329
+        ],
+        "time_s": 2.023330500523249,
+        "time_l": 25.03292790095244,
+        "time_ratio_l_over_s": 12.37213984293655,
+        "format_fail_s": 0.24333333333333335,
+        "format_fail_l": 0.63,
+        "verdict": "pass",
+        "mean_steps": 6.17,
+        "mean_tokens_per_step": 17.076715289032954
+      },
+      "main": {
+        "rows": [
+          {
+            "method": "accept_all",
+            "n": 300,
+            "acc": 0.5066666666666667,
+            "time": 2.0301494153697663,
+            "no_answer": 0.24333333333333335,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 12.330584001076101,
+            "speedup_ci": [
+              11.447097401988955,
+              13.28253044784686
+            ],
+            "acc_minus_l": -0.2766666666666666,
+            "acc_minus_l_ci": [
+              -0.34008333333333335,
+              -0.21000000000000008
+            ],
+            "dominated_by": "s_only",
+            "keeps_accuracy": false
+          },
+          {
+            "method": "l_only",
+            "n": 300,
+            "acc": 0.7833333333333333,
+            "time": 25.03292790095244,
+            "no_answer": 0.02,
+            "l_tokens": 226.82666666666665,
+            "keeps_accuracy": true
+          },
+          {
+            "method": "m_only",
+            "n": 300,
+            "acc": 0.8,
+            "time": 2.5905419667166036,
+            "no_answer": 0.0,
+            "l_tokens": 81.87666666666667,
+            "speedup_vs_l": 9.663201068570435,
+            "speedup_ci": [
+              9.143879957713805,
+              10.201114427759162
+            ],
+            "acc_minus_l": 0.01666666666666672,
+            "acc_minus_l_ci": [
+              -0.020000000000000018,
+              0.05666666666666664
+            ],
+            "keeps_accuracy": true
+          },
+          {
+            "method": "rewrite_all",
+            "n": 50,
+            "acc": 0.74,
+            "time": 30.070238788384014,
+            "no_answer": 0.02,
+            "l_tokens": 218.7,
+            "speedup_vs_l": 0.8070971356804922,
+            "speedup_ci": [
+              0.7993047389781505,
+              0.8143580950340823
+            ],
+            "acc_minus_l": 0.0,
+            "acc_minus_l_ci": [
+              0.0,
+              0.0
+            ],
+            "dominated_by": "l_only,m_only",
+            "keeps_accuracy": false
+          },
+          {
+            "method": "s_only",
+            "n": 300,
+            "acc": 0.5066666666666667,
+            "time": 2.023330500523249,
+            "no_answer": 0.24333333333333335,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 12.37213984293655,
+            "speedup_ci": [
+              11.473927255087304,
+              13.365098725843707
+            ],
+            "acc_minus_l": -0.2766666666666666,
+            "acc_minus_l_ci": [
+              -0.34008333333333335,
+              -0.21000000000000008
+            ],
+            "keeps_accuracy": false
+          }
+        ],
+        "fastest_within_tol": "m_only",
+        "tol": 0.01
+      }
+    },
+    "scienceqa": {
+      "gate0": {
+        "n": 300,
+        "same_answer": 1.0,
+        "same_text": 1.0,
+        "stepwise_overhead": 0.006170556369817115,
+        "verdict": "pass",
+        "note": "step-wise generation with the KV cache must reproduce plain generation"
+      },
+      "gate0l": {
+        "n": 50,
+        "same_answer": 1.0,
+        "same_text": 0.9,
+        "acc_l_only": 0.92,
+        "acc_rewrite_all": 0.92,
+        "acc_diff_ci": [
+          0.0,
+          0.0
+        ],
+        "time_ratio_rewrite_all_over_l_only": 1.2508690857389844,
+        "mean_l_steps": 16.7,
+        "mean_tokens_per_l_step": 16.311377245508982,
+        "l_steps_cut_by_token_limit": 0.0,
+        "verdict": "pass",
+        "note": "if this fails, L's lines are longer than the per-step token limit or L does not write one step per line; fix that before the threshold sweep"
+      },
+      "gate1": {
+        "n": 300,
+        "acc_s": 0.7133333333333334,
+        "acc_l": 0.9066666666666666,
+        "acc_gap": 0.19333333333333325,
+        "acc_gap_ci": [
+          0.14,
+          0.2466666666666667
+        ],
+        "time_s": 2.4006237070309,
+        "time_l": 29.35828166663026,
+        "time_ratio_l_over_s": 12.229439199757252,
+        "format_fail_s": 0.09333333333333334,
+        "format_fail_l": 0.76,
+        "verdict": "pass",
+        "mean_steps": 9.706666666666667,
+        "mean_tokens_per_step": 13.774038461538462
+      },
+      "main": {
+        "rows": [
+          {
+            "method": "accept_all",
+            "n": 300,
+            "acc": 0.7133333333333334,
+            "time": 2.4154368909378534,
+            "no_answer": 0.09333333333333334,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 12.154439545398835,
+            "speedup_ci": [
+              11.510599592062258,
+              12.833204667108397
+            ],
+            "acc_minus_l": -0.19333333333333325,
+            "acc_minus_l_ci": [
+              -0.2466666666666667,
+              -0.14
+            ],
+            "dominated_by": "s_only",
+            "keeps_accuracy": false
+          },
+          {
+            "method": "l_only",
+            "n": 300,
+            "acc": 0.9066666666666666,
+            "time": 29.35828166663026,
+            "no_answer": 0.03666666666666667,
+            "l_tokens": 273.83666666666664,
+            "keeps_accuracy": true
+          },
+          {
+            "method": "m_only",
+            "n": 300,
+            "acc": 0.91,
+            "time": 3.3322832851080846,
+            "no_answer": 0.0,
+            "l_tokens": 117.2,
+            "speedup_vs_l": 8.810259859307852,
+            "speedup_ci": [
+              8.467882721970666,
+              9.178269743576058
+            ],
+            "acc_minus_l": 0.0033333333333334103,
+            "acc_minus_l_ci": [
+              -0.030000000000000027,
+              0.03674999999999961
+            ],
+            "keeps_accuracy": true
+          },
+          {
+            "method": "rewrite_all",
+            "n": 50,
+            "acc": 0.92,
+            "time": 36.65468805265147,
+            "no_answer": 0.0,
+            "l_tokens": 272.4,
+            "speedup_vs_l": 0.7994441715770945,
+            "speedup_ci": [
+              0.7934897261063801,
+              0.8050479220524418
+            ],
+            "acc_minus_l": 0.0,
+            "acc_minus_l_ci": [
+              0.0,
+              0.0
+            ],
+            "dominated_by": "-",
+            "keeps_accuracy": true
+          },
+          {
+            "method": "s_only",
+            "n": 300,
+            "acc": 0.7133333333333334,
+            "time": 2.4006237070309,
+            "no_answer": 0.09333333333333334,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 12.229439199757252,
+            "speedup_ci": [
+              11.577093856070265,
+              12.91096155566204
+            ],
+            "acc_minus_l": -0.19333333333333325,
+            "acc_minus_l_ci": [
+              -0.2466666666666667,
+              -0.14
+            ],
+            "keeps_accuracy": false
+          }
+        ],
+        "fastest_within_tol": "m_only",
+        "tol": 0.01
+      }
+    }
+  }
+}
