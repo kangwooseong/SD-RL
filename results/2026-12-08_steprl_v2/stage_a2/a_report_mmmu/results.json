@@ -1,0 +1,75 @@
+{
+  "gate1": {
+    "n": 150,
+    "acc_s": 0.5333333333333333,
+    "acc_l": 0.5933333333333334,
+    "acc_gap": 0.06000000000000005,
+    "acc_gap_ci": [
+      -0.026666666666666727,
+      0.1466666666666666
+    ],
+    "time_s": 5.246000444831637,
+    "time_l": 59.03525760886725,
+    "time_ratio_l_over_s": 11.253384026497525,
+    "no_answer_s": 0.0,
+    "no_answer_l": 0.13333333333333333,
+    "format_fail_s": 0.006666666666666667,
+    "format_fail_l": 0.9066666666666666,
+    "interim_stop": false,
+    "verdict": "fail",
+    "note": "pass: gap >= 0.08, interval above 0, L at least 3x slower, L unanswered <= 0.05. interim_stop: gap below 0.03, drop the task."
+  },
+  "main": {
+    "rows": [
+      {
+        "method": "l_only",
+        "n": 150,
+        "acc": 0.5933333333333334,
+        "time": 59.03525760886725,
+        "no_answer": 0.13333333333333333,
+        "l_tokens": 540.5933333333334,
+        "keeps_accuracy": true
+      },
+      {
+        "method": "s_only",
+        "n": 300,
+        "acc": 0.5566666666666666,
+        "time": 5.135270385870244,
+        "no_answer": 0.0033333333333333335,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 11.253384026497525,
+        "speedup_ci": [
+          10.29484584224593,
+          12.337996694021983
+        ],
+        "acc_minus_l": -0.06000000000000005,
+        "acc_minus_l_ci": [
+          -0.1466666666666666,
+          0.026666666666666727
+        ],
+        "keeps_accuracy": false
+      },
+      {
+        "method": "x3b_only",
+        "n": 300,
+        "acc": 0.4033333333333333,
+        "time": 5.854707820009596,
+        "no_answer": 0.20333333333333334,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 10.057512274096954,
+        "speedup_ci": [
+          8.91550303518401,
+          11.480932117186365
+        ],
+        "acc_minus_l": -0.18000000000000005,
+        "acc_minus_l_ci": [
+          -0.2801666666666667,
+          -0.07333333333333336
+        ],
+        "keeps_accuracy": false
+      }
+    ],
+    "fastest_within_tol": null,
+    "tol": 0.01
+  }
+}

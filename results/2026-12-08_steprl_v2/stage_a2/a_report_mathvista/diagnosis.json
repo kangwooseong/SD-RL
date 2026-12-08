@@ -1,0 +1,77 @@
+{
+  "mathvista": {
+    "single_models": {
+      "l_only": {
+        "n": 150,
+        "acc": 0.7533333333333333,
+        "no_answer": 0.006666666666666667,
+        "time": 33.65876558320597,
+        "tokens_mean": 308.79333333333335,
+        "tokens_median": 257.5,
+        "tokens_p90": 527.8,
+        "prompt_tokens_mean": 442.9066666666667,
+        "hit_limit": 0.006666666666666667,
+        "acc_when_hit_limit": 0.0,
+        "acc_when_finished": 0.7583892617449665,
+        "fit_fixed_s": -1.3969862108474134,
+        "fit_s_per_prompt_token": 0.002726226515568031,
+        "fit_s_per_generated_token": 0.10961118514690285,
+        "fit_r2": 0.9980214721016053,
+        "generation_tokens_per_s": 9.123156534251338,
+        "prompt_read_s": -0.18952231225889515
+      },
+      "s_only": {
+        "n": 300,
+        "acc": 0.6733333333333333,
+        "no_answer": 0.013333333333333334,
+        "time": 4.087330686543913,
+        "tokens_mean": 138.71333333333334,
+        "tokens_median": 99.5,
+        "tokens_p90": 259.4000000000001,
+        "prompt_tokens_mean": 457.3566666666667,
+        "hit_limit": 0.01,
+        "acc_when_hit_limit": 0.0,
+        "acc_when_finished": 0.6801346801346801,
+        "fit_fixed_s": -0.405085925075631,
+        "fit_s_per_prompt_token": 0.0005503621346978297,
+        "fit_s_per_generated_token": 0.03056625974932306,
+        "fit_r2": 0.9561641119296265,
+        "generation_tokens_per_s": 32.715811754565316,
+        "prompt_read_s": -0.1533741336906806
+      },
+      "x3b_only": {
+        "n": 300,
+        "acc": 0.44666666666666666,
+        "no_answer": 0.19666666666666666,
+        "time": 3.8740214244485833,
+        "tokens_mean": 140.87666666666667,
+        "tokens_median": 91.0,
+        "tokens_p90": 228.30000000000007,
+        "prompt_tokens_mean": 457.3566666666667,
+        "hit_limit": 0.03,
+        "acc_when_hit_limit": 0.0,
+        "acc_when_finished": 0.46048109965635736,
+        "fit_fixed_s": -0.21496557905914884,
+        "fit_s_per_prompt_token": 0.0003406938555875934,
+        "fit_s_per_generated_token": 0.027913332101052367,
+        "fit_r2": 0.9368491652488076,
+        "generation_tokens_per_s": 35.82517473656607,
+        "prompt_read_s": -0.05914697291379242
+      }
+    },
+    "time_ratio": {
+      "time_ratio": 8.23490149549571,
+      "generated_tokens_ratio": 2.226125823040323,
+      "per_token_time_ratio": 3.5860188994608793,
+      "note": "if generated_tokens_ratio is large, most of the time ratio comes from L writing longer answers, not from L being slower per token"
+    },
+    "best_case": {
+      "s_stepwise_time": 4.087330686543913,
+      "l_only_time": 33.65876558320597,
+      "speedup_if_s_writes_everything": 8.23490149549571,
+      "l_reads_question_once_s": -0.18952231225889515,
+      "time_floor_with_l_check": 4.087330686543913,
+      "max_speedup_with_l_check": 8.23490149549571
+    }
+  }
+}
