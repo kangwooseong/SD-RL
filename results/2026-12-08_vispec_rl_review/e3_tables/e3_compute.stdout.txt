@@ -1,0 +1,25 @@
+[ladder] coco_caption n=100 fixed_best_insample=+3.41 fixed_cv=+3.41 rule_insample=+5.09 rule_cv=+5.09 best_fixed_per_prompt_oracle=+4.79 dp_oracle_36=+23.03 one_cycle_clairvoyant_36=+18.86 dp_oracle_depth_only_size30=+13.20 one_cycle_clairvoyant_depth_only_size30=+12.55 dp_oracle_extended=+24.57 one_cycle_clairvoyant_extended=+19.99 | S36 full 3.40 tok 4.75 | Sd30 full 0.60 [4s]
+[ladder] sqa n=100 fixed_best_insample=+0.05 fixed_cv=-0.18 rule_insample=+2.43 rule_cv=+2.43 best_fixed_per_prompt_oracle=+2.61 dp_oracle_36=+17.67 one_cycle_clairvoyant_36=+14.58 dp_oracle_depth_only_size30=+9.60 one_cycle_clairvoyant_depth_only_size30=+8.87 dp_oracle_extended=+18.56 one_cycle_clairvoyant_extended=+14.98 | S36 full 2.41 tok 4.39 | Sd30 full 0.63 [2s]
+[ladder] textvqa n=100 fixed_best_insample=+2.36 fixed_cv=+2.36 rule_insample=+6.70 rule_cv=+6.58 best_fixed_per_prompt_oracle=+4.41 dp_oracle_36=+25.87 one_cycle_clairvoyant_36=+21.84 dp_oracle_depth_only_size30=+14.44 one_cycle_clairvoyant_depth_only_size30=+13.93 dp_oracle_extended=+27.79 one_cycle_clairvoyant_extended=+23.25 | S36 full 3.44 tok 4.13 | Sd30 full 0.63 [4s]
+[ladder] docvqa n=100 fixed_best_insample=+2.10 fixed_cv=+2.08 rule_insample=+6.24 rule_cv=+6.24 best_fixed_per_prompt_oracle=+4.32 dp_oracle_36=+26.02 one_cycle_clairvoyant_36=+21.98 dp_oracle_depth_only_size30=+13.93 one_cycle_clairvoyant_depth_only_size30=+13.35 dp_oracle_extended=+27.81 one_cycle_clairvoyant_extended=+23.26 | S36 full 3.55 tok 4.15 | Sd30 full 0.82 [4s]
+[oracle-train] coco_caption train=65, val=15, test=20
+[oracle-train] sqa train=65, val=15, test=20
+[oracle-train] textvqa train=35, val=8, test=11
+[oracle-train] docvqa train=65, val=15, test=20
+[rlsim] loaded 11-25 episodes in 7.9s; rule threshold 0.1; probe policy update 90 (validation/fixed20 1.0346)
+[value-train] coco_caption train=65, val=15, test=20
+[value-train] sqa train=65, val=15, test=20
+[value-train] textvqa train=35, val=8, test=11
+[value-train] docvqa train=65, val=15, test=20
+[rlsim] value episodes loaded and replayed in 7.6s
+[rlsim] test split, mean over datasets vs default: default_3x30=+0.00 fixed20_d3=+1.35 rule_tau0.1_b20=+4.10 warm_oracle_ppo=+4.37 warm_gain_ppo=+4.37 cold1125_oracle_ppo=-2.25 cold1125_gain_ppo=-2.08 cold_probe_oracle_ppo_u90=+4.22 dp_clairvoyant_depth_b20=+13.89 one_cycle_clairvoyant_depth_b20=+12.95
+[rlsim] test split, mean over datasets vs rule: default_3x30=-3.89 fixed20_d3=-2.61 rule_tau0.1_b20=+0.00 warm_oracle_ppo=+0.27 warm_gain_ppo=+0.26 cold1125_oracle_ppo=-6.09 cold1125_gain_ppo=-5.93 cold_probe_oracle_ppo_u90=+0.13 dp_clairvoyant_depth_b20=+9.40 one_cycle_clairvoyant_depth_b20=+8.50
+[rlsim] value arms vs anchor rule: value_default_3x30=-3.89 value_anchor_rule=+0.00 value_one_cycle=+0.54 value_sequential=+0.38 value_dp_clairvoyant_16=+14.28
+[rlsim] planning share depth-only b20 (split traces): coco_caption=0.88/1.21 sqa=0.89/1.57 textvqa=0.85/1.04 docvqa=0.88/1.09
+[sealed] depth-only b20 planning share per dataset (full/decode): coco_caption=0.78/1.10 sqa=1.12/1.76 textvqa=0.89/1.10 docvqa=0.89/1.12 | pooled sums 0.89/1.15 (sealed_probe.txt prints 0.89/1.15)
+[sim-vs-live] pooled n=71: rule/default live(n_out) +1.67 live(official) +1.61 motsim +4.29 rlsim +4.25
+[sim-vs-live] pooled oracle PPO/rule: live(official) +0.23 rlsim +0.22
+[t1] coco_caption: saving T0 2.40 [2.2832443984107784, 2.5269676216531267] T1 4.96 [4.8280348002064875, 5.081014221209078] sat T0 62.9 T1 33.0
+[t1] sqa: saving T0 4.08 [3.8884894436009128, 4.2668260223642] T1 5.79 [5.570070173466093, 5.994314574198661] sat T0 40.2 T1 22.6
+[t1] textvqa: saving T0 3.63 [3.3949728772072243, 3.8860438953012855] T1 6.41 [6.248882425447128, 6.558521034133045] sat T0 47.4 T1 17.4
+wrote results/2026-12-08_vispec_rl_review/e3_tables/computed.json in 52s

@@ -1,0 +1,144 @@
+{
+ "boot": {
+  "ci": [
+   0.025,
+   0.975
+  ],
+  "reps": 2000,
+  "seed": 0
+ },
+ "clf": {
+  "candidates": [
+   "a",
+   "b",
+   "b0"
+  ],
+  "hidden_round": 2,
+  "kind": "mlp"
+ },
+ "d5_stage3": "if_g1_g2_pass",
+ "eos_id": 126348,
+ "family": {
+  "coco17_dev": "coco",
+  "coco_caption": "coco",
+  "docvqa": "docvqa",
+  "sqa": "sqa",
+  "textvqa": "textvqa"
+ },
+ "g0": {
+  "anchor_set": "coco_caption",
+  "forced_token_max": 0.05,
+  "r8_arm": "c_factor1",
+  "r8_factor": 2.0,
+  "r8_repeat_arm": "r8_bf16",
+  "r8_set": "coco_caption",
+  "r8_tps_published": [
+   1.055,
+   1.254
+  ],
+  "repeat_identical_min": 0.99,
+  "replay_min": 1.0
+ },
+ "g1": {
+  "kill": 0.15,
+  "min_long_sets": 1,
+  "min_sets": 2,
+  "pass": 0.3,
+  "pass_lb": 0.15
+ },
+ "g2": {
+  "capture_kill": 0.85,
+  "gap_min": 0.1
+ },
+ "g3": {
+  "S_lb_gt": 0.0,
+  "S_min": 0.1,
+  "capture_iiia": 0.85,
+  "capture_rl": 0.6,
+  "round": 1,
+  "round_gray3": 2
+ },
+ "g4": {
+  "arms": [
+   "o4_c_after"
+  ],
+  "convergence": 0.9,
+  "ratio": 0.8,
+  "report_arms": [
+   "o4_all_same",
+   "o4_all_after",
+   "o4_c_after"
+  ]
+ },
+ "gray1": {
+  "extra_set": "coco17_dev",
+  "into": "coco_caption"
+ },
+ "harmless_margin": {
+  "coco": 10.0,
+  "docvqa": 3.0,
+  "sqa": 3.0,
+  "textvqa": 3.0
+ },
+ "length_gm": 0.03,
+ "long_sets": [
+  "coco_caption",
+  "sqa"
+ ],
+ "margins": {
+  "coco": {
+   "chair_i": 1.0,
+   "chair_s": 3.0,
+   "recall": -2.0
+  },
+  "docvqa": {
+   "anls": -4.0
+  },
+  "sqa": {
+   "accuracy": -3.0
+  },
+  "textvqa": {
+   "accuracy": -4.0
+  }
+ },
+ "mask_id": 126336,
+ "n": {
+  "census": 40,
+  "clf_r0": 50,
+  "controls": 50,
+  "main": 100,
+  "o1plus": 60,
+  "o4": 60,
+  "r8": 20,
+  "repeats": 10
+ },
+ "nfe_definition": "forwards",
+ "noninf_mode": "point",
+ "prereg": "vispec_data/dvlm/PREREG_draft.md (v1, 2026-12-07)",
+ "screen": {
+  "always": "factor1",
+  "harm_slack_pts": 3.0,
+  "n_best": 2,
+  "rules": [
+   "topk2",
+   "topk4",
+   "thr0.7",
+   "thr0.8",
+   "thr0.9",
+   "thr0.95",
+   "factor0.5",
+   "factor1",
+   "factor2",
+   "eb0.1",
+   "margin0.5",
+   "l2r0.9"
+  ]
+ },
+ "sets": [
+  "coco_caption",
+  "sqa",
+  "docvqa",
+  "textvqa"
+ ],
+ "window_full_pts": 2.0
+}

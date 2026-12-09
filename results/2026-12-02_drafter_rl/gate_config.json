@@ -1,0 +1,580 @@
+{
+  "format_version": 1,
+  "status": "FROZEN 2026-12-02T05:35:27Z (copy of gate_config.draft.json; PREREG v3 section 12.4)",
+  "basis": "PREREG_draft_v2.md sections 2-8, 12 with the user decision of 2026-12-01 (reduced scope): arms A0, S2, S4, R2, S4d, R2d; one training seed; 2 screening trials per arm; no S1/S3/S5/R1/R3/H, no seed repeats, no sealed set C, no O probes, no T=1, no G3 controls, no extension",
+  "written_utc": "2026-12-02",
+  "system": {
+    "target": "llava-hf/llava-v1.6-vicuna-7b-hf",
+    "a0": "JLKang/ViSpec-llava-v1.6-vicuna-7b-hf",
+    "a0_snapshot": "6e85ec0569c5095cee7cbd39c06a144965e085c4",
+    "trainable": [
+      "fc",
+      "img_fc",
+      "imadpt",
+      "layers.0"
+    ],
+    "frozen": [
+      "embed_tokens.weight",
+      "lm_head (target)"
+    ],
+    "top_k": 8,
+    "num_q": 2,
+    "eos_id": 2,
+    "temperature": 0.0,
+    "max_new_tokens": 512,
+    "trajectory_tokens": {
+      "train": 512,
+      "v": 521,
+      "probe": "512 (in-sample Train records: no separate decode)",
+      "bench": 521
+    },
+    "bonus_counted": false,
+    "replay_dmax": 8,
+    "screening_replay_dmax": 3,
+    "evaluation_dtype": "float16",
+    "rope_limit": 4096,
+    "v_rollout_cap": 512,
+    "v_replay_dmax": {
+      "screening": 3,
+      "main": 8
+    }
+  },
+  "sets": [
+    "coco_caption",
+    "sqa",
+    "textvqa",
+    "docvqa"
+  ],
+  "bench_prompts_per_set": 100,
+  "budgets": {
+    "primary": "3x30",
+    "depth": "5x40",
+    "evaluation": [
+      "3x30",
+      "4x30",
+      "5x40",
+      "6x40",
+      "7x50"
+    ],
+    "live": [
+      "3x30",
+      "5x40"
+    ],
+    "live_gated": [
+      "3x30",
+      "5x40"
+    ],
+    "levels": {
+      "3x30": 4,
+      "4x30": 5,
+      "5x40": 6,
+      "6x40": 7,
+      "7x50": 8
+    },
+    "candidates": {
+      "3x30": 200,
+      "5x40": 328,
+      "7x50": 456
+    },
+    "verified_nodes": {
+      "3x30": 29,
+      "5x40": 39,
+      "7x50": 49
+    },
+    "live_report_only": [
+      "7x50 (not run by default: add --budgets 3x30,5x40,7x50 to eval_live, about 1.1 GPU-h)"
+    ]
+  },
+  "arms": {
+    "A0": {
+      "role": "released head, no training"
+    },
+    "S2": {
+      "objective": "L_S2 = sum_j w_j mean_{t in R_j} l_V(H f^j_t; p_{t+1}) / sum_j w_j",
+      "J": 8,
+      "w_j": "0.8^j",
+      "role": "supervised anchor of every other arm"
+    },
+    "S4": {
+      "objective": "L_S2 - lambda * mean_{p in P_s} A_tilde_p",
+      "beta": 0.5,
+      "tree_budget": "3x30",
+      "role": "supervised relaxation of tree selection"
+    },
+    "R2": {
+      "objective": "L_S2 - lambda * PG_tree",
+      "beta": 0.5,
+      "K": 8,
+      "K_prime": 32,
+      "tree_budget": "3x30",
+      "role": "RL protagonist: policy gradient through the stochastic EAGLE-2 tree, leave-one-out baseline, nested cuts, one on-policy update per batch"
+    },
+    "S4d": {
+      "same_as": "S4",
+      "tree_budget": "5x40",
+      "settings": "S4's selected lambda, S2's LR, the common beta"
+    },
+    "R2d": {
+      "same_as": "R2",
+      "tree_budget": "5x40",
+      "settings": "R2's selected lambda, S2's LR, the common beta"
+    }
+  },
+  "data": {
+    "train": 6000,
+    "v": 200,
+    "probe": 64,
+    "train_mix": {
+      "coco": 1500,
+      "sqa": 2500,
+      "textvqa": 1000,
+      "docvqa": 1000
+    },
+    "v_per_task": 50,
+    "probe_per_task": 16,
+    "sources": {
+      "coco": "Karpathy train split, train2014 images (never train2017)",
+      "sqa": "ScienceQA strict pool (train problems minus every visual look-alike of val/test at tolerance 64), at most 2 per group",
+      "textvqa": "TextVQA train, one question per image_id",
+      "docvqa": "HuggingFaceM4/DocumentVQA@a44195f8 train, groups sharing a docId / UCSF id / image SHA-256 with any validation row dropped, one question per UCSF group; shortfall rule (2 per group, then TextVQA fills to 6,000); fallback to unused local validation pages grouped by UCSF document if the download fails (logged)"
+    },
+    "group_order_seed": "random.Random('drl-20261130:<task>')",
+    "probe_seed": 20261130,
+    "loop_rule": "loop_start = earliest start of an 8-gram seen 3 times; per-root terms use roots before it"
+  },
+  "training": {
+    "steps": 2000,
+    "sequences_per_step": 6,
+    "micro_batch": 1,
+    "epochs": 2,
+    "optimizer": "AdamW",
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "fused": true,
+    "warmup_steps": 100,
+    "schedule": "linear warmup then cosine decay to 0.1 x peak at step 2000",
+    "clip_grad_value": 0.5,
+    "precision": "bf16 autocast, fp32 master weights, TF32 on",
+    "unroll_J": 8,
+    "roots_per_sequence_max": 64,
+    "root_block": 8,
+    "root_sampling_rng": "numpy.random.default_rng(hash64(prompt_id) ^ (1000*seed + epoch))",
+    "data_order_rng": "numpy.random.default_rng(10000*seed + epoch) over the sorted Train ids",
+    "seed": 0,
+    "checkpoints": {
+      "final": 2000,
+      "v_replay_at": [
+        1000,
+        1500,
+        2000
+      ],
+      "probe_at": [
+        0,
+        1000,
+        2000
+      ],
+      "intermediate": "none (ckpt/final + the resumable ckpt/last; --save-steps adds more)",
+      "probe_arms": [
+        "S2",
+        "S4",
+        "R2"
+      ],
+      "probe_step0": "A0's probe computed once in stage 1 (probe.py run) and copied into each run (train.py --a0-probe)"
+    },
+    "divergence_rescue": "restart once at half the LR if NaN/Inf or a V-score < 0.95 at a checkpoint (logged)",
+    "memory_fallback_roots": 32,
+    "torch_compile": "off unless >= 1.3x speed-up and losses identical to 1e-3 over 20 steps for all arms",
+    "cost_overrun": {
+      "max_gpu_h_stages_2_to_4": 50,
+      "fallback_epochs": 1.5,
+      "fallback_steps": {
+        "main": 1500,
+        "screening": 375
+      }
+    },
+    "probe_roots": "64 per sequence (train.py --probe-max-roots), fixed for every arm and checkpoint; the memory fallback (--max-roots 32) changes the training roots only",
+    "construction_fallback": "G0.13 fp32/TF32: train.py --construct-fp32 (the fp32 head weight is used for the no-gradient construction; the gradient recompute stays bf16); an fp16 construction pass inside train.py is NOT implemented (third fallback, see HANDOFF.md)"
+  },
+  "screening": {
+    "data": "first half of each task's Train list (750 / 1250 / 500 / 500)",
+    "steps": 500,
+    "warmup_steps": 25,
+    "schedule": "cosine to 0.1 x",
+    "seed": 0,
+    "trials_per_arm": 2,
+    "grids": {
+      "S2": {
+        "lr": [
+          3e-06,
+          1e-05
+        ],
+        "w_j": "0.8^j"
+      },
+      "S4": {
+        "lambda": [
+          0.5,
+          2.0
+        ],
+        "lr": "S2's selected",
+        "beta": 0.5
+      },
+      "R2": {
+        "lambda": [
+          0.5,
+          2.0
+        ],
+        "lr": "S2's selected",
+        "beta": 0.5
+      },
+      "S4d": {
+        "trials": 0
+      },
+      "R2d": {
+        "trials": 0
+      }
+    },
+    "order": [
+      "S2 trials",
+      "S2 LR selected",
+      "first R2 trial 100 steps -> beta fallback decided",
+      "R2 second trial and S4 trials"
+    ],
+    "v_score": "(prod_tasks tau_V_t(arm) / tau_V_t(A0))^(1/4) from a batched replay with dmax 3 at 3x30, T=0, rollout cap 512; the A0 reference is the stage-1 batched V replay (train.py --a0-v-replay)",
+    "selection": {
+      "rule": "argmax V-score; within tie_pct prefer the smaller LR (S2) or the smaller lambda (S4, R2)",
+      "tie_pct": 0.3,
+      "writer": "assemble_gate_inputs.py selection (tie rule relative to the best V-score; flat flag; beta-fallback readout; X*, XD*)"
+    },
+    "x_star": "argmax V-score over {S2, S4, R2} at 3x30",
+    "xd_star": "argmax 5x40 V-score over {S2, S4, R2, S4d, R2d}",
+    "beta_fallback": {
+      "window_steps": 100,
+      "min_advantage_share": 0.15,
+      "beta_if_below": 1.0,
+      "applies_to": [
+        "R2",
+        "S4",
+        "R2d",
+        "S4d"
+      ]
+    },
+    "flat_flag": {
+      "within_pct_of_s2": 0.3,
+      "label": "tree term flat at this lambda"
+    },
+    "dropped": [
+      "weak-lambda rule",
+      "V5 retune"
+    ]
+  },
+  "statistics": {
+    "n_boot": 10000,
+    "seed": 20261130,
+    "alpha": 0.05,
+    "cluster": "prompts sharing an image SHA-256 within a set",
+    "paired": "the same cluster draw for every arm",
+    "estimand": "d_s = log tau_s(X) - log tau_s(Y); d_pool = mean over the 4 sets",
+    "interval": "percentile interval of d back-transformed to Delta = exp(d) - 1; BCa reported as a sensitivity",
+    "seed_variance": "NOT estimated: one training seed per arm",
+    "interval_note": "95 % paired prompt-cluster bootstrap interval (10,000 replicates); one training seed per arm; seed variance not estimated.",
+    "multiplicity": "Holm-adjusted one-sided bootstrap p-values for H0: Delta_s <= +2 % reported, not gating",
+    "mechanics_boot": {
+      "n_boot": 2000,
+      "seed": 20261130,
+      "cluster": "probe sequence"
+    }
+  },
+  "metrics": {
+    "tau": "accepted draft tokens per cycle, bonus excluded, pooled ratio of sums; simulate.rollout; the zero-accept cycle rooted at EOS is kept; tokens after the first EOS never count; the rollout stops at max_new_tokens",
+    "live_tau": "root-token rule (v2 section 2.3)",
+    "tau_nolast": "each prompt's final cycle removed (sensitivity, not gating)",
+    "delta_pool": "(prod_s (1 + Delta_s))^(1/4) - 1",
+    "headroom_gain": "G_s = (tau_X - tau_Y) / (D + 1 - tau_Y)",
+    "speed": "simulated decode tok/s = sum n_out / sum rollout_time with the per-set cost model of results/2026-11-23_motivation/results.json, prefix excluded; live decode tok/s = sum n_out / sum decode seconds (after vision, prefill and the first tree); end-to-end = sum n_out / sum wall; mean of per-prompt tok/s reported next to them and labelled",
+    "best_budget": "chosen on V from {3x30, 4x30, 5x40, 6x40, 7x50}"
+  },
+  "g0": {
+    "g0_1": {
+      "required_tests": {
+        "T1": "test_t01_ttt_unroll",
+        "T2": "test_t02_replay",
+        "T8": "test_t08_drafter_io",
+        "T9": "test_t09_features_reset",
+        "T12": "test_t12_proctitle",
+        "T13": "test_t13_eos",
+        "T14": "test_t14_chunked_head",
+        "T15": "test_t15_eval_tau",
+        "T16": "test_t16_gate",
+        "T17": "test_t17_g013",
+        "T18": "test_t18_assemble",
+        "T19": "test_t19_train_defaults"
+      },
+      "tree_path_tests": {
+        "T3": "test_t03_tree_builder",
+        "T4": "test_t04_stochastic_tree",
+        "T6": "test_t06_tree_estimator",
+        "T7": "test_t07_soft_acceptance",
+        "T11": "test_t11_lr0",
+        "TP": "test_probe_mechanism_tiny"
+      },
+      "stage0_needs": [
+        "T8",
+        "T9",
+        "T12"
+      ],
+      "note": "G0.1 = every test of required_tests and tree_path_tests exits 0 (gate.py run-tests writes tests.json); T2 includes the batched tree builder vs the sequential replay; T17-T19 added 2026-12-02 (G0.13 check, gate-input assembly, train.py defaults)"
+    },
+    "g0_3": {
+      "what": "A0 drafter-only fp16 replay of B (dmax 8) vs the recorded motivation traces",
+      "min_agreement": 0.99,
+      "max_abs_tau_ratio_dev": 0.003,
+      "budgets": [
+        "3x30",
+        "5x40",
+        "7x50"
+      ],
+      "compare_label": "g03",
+      "fallback": "trace-mode replay (trace.py --stages trace --dmax 8 --spec-model-path) which must itself pass for A0; else replay INCONCLUSIVE"
+    },
+    "g0_5": {
+      "what": "batched builder vs sequential replay on V roots for A0 and every selected final checkpoint",
+      "min_agreement": 0.99,
+      "compare_label_prefix": "g05:",
+      "if_fails": "that checkpoint's V-score is recomputed with the sequential replay"
+    },
+    "g0_6": {
+      "what": "label mismatches argmax p_t != z_{t+1}",
+      "max_mismatch_rate": 0.005,
+      "sets": [
+        "train",
+        "v",
+        "b"
+      ]
+    },
+    "g0_8": {
+      "what": "simulator vs live (A0, S4, R2 on B)",
+      "a_max_abs_ratio_dev": 0.01,
+      "b_max_abs_ratio_diff_vs_a0": 0.01,
+      "c_max_abs_pool_diff_points": 1.0,
+      "budgets": [
+        "3x30",
+        "5x40"
+      ],
+      "report_only": [
+        "7x50"
+      ],
+      "arms": [
+        "A0",
+        "S4",
+        "R2"
+      ],
+      "if_fails_3x30": "the G1/G2 endpoint becomes live tau at 3x30 for every arm compared",
+      "if_fails_5x40": "the depth route uses live 5x40 tau (live runs of S4d and R2d added)"
+    },
+    "g0_13": {
+      "what": "bf16 training trees vs fp16 deployed trees on V roots at A0",
+      "min_agreement": 0.98,
+      "budgets": [
+        "3x30",
+        "5x40"
+      ],
+      "fallbacks": [
+        "fp32_tf32",
+        "fp16"
+      ],
+      "writer": "g013.py: training construction (bf16 autocast on the fp32 master weights; fp32_tf32 = construct_fp32; fp16 = the fp16 copy with the deployed rounding) vs the deployed fp16 topK_genrate trees of the stage-1 sequential V replay, per eligible V root; one check appended per construction"
+    },
+    "hygiene": {
+      "max_orphan_share_of_roots": 0.001,
+      "max_tie_share_of_trees": 0.01,
+      "nonfinite_allowed": 0,
+      "if_fails": "that arm's tau comes from live runs",
+      "required_keys": 17
+    },
+    "lossless": {
+      "delta_clip": [
+        0.05,
+        0.1
+      ],
+      "rule": "a divergence is at a near-tie if the fp32 top-2 gap <= delta, delta = the largest gap among A0's own divergences clipped to delta_clip; a divergence not at a near-tie makes the arm's live numbers INCONCLUSIVE; promoted to a gate only when live tau is the endpoint",
+      "references": [
+        "motivation sweep baseline",
+        "gen_greedy target records"
+      ],
+      "majority": "prompts where the references disagree are excluded and counted"
+    }
+  },
+  "g1": {
+    "what": "training headroom: Delta_pool(X*, A0) on B at 3x30",
+    "min_delta_pool_pct": 2.0,
+    "budget": "3x30",
+    "if_fails": "NO-HEADROOM (no rescue); G2 computed and reported, only a GO-candidate is acted on",
+    "depth": {
+      "what": "G1-D = Delta_pool(XD*, A0) at 5x40",
+      "min_delta_pool_pct": 2.0,
+      "budget": "5x40"
+    }
+  },
+  "g2": {
+    "pair": [
+      "R2",
+      "S4"
+    ],
+    "budget": "3x30",
+    "go_candidate": {
+      "min_delta_set_pct": 5.0,
+      "min_sets": 2,
+      "lb_gt": 0.0,
+      "min_every_set_pct": -1.0
+    },
+    "kill": {
+      "max_delta_set_pct": 2.0,
+      "all_sets": true,
+      "requires": [
+        "G1 PASS",
+        "mechanics PASS (M-R2)"
+      ]
+    },
+    "gray": "anything else (terminal; new runs need a new decision)",
+    "labels": {
+      "kill_strong": {
+        "max_pool_ub_pct": 2.0
+      },
+      "strong_go": {
+        "min_delta_set_pct": 8.0,
+        "min_sets": 2
+      },
+      "tree_pg_not_effective": "GRAY because M-R2 failed",
+      "supervised_flag": "S2 has a higher pooled B tau than S4: Delta_pool(R2, S2) reported next to Delta_pool(R2, S4)"
+    },
+    "sensitivity": "every G1, G2 and depth statistic recomputed with tau^-last; class changes flagged; the registered outcome stands"
+  },
+  "depth_route": {
+    "pair": [
+      "R2d",
+      "S4d"
+    ],
+    "budget": "5x40",
+    "go_d": "G2 (a) and (b) at 5x40",
+    "kill_d": {
+      "max_delta_set_pct": 2.0,
+      "requires": [
+        "G1-D PASS",
+        "mechanics PASS (3x30 probe)"
+      ]
+    },
+    "speed_qualifier": {
+      "min_delta_pool_pct": 3.5,
+      "lb_gt": 0.0,
+      "compares": "R2d's simulated decode tok/s at its V-chosen best budget vs S4d's at its best budget"
+    },
+    "also_reported": "Delta(R2, S4) replayed at 5x40 and 7x50"
+  },
+  "mechanics": {
+    "what": "tree-pair mechanics probe (M-R2 decides whether a KILL may be declared)",
+    "arms": [
+      "S2",
+      "S4",
+      "R2"
+    ],
+    "steps": [
+      0,
+      1000,
+      2000
+    ],
+    "probe_sequences": 64,
+    "sampled_trees": 16,
+    "common_random_numbers": true,
+    "quantities": {
+      "A_det": "mean accepted length of the deterministic fp16 deployed tree",
+      "J_beta": "mean reward of the stochastic tree at the run's beta",
+      "A_tilde": "mean soft acceptance at the run's beta"
+    },
+    "rise": "r_X(Q) = Q(X, step 2000) / Q(A0) - 1",
+    "m_r2": {
+      "min_rise_diff_points": 1.0,
+      "min_se_multiple": 2.0,
+      "min_advantage_share": 0.15,
+      "advantage_window_steps": 100,
+      "quantity": "J_beta",
+      "against": "S2"
+    },
+    "m_s4": {
+      "min_rise_diff_points": 1.0,
+      "min_se_multiple": 2.0,
+      "quantity": "A_tilde",
+      "against": "S2",
+      "blocks_kill": false
+    },
+    "se": "sequence-cluster bootstrap over the 64 probe sequences, 2,000 replicates, seed 20261130",
+    "if_m_r2_fails": "KILL cannot be declared; GRAY with the label 'tree PG not effective'",
+    "if_missing": "INCONCLUSIVE: an absent or unreadable mechanics input is not a failed M-R2; it is written by assemble_gate_inputs.py mechanics from the runs' probe files before B is opened",
+    "writer": "assemble_gate_inputs.py mechanics (quantities schema: A0 + <arm>@<step>, per-sequence sums and root counts, R2's advantage share from summary.json)",
+    "a_det_rounding": "the deterministic tree rounds log q and the cumulative sums to fp16 as deployed (probe.py score_dtype)"
+  },
+  "signature": {
+    "what": "framing rule: 'RL handles the non-differentiable tree selection' (does not change the outcome)",
+    "min_msel_minus_nsel_points": 10.0,
+    "lb_gt": 0.0,
+    "stop_shift": "R2's cut+beam share lower than S4's (95 % UB of the difference < 0) and its top-8-miss share not lower (95 % UB >= 0)",
+    "depth_margin": "Delta_pool(R2d, S4d) at 5x40 >= Delta_pool(R2, S4) at 3x30 (point estimates)"
+  },
+  "m2_diagnostic": {
+    "what": "cosine between grad A_tilde (S4, beta 0.5) and a K=256 REINFORCE estimate of grad E_pi[A_hat] (R2) at A0 on 32 V sequences, disattenuated by split halves; R2's gradient SNR at K=8",
+    "reading": {
+      "kill_predicted_if_cos_ge": 0.9,
+      "relaxation_biased_if_cos_le": 0.75
+    },
+    "gating": false,
+    "sequences": "32 V sequences, 8 per task in manifest order (mechanism.py --per-task 8)",
+    "cost": "about 40 GPU-min by the section 11 cost model (32 sequences x 256 trees with gradient), up to 45 GB host memory at K = 256 (--groups bounds it)"
+  },
+  "readouts": [
+    "tau at the five budgets",
+    "per-prompt mean tau",
+    "tau on cycles before loop_start",
+    "tokens per cycle",
+    "tau^-last",
+    "zero-cycle prompts",
+    "speed frontier",
+    "headroom-normalised gain",
+    "stop causes and near-miss gaps",
+    "own-feature accuracy",
+    "M_sel / N_sel",
+    "stop-cause shift",
+    "hygiene",
+    "ScienceQA tau by subject",
+    "losslessness readout",
+    "live tok/s both conventions"
+  ],
+  "outcomes": {
+    "INCONCLUSIVE": "a required G0 check failed or is missing",
+    "NO-HEADROOM": "G1 failed",
+    "KILL": "G2 KILL (scope: continued training from A0, 12,000 sequence passes, bench-template T=0 data, tree terms at 3x30 / 5x40, one estimator at fixed beta, K=8, K'=32, one seed; does not rule out a true effect of +1 to +2 %)",
+    "GRAY": "neither; terminal in this gate",
+    "GO-candidate": "G2 passed; confirmation (seeds, sealed set, controls, live speed) is a new decision"
+  },
+  "replay": {
+    "sequential": "replay.sequential_capture: deployed Model.topK_genrate at every root, fp16 on a GPU, dmax 8, every candidate kept (TraceRecorder)",
+    "batched": "replay.batched_capture (--batched): unroll.prefix_pass + tree.build_trees without gradient, T = C + 1, scores rounded to the drafter's dtype; V replays (dmax 3 screening, dmax 8 main)",
+    "npz": "trace.py format; one placeholder pending tree (root -1, score -1e30) after the m real trees so that n_trees == len(out_tokens) + 1; the rollout never reads it",
+    "trajectory_cover": "B trajectories = the motivation traces' out_tokens (521 tokens); a cap-limited rollout needs max_new_tokens + dmax + 1 tokens"
+  },
+  "inputs": {
+    "eval_tau": "eval_tau.json from `python -m vispec.drafter_rl.eval_tau --replay A0=<B root> --replay S2=... --replay S4=... --replay R2=... --replay S4d=... --replay R2d=... --live A0=<live root> --live S4=... --live R2=... --v-replay <arm>=<V dir> ... --compare g03:<set>=<A0 fp16 replay>/<set>,<motivation trace>/<set> --compare g05:<arm>=<batched V>,<sequential V> --out-dir <dir>`",
+    "selection": "selection.json from `python -m vispec.drafter_rl.assemble_gate_inputs selection --screening ARM:LABEL=<out> ... --main ARM=<out> ... --out selection.json` {x_star, xd_star, v_scores, v_scores_5x40, flat_flags, beta, beta_fallback, screening, main, checkpoint_hashes, g05_sequential_vscore: [arms whose V-score was recomputed sequentially]}; --x-star/--xd-star override",
+    "mechanics": "mechanics.json from `python -m vispec.drafter_rl.assemble_gate_inputs mechanics --run S2=<out> --run S4=<out> --run R2=<out> --a0 <A0 probe json> --out mechanics.json` (or probe.py compare): {quantities: {J_beta|A_tilde|A_det: {A0 | <arm>@<step>: {sum: [64 per-sequence sums over roots], n_roots: [64]}}}, advantage_share_first_100: {R2: share}} (gate computes the rises and the 2,000-replicate sequence bootstrap SE, seed 20261130) or {rise_diff: {J_beta: {'R2@2000 - S2@2000': {diff_points, se_points}}, A_tilde: {...}}, advantage_share_first_100}; missing -> INCONCLUSIVE",
+    "tests": "tests.json from `python -m vispec.drafter_rl.gate run-tests --config gate_config.json --out tests.json`",
+    "g06": "--g06 train=<features dir> --g06 v=<features dir> --g06 b=<dir>,<dir>,... (index.jsonl rows with mismatch and m) or json {mismatch, positions}",
+    "g013": "g013.json {checks: [{construction: bf16|fp32_tf32|fp16, budgets: {3x30: {agree, roots, share}, 5x40: {...}}, meta}]} from `python -m vispec.drafter_rl.g013 --checkpoint A0 --base-model-path <llava> --features <V features> --manifest v.json --deployed-replay <A0 sequential V replay> --out g013.json --construction bf16` (append --construction fp32_tf32 after a failure)",
+    "live_summaries": "--live-summary A0=<eval_live out>/summary.json --live-summary S4=... --live-summary R2=... (losslessness readout; A0 sets delta)",
+    "code_hash": "CODE_HASH.txt written by `python -m vispec.drafter_rl.gate hash --config gate_config.json --prereg PREREG.md --write CODE_HASH.txt` at the freeze; gate.py run --code-hash refuses a mismatch unless --allow-hash-mismatch REASON",
+    "outputs": "gate.json (every number), gate.md (tables), g2_decision.json (outcome, labels, endpoints)",
+    "cost_projection": "cost_projection.json from `python -m vispec.drafter_rl.assemble_gate_inputs cost --smoke ARM=<smoke out> ... --max-gpu-h 50` (the cost-overrun rule of section 8.6: steps 1,500 / 375 above 50 GPU-h)",
+    "launchers": "vispec_data/drafter_rl/stage0.sh; vispec/drafter_rl/scripts/stage1.sh, freeze.sh, stage2.sh, stage3.sh, stage4.sh (HANDOFF.md)"
+  }
+}

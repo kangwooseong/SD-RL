@@ -1,0 +1,14 @@
+loaded in 6.3s: {'coco_caption': 50, 'sqa': 50, 'textvqa': 96, 'docvqa': 50}
+threshold 0.1
+N=246  (position-level decision agreement with rule shown as share)
+warm_oracle_ppo      vs rule: +0.17%  90%CI [+0.07, +0.26]  TOST(+-1%) PASS  per-ds {'coco_c': np.float64(-0.03), 'sqa': np.float64(0.25), 'textvq': np.float64(0.26), 'docvqa': np.float64(0.19)}  agree 0.882
+warm_gain_ppo        vs rule: +0.14%  90%CI [+0.05, +0.24]  TOST(+-1%) PASS  per-ds {'coco_c': np.float64(-0.08), 'sqa': np.float64(0.18), 'textvq': np.float64(0.24), 'docvqa': np.float64(0.22)}  agree 0.879
+cold1125_oracle      vs rule: -6.14%  90%CI [-6.38, -5.90]  TOST fail  per-ds {'coco_c': np.float64(-4.23), 'sqa': np.float64(-6.13), 'textvq': np.float64(-7.11), 'docvqa': np.float64(-7.11)}  agree 0.201
+cold_probe_u90       vs rule: -0.34%  90%CI [-0.59, -0.08]  TOST(+-1%) PASS  per-ds {'coco_c': np.float64(-1.25), 'sqa': np.float64(-0.09), 'textvq': np.float64(-0.38), 'docvqa': np.float64(0.36)}  agree 0.524
+fixed20_d3           vs rule: -2.44%  90%CI [-2.79, -2.05]  TOST fail  per-ds {'coco_c': np.float64(-2.81), 'sqa': np.float64(-1.21), 'textvq': np.float64(-3.57), 'docvqa': np.float64(-2.15)}  agree 0.236
+dp_clairvoyant       vs rule: +9.36%  90%CI [+9.04, +9.69]  TOST fail  per-ds {'coco_c': np.float64(8.72), 'sqa': np.float64(9.48), 'textvq': np.float64(9.16), 'docvqa': np.float64(10.1)}  agree 0.109
+myopic_clairvoyant   vs rule: +8.38%  90%CI [+8.05, +8.70]  TOST fail  per-ds {'coco_c': np.float64(7.88), 'sqa': np.float64(8.29), 'textvq': np.float64(8.19), 'docvqa': np.float64(9.16)}  agree 0.222
+planning share [all, n=246]: full 0.89%  decode-only 1.15%   DP vs rule +9.36%  myopic-clairvoyant vs rule +8.38%
+planning share [vset, n=200]: full 0.92%  decode-only 1.21%   DP vs rule +9.35%  myopic-clairvoyant vs rule +8.34%
+planning share [mot_textvqa, n=46]: full 0.79%  decode-only 0.97%   DP vs rule +9.24%  myopic-clairvoyant vs rule +8.38%
+total 7.0s

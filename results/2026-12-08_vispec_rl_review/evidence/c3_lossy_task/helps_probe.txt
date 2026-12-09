@@ -1,0 +1,45 @@
+## sqa_lea_dev  N=400  lossy configs=15  rows=6000  (5s)
+  helps rate 0.088 (rows 531), hurts rate 0.105 (rows 633); prompts with >=1 helping config 110
+  AUROC helps GB 0.615 [0.552, 0.675] | LR 0.597 [0.532, 0.655] | config-only 0.478
+  AUROC hurts GB 0.704 [0.65, 0.757];  corr(p_helps, p_hurts) 0.29
+  direction AUROC among changed rows (helps vs hurts, score p_helps-p_hurts) 0.632 [0.544, 0.705] n=1164 pos=531
+  lossless exact@5x40 wrong/below-50 predictable ex ante: AUROC 0.661 [0.59, 0.726] (rate 0.485)
+  router th 0.00: moved 0.54, task -3.00 pts [-6.0, 0.0], per-request wall vs rule -2.78%
+  router th 0.05: moved 0.20, task -0.50 pts [-2.5, 1.5], per-request wall vs rule -1.36%
+  router th 0.10: moved 0.08, task +0.25 pts [-1.25, 1.75], per-request wall vs rule -0.12%
+  router th 0.20: moved 0.02, task +0.25 pts [-0.5, 1.0], per-request wall vs rule +0.10%
+  null   th 0.00: moved 0.40, task +0.25 pts [-2.5, 3.0], per-request wall vs rule -3.08%
+  null   th 0.05: moved 0.18, task -0.25 pts [-2.25, 1.75], per-request wall vs rule -1.80%
+  null   th 0.10: moved 0.08, task -0.25 pts [-1.25, 0.75], per-request wall vs rule -0.47%
+  null   th 0.20: moved 0.01, task +0.00 pts [0.0, 0.0], per-request wall vs rule -0.29%
+  census single swaps 602: helps 37, hurts 53
+## docvqa_dev  N=250  lossy configs=15  rows=3750  (8s)
+  helps rate 0.052 (rows 195), hurts rate 0.099 (rows 370); prompts with >=1 helping config 43
+  AUROC helps GB 0.653 [0.573, 0.722] | LR 0.573 [0.473, 0.716] | config-only 0.514
+  AUROC hurts GB 0.561 [0.495, 0.639];  corr(p_helps, p_hurts) -0.13
+  direction AUROC among changed rows (helps vs hurts, score p_helps-p_hurts) 0.609 [0.515, 0.695] n=565 pos=195
+  lossless exact@5x40 wrong/below-50 predictable ex ante: AUROC 0.571 [0.492, 0.65] (rate 0.324)
+  router th 0.00: moved 0.26, task +0.54 pts [-1.3, 2.41], per-request wall vs rule -0.55%
+  router th 0.05: moved 0.11, task -0.15 pts [-1.55, 1.4], per-request wall vs rule +0.02%
+  router th 0.10: moved 0.05, task -0.40 pts [-1.2, 0.0], per-request wall vs rule +0.28%
+  router th 0.20: moved 0.01, task +0.00 pts [0.0, 0.0], per-request wall vs rule +0.48%
+  null   th 0.00: moved 0.32, task -2.75 pts [-4.84, -0.92], per-request wall vs rule +1.44%
+  null   th 0.05: moved 0.14, task -0.93 pts [-2.1, -0.02], per-request wall vs rule +0.07%
+  null   th 0.10: moved 0.07, task -0.27 pts [-0.8, 0.0], per-request wall vs rule +0.57%
+  null   th 0.20: moved 0.01, task +0.00 pts [0.0, 0.0], per-request wall vs rule +0.02%
+  census single swaps 222: helps 9, hurts 23
+## coco17_dev  N=150  lossy configs=15  rows=2250  (10s)
+  helps rate 0.074 (rows 166), hurts rate 0.270 (rows 607); prompts with >=1 helping config 32
+  AUROC helps GB 0.480 [0.351, 0.619] | LR 0.530 [0.401, 0.655] | config-only 0.509
+  AUROC hurts GB 0.545 [0.487, 0.601];  corr(p_helps, p_hurts) 0.21
+  direction AUROC among changed rows (helps vs hurts, score p_helps-p_hurts) 0.437 [0.334, 0.55] n=772 pos=166
+  router th 0.00: moved 0.02, CHAIR_i +0.00 [0.0, 0.0] recall -0.17 [-0.5, 0.0], per-request wall vs rule -0.40%
+  router th 0.05: moved 0.01, CHAIR_i +0.00 [0.0, 0.0] recall -0.17 [-0.67, 0.0], per-request wall vs rule -0.25%
+  router th 0.10: moved 0.01, CHAIR_i +0.00 [0.0, 0.0] recall -0.17 [-0.5, 0.0], per-request wall vs rule -0.25%
+  router th 0.20: moved 0.01, CHAIR_i +0.00 [0.0, 0.0] recall +0.00 [0.0, 0.0], per-request wall vs rule -0.14%
+  null   th 0.00: moved 0.07, CHAIR_i -0.89 [-1.89, -0.11] recall +0.37 [-0.38, 1.33], per-request wall vs rule -1.59%
+  null   th 0.05: moved 0.03, CHAIR_i +0.00 [0.0, 0.0] recall -0.19 [-0.57, 0.0], per-request wall vs rule -1.04%
+  null   th 0.10: moved 0.01, CHAIR_i +0.00 [0.0, 0.0] recall +0.00 [0.0, 0.0], per-request wall vs rule -0.39%
+  null   th 0.20: moved 0.00, CHAIR_i +0.00 [0.0, 0.0] recall +0.00 [0.0, 0.0], per-request wall vs rule +0.00%
+  census single swaps 292: helps 14, hurts 48
+total 11s

@@ -1,0 +1,3219 @@
+{
+ "a1_ladder_motivation_sim": {
+  "description": "motivation simulator (trace + linear cost model), 100 prompts per dataset, cost model fit on each dataset's profiled prompts; gain vs simulated default (3, 30)",
+  "rows": {
+   "fixed_cv": {
+    "label": "Best fixed budget, cross-validated (5-fold x 20)",
+    "coco_caption": {
+     "value": 3.4090509556864657,
+     "ci95": [
+      2.8924043004919175,
+      3.914664640988649
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:41",
+     "text": "+3.41 [+2.89, +3.91]"
+    },
+    "sqa": {
+     "value": -0.17628683367947318,
+     "ci95": [
+      -0.5318399555615219,
+      0.1692330607722592
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:245",
+     "text": "-0.18 [-0.53, +0.17]"
+    },
+    "textvqa": {
+     "value": 2.3552771970039466,
+     "ci95": [
+      1.5421334261004234,
+      3.2340435324384993
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:449",
+     "text": "+2.36 [+1.54, +3.23]"
+    },
+    "docvqa": {
+     "value": 2.0836718842370594,
+     "ci95": [
+      1.265238874549885,
+      2.926641995257979
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:653",
+     "text": "+2.08 [+1.27, +2.93]"
+    },
+    "mean_over_datasets": {
+     "value": 1.9179283008119996,
+     "ci95": [
+      1.5823807120955282,
+      2.2493546434038834
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:834",
+     "text": "+1.92 [+1.58, +2.25]"
+    }
+   },
+   "rule_cv": {
+    "label": "Confidence-threshold depth rule, cross-validated",
+    "coco_caption": {
+     "value": 5.092264936313096,
+     "ci95": [
+      4.5023757909353055,
+      5.660408617545672
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:55",
+     "text": "+5.09 [+4.50, +5.66]"
+    },
+    "sqa": {
+     "value": 2.43386071118763,
+     "ci95": [
+      1.7160434221688088,
+      3.1191606236605036
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:259",
+     "text": "+2.43 [+1.72, +3.12]"
+    },
+    "textvqa": {
+     "value": 6.575714319819004,
+     "ci95": [
+      5.2527949536190075,
+      8.149734519655158
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:463",
+     "text": "+6.58 [+5.25, +8.15]"
+    },
+    "docvqa": {
+     "value": 6.237420983149833,
+     "ci95": [
+      4.983419546119175,
+      7.541355608196735
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:667",
+     "text": "+6.24 [+4.98, +7.54]"
+    },
+    "mean_over_datasets": {
+     "value": 5.0848152376173905,
+     "ci95": [
+      4.559200494751682,
+      5.627425937626303
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:848",
+     "text": "+5.08 [+4.56, +5.63]"
+    }
+   },
+   "one_cycle_clairvoyant_36": {
+    "label": "One-cycle (myopic) clairvoyant, 36 budgets",
+    "coco_caption": {
+     "value": 18.85628852473824,
+     "ci95": [
+      18.21282272962935,
+      19.500005041572937
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:76",
+     "text": "+18.86 [+18.21, +19.50]"
+    },
+    "sqa": {
+     "value": 14.57760685619045,
+     "ci95": [
+      13.466099301002314,
+      15.616708950130775
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:280",
+     "text": "+14.58 [+13.47, +15.62]"
+    },
+    "textvqa": {
+     "value": 21.84360023920613,
+     "ci95": [
+      20.71107553442626,
+      23.061692144044653
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:484",
+     "text": "+21.84 [+20.71, +23.06]"
+    },
+    "docvqa": {
+     "value": 21.98274002309446,
+     "ci95": [
+      20.794298562955202,
+      23.14117010292054
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:688",
+     "text": "+21.98 [+20.79, +23.14]"
+    },
+    "mean_over_datasets": {
+     "value": 19.31505891080732,
+     "ci95": [
+      18.787037268528717,
+      19.82963546497707
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:869",
+     "text": "+19.32 [+18.79, +19.83]"
+    }
+   },
+   "dp_oracle_36": {
+    "label": "DP hindsight oracle, 36 budgets",
+    "coco_caption": {
+     "value": 23.029855691712164,
+     "ci95": [
+      22.4166454015714,
+      23.65053371771029
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:69",
+     "text": "+23.03 [+22.42, +23.65]"
+    },
+    "sqa": {
+     "value": 17.665220551188355,
+     "ci95": [
+      16.39341421982257,
+      18.833401665792003
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:273",
+     "text": "+17.67 [+16.39, +18.83]"
+    },
+    "textvqa": {
+     "value": 25.873843409430684,
+     "ci95": [
+      24.860749287223342,
+      26.93507391391111
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:477",
+     "text": "+25.87 [+24.86, +26.94]"
+    },
+    "docvqa": {
+     "value": 26.019368319575054,
+     "ci95": [
+      24.830476852472,
+      27.121179356723797
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:681",
+     "text": "+26.02 [+24.83, +27.12]"
+    },
+    "mean_over_datasets": {
+     "value": 23.147071992976564,
+     "ci95": [
+      22.62365763487342,
+      23.642064029241485
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:862",
+     "text": "+23.15 [+22.62, +23.64]"
+    }
+   },
+   "dp_oracle_extended": {
+    "label": "DP hindsight oracle, extended 64 budgets",
+    "coco_caption": {
+     "value": 24.567657270351418,
+     "ci95": [
+      23.888934168856583,
+      25.261623275454536
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:97",
+     "text": "+24.57 [+23.89, +25.26]"
+    },
+    "sqa": {
+     "value": 18.55534922686244,
+     "ci95": [
+      17.18194473005635,
+      19.815522141002145
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:301",
+     "text": "+18.56 [+17.18, +19.82]"
+    },
+    "textvqa": {
+     "value": 27.788230859653297,
+     "ci95": [
+      26.385937823794247,
+      29.348073980281523
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:505",
+     "text": "+27.79 [+26.39, +29.35]"
+    },
+    "docvqa": {
+     "value": 27.81063868039835,
+     "ci95": [
+      26.329081353955495,
+      29.241574299313562
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:709",
+     "text": "+27.81 [+26.33, +29.24]"
+    },
+    "mean_over_datasets": {
+     "value": 24.680469009316376,
+     "ci95": [
+      24.03052518178115,
+      25.306545764146446
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:890",
+     "text": "+24.68 [+24.03, +25.31]"
+    }
+   },
+   "fixed_best_insample": {
+    "label": "Best fixed budget, in-sample pick",
+    "coco_caption": {
+     "value": 3.4090509556864657,
+     "ci95": [
+      2.892404300491917,
+      3.914664640988649
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:34",
+     "text": "+3.41 [+2.89, +3.91]"
+    },
+    "sqa": {
+     "value": 0.04822091709886234,
+     "ci95": [
+      -0.5115980971076897,
+      0.6015855792580925
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:238",
+     "text": "+0.05 [-0.51, +0.60]"
+    },
+    "textvqa": {
+     "value": 2.3552771970039466,
+     "ci95": [
+      1.5421334261004234,
+      3.2340435324384775
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:442",
+     "text": "+2.36 [+1.54, +3.23]"
+    },
+    "docvqa": {
+     "value": 2.1010418440112533,
+     "ci95": [
+      1.2731453513773945,
+      2.9546371543090553
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:646",
+     "text": "+2.10 [+1.27, +2.95]"
+    },
+    "mean_over_datasets": {
+     "value": 1.978397728450132,
+     "ci95": [
+      1.6226836048484425,
+      2.3249576369152978
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:827",
+     "text": "+1.98 [+1.62, +2.32]"
+    }
+   },
+   "rule_insample": {
+    "label": "Confidence rule, in-sample pick",
+    "coco_caption": {
+     "value": 5.092264936313096,
+     "ci95": [
+      4.502375790935305,
+      5.660408617545672
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:48",
+     "text": "+5.09 [+4.50, +5.66]"
+    },
+    "sqa": {
+     "value": 2.43386071118763,
+     "ci95": [
+      1.7160434221688088,
+      3.1191606236604597
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:252",
+     "text": "+2.43 [+1.72, +3.12]"
+    },
+    "textvqa": {
+     "value": 6.703022361408606,
+     "ci95": [
+      5.361344537067571,
+      8.284305971551161
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:456",
+     "text": "+6.70 [+5.36, +8.28]"
+    },
+    "docvqa": {
+     "value": 6.237420983149833,
+     "ci95": [
+      4.983419546119196,
+      7.541355608196735
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:660",
+     "text": "+6.24 [+4.98, +7.54]"
+    },
+    "mean_over_datasets": {
+     "value": 5.116642248014791,
+     "ci95": [
+      4.58708730940149,
+      5.654010450719928
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:841",
+     "text": "+5.12 [+4.59, +5.65]"
+    }
+   },
+   "best_fixed_per_prompt_oracle": {
+    "label": "Best fixed budget per prompt (hindsight)",
+    "coco_caption": {
+     "value": 4.79280222826457,
+     "ci95": [
+      4.325834917206651,
+      5.247000553798226
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:62",
+     "text": "+4.79 [+4.33, +5.25]"
+    },
+    "sqa": {
+     "value": 2.608698592805636,
+     "ci95": [
+      2.0885069061401165,
+      3.169482618886684
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:266",
+     "text": "+2.61 [+2.09, +3.17]"
+    },
+    "textvqa": {
+     "value": 4.408378086789955,
+     "ci95": [
+      3.0573205461683823,
+      6.0654283445282475
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:470",
+     "text": "+4.41 [+3.06, +6.07]"
+    },
+    "docvqa": {
+     "value": 4.321085186922002,
+     "ci95": [
+      3.254730290613692,
+      5.4574446677277075
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:674",
+     "text": "+4.32 [+3.25, +5.46]"
+    },
+    "mean_over_datasets": {
+     "value": 4.03274102369554,
+     "ci95": [
+      3.552999795918651,
+      4.556408011681939
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:855",
+     "text": "+4.03 [+3.55, +4.56]"
+    }
+   },
+   "one_cycle_clairvoyant_depth_only_size30": {
+    "label": "One-cycle clairvoyant, depth only (size 30)",
+    "coco_caption": {
+     "value": 12.54601997674869,
+     "ci95": [
+      11.969510690734516,
+      13.108688246901027
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:90",
+     "text": "+12.55 [+11.97, +13.11]"
+    },
+    "sqa": {
+     "value": 8.87081660848217,
+     "ci95": [
+      7.9781167206747625,
+      9.720368831479995
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:294",
+     "text": "+8.87 [+7.98, +9.72]"
+    },
+    "textvqa": {
+     "value": 13.93448385280307,
+     "ci95": [
+      12.955783253324366,
+      15.021090435791143
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:498",
+     "text": "+13.93 [+12.96, +15.02]"
+    },
+    "docvqa": {
+     "value": 13.351566268756887,
+     "ci95": [
+      12.327933736262981,
+      14.366810020013562
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:702",
+     "text": "+13.35 [+12.33, +14.37]"
+    },
+    "mean_over_datasets": {
+     "value": 12.175721676697705,
+     "ci95": [
+      11.729697754180563,
+      12.61759612675143
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:883",
+     "text": "+12.18 [+11.73, +12.62]"
+    }
+   },
+   "dp_oracle_depth_only_size30": {
+    "label": "DP hindsight oracle, depth only (size 30)",
+    "coco_caption": {
+     "value": 13.200709864411309,
+     "ci95": [
+      12.635936981768491,
+      13.755183566857955
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:83",
+     "text": "+13.20 [+12.64, +13.76]"
+    },
+    "sqa": {
+     "value": 9.604749770781051,
+     "ci95": [
+      8.695228896586707,
+      10.469176066597248
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:287",
+     "text": "+9.60 [+8.70, +10.47]"
+    },
+    "textvqa": {
+     "value": 14.44484574900715,
+     "ci95": [
+      13.511900761902497,
+      15.479112237999955
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:491",
+     "text": "+14.44 [+13.51, +15.48]"
+    },
+    "docvqa": {
+     "value": 13.933700582684306,
+     "ci95": [
+      12.948679267786922,
+      14.903177879639896
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:695",
+     "text": "+13.93 [+12.95, +14.90]"
+    },
+    "mean_over_datasets": {
+     "value": 12.796001491720954,
+     "ci95": [
+      12.358514316015736,
+      13.224915196534768
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:876",
+     "text": "+12.80 [+12.36, +13.22]"
+    }
+   },
+   "one_cycle_clairvoyant_extended": {
+    "label": "One-cycle clairvoyant, extended 64 budgets",
+    "coco_caption": {
+     "value": 19.988380179418908,
+     "ci95": [
+      19.30095176933846,
+      20.68296985404147
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:104",
+     "text": "+19.99 [+19.30, +20.68]"
+    },
+    "sqa": {
+     "value": 14.976828059364355,
+     "ci95": [
+      13.847226457179033,
+      16.028859213210374
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:308",
+     "text": "+14.98 [+13.85, +16.03]"
+    },
+    "textvqa": {
+     "value": 23.249265688541755,
+     "ci95": [
+      21.70716808005469,
+      24.973627840287573
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:512",
+     "text": "+23.25 [+21.71, +24.97]"
+    },
+    "docvqa": {
+     "value": 23.255482993831667,
+     "ci95": [
+      21.771818587396986,
+      24.758350525652013
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:716",
+     "text": "+23.26 [+21.77, +24.76]"
+    },
+    "mean_over_datasets": {
+     "value": 20.36748923028917,
+     "ci95": [
+      19.722860896988504,
+      21.006642607410928
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:897",
+     "text": "+20.37 [+19.72, +21.01]"
+    }
+   },
+   "one_cycle_share_of_dp_minus_rule_gap_pct": {
+    "label": "Share of the (DP oracle - CV rule) gap reached by the one-cycle clairvoyant, %",
+    "coco_caption": {
+     "value": 76.73284431624289,
+     "ci95": [
+      75.29624150322063,
+      78.12510883754535
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:112",
+     "text": "76.7 [75.3, 78.1]"
+    },
+    "sqa": {
+     "value": 79.72857494385244,
+     "ci95": [
+      77.21334008963767,
+      82.12431643316708
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:316",
+     "text": "79.7 [77.2, 82.1]"
+    },
+    "textvqa": {
+     "value": 79.1158865633557,
+     "ci95": [
+      77.7356797673572,
+      80.48735223659551
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:520",
+     "text": "79.1 [77.7, 80.5]"
+    },
+    "docvqa": {
+     "value": 79.59438356684025,
+     "ci95": [
+      78.29405482333124,
+      80.87038434166202
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:724",
+     "text": "79.6 [78.3, 80.9]"
+    },
+    "mean_over_datasets": {
+     "value": 78.79292234757283,
+     "ci95": [
+      77.93644629877656,
+      79.63524831439975
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:976",
+     "text": "78.8 [77.9, 79.6]"
+    }
+   }
+  }
+ },
+ "a2_learned_policies_rlsim_test71": {
+  "description": "RL-episode simulator of vispec/rl/oracle_train.py and value_train.py (cost model fit on the 11-25 train split, common token cap) on the 71-prompt test split (20/20/11/20). All policies loaded as selected on the validation split.",
+  "rows": {
+   "fixed20_d3": {
+    "label": "Fixed (depth 3, 20 candidates)",
+    "coco_caption": {
+     "value": 1.3935391311967749,
+     "ci95": [
+      0.8493650082979437,
+      1.9451630847138954
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:997",
+     "text": "+1.39 [+0.85, +1.95]"
+    },
+    "sqa": {
+     "value": -0.07641554646352633,
+     "ci95": [
+      -1.0169284491858053,
+      0.8838092665259586
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1235",
+     "text": "-0.08 [-1.02, +0.88]"
+    },
+    "textvqa": {
+     "value": 2.2182936438927214,
+     "ci95": [
+      1.4526889820808393,
+      2.8909485308055407
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1473",
+     "text": "+2.22 [+1.45, +2.89]"
+    },
+    "docvqa": {
+     "value": 1.8604385381990607,
+     "ci95": [
+      0.8838139055704841,
+      2.7547575590968267
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1711",
+     "text": "+1.86 [+0.88, +2.75]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 1.3489639417062578,
+     "ci95": [
+      0.9403276728997174,
+      1.7461776997869736
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2170",
+     "text": "+1.35 [+0.94, +1.75]"
+    },
+    "pooled_vs_default": {
+     "value": 1.3594763810543364,
+     "ci95": [
+      0.908241481124285,
+      1.7942302588699186
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1950",
+     "text": "+1.36 [+0.91, +1.79]"
+    },
+    "pooled_vs_rule": {
+     "value": -2.7762499859118828,
+     "ci95": [
+      -3.821189749449539,
+      -1.8054854129970228
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2022",
+     "text": "-2.78 [-3.82, -1.81]"
+    }
+   },
+   "rule_tau0.1_b20": {
+    "label": "Confidence rule (tau 0.1, budget 20; val-selected)",
+    "coco_caption": {
+     "value": 5.114236131150762,
+     "ci95": [
+      3.6100148143568083,
+      6.564212519527527
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1004",
+     "text": "+5.11 [+3.61, +6.56]"
+    },
+    "sqa": {
+     "value": -0.02470412983567316,
+     "ci95": [
+      -1.1725810082009362,
+      1.1503624252988351
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1242",
+     "text": "-0.02 [-1.17, +1.15]"
+    },
+    "textvqa": {
+     "value": 5.8249632689102215,
+     "ci95": [
+      2.623531101877067,
+      9.941353145202374
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1480",
+     "text": "+5.82 [+2.62, +9.94]"
+    },
+    "docvqa": {
+     "value": 5.490288101642382,
+     "ci95": [
+      3.574382483499157,
+      8.055862156915477
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1718",
+     "text": "+5.49 [+3.57, +8.06]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 4.101195842966923,
+     "ci95": [
+      2.9840124658782265,
+      5.377334438392932
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2177",
+     "text": "+4.10 [+2.98, +5.38]"
+    },
+    "pooled_vs_default": {
+     "value": 4.2538231310425,
+     "ci95": [
+      3.080851007051775,
+      5.538667572068433
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1957",
+     "text": "+4.25 [+3.08, +5.54]"
+    },
+    "pooled_vs_rule": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2029",
+     "text": "+0.00 [+0.00, +0.00]"
+    }
+   },
+   "warm_oracle_ppo": {
+    "label": "PPO warm-started at the rule, oracle-cost reward (11-25)",
+    "coco_caption": {
+     "value": 5.167477291390443,
+     "ci95": [
+      3.6344155509466702,
+      6.691172476917088
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1011",
+     "text": "+5.17 [+3.63, +6.69]"
+    },
+    "sqa": {
+     "value": 0.775762495698129,
+     "ci95": [
+      -0.6371218166257048,
+      2.1858991253630933
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1249",
+     "text": "+0.78 [-0.64, +2.19]"
+    },
+    "textvqa": {
+     "value": 6.065454577183216,
+     "ci95": [
+      2.9196402067447247,
+      10.128942426106548
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1487",
+     "text": "+6.07 [+2.92, +10.13]"
+    },
+    "docvqa": {
+     "value": 5.47705918214676,
+     "ci95": [
+      3.663849217121225,
+      8.034181367651689
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1725",
+     "text": "+5.48 [+3.66, +8.03]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 4.371438386604637,
+     "ci95": [
+      3.248226348017669,
+      5.649279431821243
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2184",
+     "text": "+4.37 [+3.25, +5.65]"
+    },
+    "pooled_vs_default": {
+     "value": 4.483280583721139,
+     "ci95": [
+      3.330066440964352,
+      5.757985750383392
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1964",
+     "text": "+4.48 [+3.33, +5.76]"
+    },
+    "pooled_vs_rule": {
+     "value": 0.220095000631515,
+     "ci95": [
+      -0.01972767334742026,
+      0.4778751348265086
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2036",
+     "text": "+0.22 [-0.02, +0.48]"
+    }
+   },
+   "warm_gain_ppo": {
+    "label": "PPO warm-started at the rule, token-time reward (11-25)",
+    "coco_caption": {
+     "value": 5.181584908779802,
+     "ci95": [
+      3.6481687737435746,
+      6.700942860354898
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1018",
+     "text": "+5.18 [+3.65, +6.70]"
+    },
+    "sqa": {
+     "value": 0.7627362620610256,
+     "ci95": [
+      -0.6521985764957589,
+      2.180901777143638
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1256",
+     "text": "+0.76 [-0.65, +2.18]"
+    },
+    "textvqa": {
+     "value": 6.067450576095146,
+     "ci95": [
+      2.9244477275054637,
+      10.124062791163015
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1494",
+     "text": "+6.07 [+2.92, +10.12]"
+    },
+    "docvqa": {
+     "value": 5.460458619785835,
+     "ci95": [
+      3.6604711494288713,
+      8.021967891510448
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1732",
+     "text": "+5.46 [+3.66, +8.02]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 4.3680575916804525,
+     "ci95": [
+      3.2483132396033585,
+      5.647206870069309
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2191",
+     "text": "+4.37 [+3.25, +5.65]"
+    },
+    "pooled_vs_default": {
+     "value": 4.481147132633612,
+     "ci95": [
+      3.3283557000176662,
+      5.754398592776256
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1971",
+     "text": "+4.48 [+3.33, +5.75]"
+    },
+    "pooled_vs_rule": {
+     "value": 0.21804859981526814,
+     "ci95": [
+      -0.022905028995702233,
+      0.4770813750124386
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2043",
+     "text": "+0.22 [-0.02, +0.48]"
+    }
+   },
+   "cold1125_oracle_ppo": {
+    "label": "PPO random init, oracle-cost reward, 11-25 run (best val at update 4)",
+    "coco_caption": {
+     "value": -0.14655709418165408,
+     "ci95": [
+      -1.4812141533731806,
+      1.19530324077055
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1025",
+     "text": "-0.15 [-1.48, +1.20]"
+    },
+    "sqa": {
+     "value": -5.622790383106279,
+     "ci95": [
+      -7.4781778117194655,
+      -3.3464075131632787
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1263",
+     "text": "-5.62 [-7.48, -3.35]"
+    },
+    "textvqa": {
+     "value": -0.9894403530332108,
+     "ci95": [
+      -4.267281797336131,
+      3.4851577436808867
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1501",
+     "text": "-0.99 [-4.27, +3.49]"
+    },
+    "docvqa": {
+     "value": -2.2231476675237394,
+     "ci95": [
+      -4.299803667249307,
+      0.5527138008338005
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1739",
+     "text": "-2.22 [-4.30, +0.55]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": -2.245483874461221,
+     "ci95": [
+      -3.470831193327273,
+      -0.7798296726516256
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2198",
+     "text": "-2.25 [-3.47, -0.78]"
+    },
+    "pooled_vs_default": {
+     "value": -2.024190667085024,
+     "ci95": [
+      -3.281058165916707,
+      -0.6537128552075829
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1978",
+     "text": "-2.02 [-3.28, -0.65]"
+    },
+    "pooled_vs_rule": {
+     "value": -6.0218547479417905,
+     "ci95": [
+      -6.553442293852248,
+      -5.501574269424811
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2050",
+     "text": "-6.02 [-6.55, -5.50]"
+    }
+   },
+   "cold1125_gain_ppo": {
+    "label": "PPO random init, token-time reward, 11-25 run",
+    "coco_caption": {
+     "value": -0.12010626416630865,
+     "ci95": [
+      -1.4534740097932293,
+      1.2190519955777683
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1032",
+     "text": "-0.12 [-1.45, +1.22]"
+    },
+    "sqa": {
+     "value": -5.306409233499732,
+     "ci95": [
+      -7.0136888282789,
+      -3.165239428799772
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1270",
+     "text": "-5.31 [-7.01, -3.17]"
+    },
+    "textvqa": {
+     "value": -0.8581072305065218,
+     "ci95": [
+      -4.193033607736691,
+      3.7581547023049615
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1508",
+     "text": "-0.86 [-4.19, +3.76]"
+    },
+    "docvqa": {
+     "value": -2.0295893290523503,
+     "ci95": [
+      -4.089092906076797,
+      0.7525296832097317
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1746",
+     "text": "-2.03 [-4.09, +0.75]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": -2.078553014306228,
+     "ci95": [
+      -3.3051438241704596,
+      -0.5938972337630684
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2205",
+     "text": "-2.08 [-3.31, -0.59]"
+    },
+    "pooled_vs_default": {
+     "value": -1.871805565675233,
+     "ci95": [
+      -3.11685233647389,
+      -0.4955738488604645
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1985",
+     "text": "-1.87 [-3.12, -0.50]"
+    },
+    "pooled_vs_rule": {
+     "value": -5.87568734915177,
+     "ci95": [
+      -6.379856715458186,
+      -5.367898798348221
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2057",
+     "text": "-5.88 [-6.38, -5.37]"
+    }
+   },
+   "cold_probe_oracle_ppo_u90": {
+    "label": "PPO random init, oracle-cost reward, re-run 120 updates (best val at update 90)",
+    "coco_caption": {
+     "value": 3.699017216149092,
+     "ci95": [
+      2.442159173734624,
+      5.009307742804681
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1039",
+     "text": "+3.70 [+2.44, +5.01]"
+    },
+    "sqa": {
+     "value": 1.5311318429529708,
+     "ci95": [
+      0.38593857026108236,
+      2.6611405444093146
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1277",
+     "text": "+1.53 [+0.39, +2.66]"
+    },
+    "textvqa": {
+     "value": 5.811642127734795,
+     "ci95": [
+      3.1349284981534282,
+      9.198223797933817
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1515",
+     "text": "+5.81 [+3.13, +9.20]"
+    },
+    "docvqa": {
+     "value": 5.8192054781154745,
+     "ci95": [
+      4.283454354834172,
+      7.892603085443899
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1753",
+     "text": "+5.82 [+4.28, +7.89]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 4.215249166238083,
+     "ci95": [
+      3.270332751979727,
+      5.278766840717243
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2212",
+     "text": "+4.22 [+3.27, +5.28]"
+    },
+    "pooled_vs_default": {
+     "value": 4.198663590819374,
+     "ci95": [
+      3.253408732907466,
+      5.267775646639394
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1992",
+     "text": "+4.20 [+3.25, +5.27]"
+    },
+    "pooled_vs_rule": {
+     "value": -0.05290888963734863,
+     "ci95": [
+      -0.5911478201713507,
+      0.4900626624091353
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2064",
+     "text": "-0.05 [-0.59, +0.49]"
+    }
+   },
+   "value_one_cycle": {
+    "label": "One-cycle value policy (11-27; regression, see part 3)",
+    "coco_caption": {
+     "value": 5.40307825762496,
+     "ci95": [
+      4.11011131803484,
+      6.769585886297041
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1148",
+     "text": "+5.40 [+4.11, +6.77]"
+    },
+    "sqa": {
+     "value": 0.6378915597500034,
+     "ci95": [
+      -0.5783663038647668,
+      2.0603587049247833
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1386",
+     "text": "+0.64 [-0.58, +2.06]"
+    },
+    "textvqa": {
+     "value": 6.375831860431558,
+     "ci95": [
+      3.285981046311022,
+      10.428652742602296
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1624",
+     "text": "+6.38 [+3.29, +10.43]"
+    },
+    "docvqa": {
+     "value": 6.237864902111712,
+     "ci95": [
+      4.385747732952904,
+      8.570058831519376
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1862",
+     "text": "+6.24 [+4.39, +8.57]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 4.663666644979559,
+     "ci95": [
+      3.5815068281009705,
+      5.922396187676614
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2321",
+     "text": "+4.66 [+3.58, +5.92]"
+    },
+    "pooled_vs_default": {
+     "value": 4.79370321933541,
+     "ci95": [
+      3.664994141252349,
+      6.049109508148713
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2101",
+     "text": "+4.79 [+3.66, +6.05]"
+    },
+    "pooled_vs_rule": {
+     "value": 0.5178515972640296,
+     "ci95": [
+      0.12253561094320965,
+      0.9150761188960281
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2138",
+     "text": "+0.52 [+0.12, +0.92]"
+    }
+   },
+   "value_sequential": {
+    "label": "Sequential value policy (11-27; regression, see part 3)",
+    "coco_caption": {
+     "value": 4.86941042571547,
+     "ci95": [
+      3.347019628334638,
+      6.458846800962582
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1155",
+     "text": "+4.87 [+3.35, +6.46]"
+    },
+    "sqa": {
+     "value": 0.9484023736906488,
+     "ci95": [
+      -0.07655602482348724,
+      2.0160368369701898
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1393",
+     "text": "+0.95 [-0.08, +2.02]"
+    },
+    "textvqa": {
+     "value": 6.246597263983,
+     "ci95": [
+      2.622336930795859,
+      10.712252524338947
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1631",
+     "text": "+6.25 [+2.62, +10.71]"
+    },
+    "docvqa": {
+     "value": 5.880627607791222,
+     "ci95": [
+      4.062930225461808,
+      8.33042008978068
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1869",
+     "text": "+5.88 [+4.06, +8.33]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 4.486259417795085,
+     "ci95": [
+      3.3214009205449226,
+      5.81986363497224
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2328",
+     "text": "+4.49 [+3.32, +5.82]"
+    },
+    "pooled_vs_default": {
+     "value": 4.562339866671095,
+     "ci95": [
+      3.4165193988078353,
+      5.869795663670561
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2108",
+     "text": "+4.56 [+3.42, +5.87]"
+    },
+    "pooled_vs_rule": {
+     "value": 0.2959284622500835,
+     "ci95": [
+      -0.1564604731857466,
+      0.7276378086087915
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2145",
+     "text": "+0.30 [-0.16, +0.73]"
+    }
+   },
+   "one_cycle_clairvoyant_depth_b20": {
+    "label": "One-cycle clairvoyant, depth at budget 20",
+    "coco_caption": {
+     "value": 13.377681409917974,
+     "ci95": [
+      12.052990709453992,
+      14.621281684884854
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1053",
+     "text": "+13.38 [+12.05, +14.62]"
+    },
+    "sqa": {
+     "value": 8.36563801265504,
+     "ci95": [
+      6.364871270798337,
+      10.251854409487288
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1291",
+     "text": "+8.37 [+6.36, +10.25]"
+    },
+    "textvqa": {
+     "value": 14.988246675784001,
+     "ci95": [
+      12.789623952534107,
+      17.430890873047904
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1529",
+     "text": "+14.99 [+12.79, +17.43]"
+    },
+    "docvqa": {
+     "value": 15.076728465586054,
+     "ci95": [
+      13.420973221436837,
+      16.79171969605686
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1767",
+     "text": "+15.08 [+13.42, +16.79]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 12.95207364098577,
+     "ci95": [
+      12.015742801541206,
+      13.891719496471639
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2226",
+     "text": "+12.95 [+12.02, +13.89]"
+    },
+    "pooled_vs_default": {
+     "value": 13.065798115489446,
+     "ci95": [
+      12.012866839747227,
+      14.1183980122283
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2006",
+     "text": "+13.07 [+12.01, +14.12]"
+    },
+    "pooled_vs_rule": {
+     "value": 8.452423824659828,
+     "ci95": [
+      7.606602420858293,
+      9.261298434984782
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2078",
+     "text": "+8.45 [+7.61, +9.26]"
+    }
+   },
+   "dp_clairvoyant_depth_b20": {
+    "label": "DP clairvoyant, depth at budget 20",
+    "coco_caption": {
+     "value": 14.434382280024494,
+     "ci95": [
+      13.080442678185975,
+      15.760578250663759
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1046",
+     "text": "+14.43 [+13.08, +15.76]"
+    },
+    "sqa": {
+     "value": 9.32252442622743,
+     "ci95": [
+      7.495030444082547,
+      11.105865819261865
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1284",
+     "text": "+9.32 [+7.50, +11.11]"
+    },
+    "textvqa": {
+     "value": 15.84202100417298,
+     "ci95": [
+      13.630940912456776,
+      18.281187519305156
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1522",
+     "text": "+15.84 [+13.63, +18.28]"
+    },
+    "docvqa": {
+     "value": 15.944035742551765,
+     "ci95": [
+      14.37577511023475,
+      17.56536173371427
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1760",
+     "text": "+15.94 [+14.38, +17.57]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 13.885740863244166,
+     "ci95": [
+      12.972494857042376,
+      14.816577210309957
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2219",
+     "text": "+13.89 [+12.97, +14.82]"
+    },
+    "pooled_vs_default": {
+     "value": 14.012761147894913,
+     "ci95": [
+      12.973187406836033,
+      15.055908287693065
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1999",
+     "text": "+14.01 [+12.97, +15.06]"
+    },
+    "pooled_vs_rule": {
+     "value": 9.36074833877878,
+     "ci95": [
+      8.553276623420057,
+      10.121147286585359
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2071",
+     "text": "+9.36 [+8.55, +10.12]"
+    }
+   },
+   "value_dp_clairvoyant_16": {
+    "label": "DP clairvoyant over the value policy's 16 (tau, budget) actions",
+    "coco_caption": {
+     "value": 20.15642354360969,
+     "ci95": [
+      18.830646319910194,
+      21.40700618347767
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1162",
+     "text": "+20.16 [+18.83, +21.41]"
+    },
+    "sqa": {
+     "value": 12.782023481922566,
+     "ci95": [
+      10.888650236073206,
+      14.38105974223692
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1400",
+     "text": "+12.78 [+10.89, +14.38]"
+    },
+    "textvqa": {
+     "value": 21.271356013843867,
+     "ci95": [
+      18.309865427463645,
+      24.366318842599604
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1638",
+     "text": "+21.27 [+18.31, +24.37]"
+    },
+    "docvqa": {
+     "value": 21.758756519347067,
+     "ci95": [
+      20.00957279194078,
+      23.436026889259974
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:1876",
+     "text": "+21.76 [+20.01, +23.44]"
+    },
+    "mean_over_datasets_vs_default": {
+     "value": 18.9921398896808,
+     "ci95": [
+      17.952125797457796,
+      20.01744850637601
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2335",
+     "text": "+18.99 [+17.95, +20.02]"
+    },
+    "pooled_vs_default": {
+     "value": 19.22342943108235,
+     "ci95": [
+      18.00818647372641,
+      20.398515493495328
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2115",
+     "text": "+19.22 [+18.01, +20.40]"
+    },
+    "pooled_vs_rule": {
+     "value": 14.358808003830914,
+     "ci95": [
+      13.507072461545357,
+      15.144355972340211
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2152",
+     "text": "+14.36 [+13.51, +15.14]"
+    }
+   }
+  }
+ },
+ "a3_live": {
+  "description": "stored live measurements; gain = 100 * (speedup - 1)",
+  "rows": {
+   "ppo1124_vs_default": {
+    "label": "PPO random init, throughput reward (11-24) / default",
+    "prompts": 400,
+    "coco_caption": {
+     "value": -5.352626744600608,
+     "ci95": [
+      -6.06665548784181,
+      -4.643981206045944
+     ],
+     "source": "results/2026-11-24_ppo/results.json:295",
+     "text": "-5.35 [-6.07, -4.64]"
+    },
+    "sqa": {
+     "value": -3.7856502972322237,
+     "ci95": [
+      -4.641961510281489,
+      -2.9849349754733745
+     ],
+     "source": "results/2026-11-24_ppo/results.json:585",
+     "text": "-3.79 [-4.64, -2.98]"
+    },
+    "textvqa": {
+     "value": -0.833364577488005,
+     "ci95": [
+      -2.3729479279586574,
+      0.9936574572376733
+     ],
+     "source": "results/2026-11-24_ppo/results.json:873",
+     "text": "-0.83 [-2.37, +0.99]"
+    },
+    "docvqa": {
+     "value": -0.5217935833308762,
+     "ci95": [
+      -1.9562093648730294,
+      0.9382841087235416
+     ],
+     "source": "results/2026-11-24_ppo/results.json:1165",
+     "text": "-0.52 [-1.96, +0.94]"
+    },
+    "pooled_over_prompts": {
+     "value": -2.624551398190267,
+     "ci95": [
+      -3.292413633209146,
+      -1.9176947678364753
+     ],
+     "source": "results/2026-11-24_ppo/results.json:1458",
+     "text": "-2.62 [-3.29, -1.92]"
+    }
+   },
+   "rule_vs_default_71": {
+    "label": "Rule / default (11-25 test set)",
+    "prompts": 71,
+    "coco_caption": {
+     "value": 1.8353829428614965,
+     "ci95": [
+      0.5125556318925639,
+      3.1411022166931923
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:194",
+     "text": "+1.84 [+0.51, +3.14]"
+    },
+    "sqa": {
+     "value": -2.1692449375025125,
+     "ci95": [
+      -3.6775170425496384,
+      -0.3975305741727886
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:473",
+     "text": "-2.17 [-3.68, -0.40]"
+    },
+    "textvqa": {
+     "value": 4.112481324584505,
+     "ci95": [
+      1.4742598306443755,
+      7.69449656558876
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:717",
+     "text": "+4.11 [+1.47, +7.69]"
+    },
+    "docvqa": {
+     "value": 2.56812769730832,
+     "ci95": [
+      0.7030726594584369,
+      5.22506406268175
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:970",
+     "text": "+2.57 [+0.70, +5.23]"
+    },
+    "pooled_over_prompts": {
+     "value": 1.6103260620545568,
+     "ci95": [
+      0.5008655344747037,
+      2.8753502966333055
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:40",
+     "text": "+1.61 [+0.50, +2.88]"
+    }
+   },
+   "fixed20_vs_default_71": {
+    "label": "Fixed (3, 20) / default (11-25)",
+    "prompts": 71,
+    "coco_caption": {
+     "value": 0.09507785110205447,
+     "ci95": [
+      -0.7362340001919043,
+      0.9173595824186087
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:180",
+     "text": "+0.10 [-0.74, +0.92]"
+    },
+    "sqa": {
+     "value": -1.7264388977743739,
+     "ci95": [
+      -2.633064648275296,
+      -0.6473197666513553
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:459",
+     "text": "-1.73 [-2.63, -0.65]"
+    },
+    "textvqa": {
+     "value": 2.3488442107368446,
+     "ci95": [
+      0.846342650074905,
+      4.153383385728127
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:703",
+     "text": "+2.35 [+0.85, +4.15]"
+    },
+    "docvqa": {
+     "value": -0.27902038658201844,
+     "ci95": [
+      -1.919479558566095,
+      1.0843104364856249
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:956",
+     "text": "-0.28 [-1.92, +1.08]"
+    },
+    "pooled_over_prompts": {
+     "value": 0.028625817321858982,
+     "ci95": [
+      -0.6480337480825327,
+      0.7376414450030788
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:26",
+     "text": "+0.03 [-0.65, +0.74]"
+    }
+   },
+   "warm_oracle_ppo_vs_default_71": {
+    "label": "Warm-start PPO, oracle reward / default (11-25)",
+    "prompts": 71,
+    "coco_caption": {
+     "value": 2.5226514871348416,
+     "ci95": [
+      0.9811306571103406,
+      4.0906018959052215
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:222",
+     "text": "+2.52 [+0.98, +4.09]"
+    },
+    "sqa": {
+     "value": -1.439894226639571,
+     "ci95": [
+      -3.072856774502608,
+      0.34732639966306156
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:501",
+     "text": "-1.44 [-3.07, +0.35]"
+    },
+    "textvqa": {
+     "value": 4.267399671175487,
+     "ci95": [
+      1.595732514429149,
+      7.841846650935058
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:745",
+     "text": "+4.27 [+1.60, +7.84]"
+    },
+    "docvqa": {
+     "value": 1.9103215352267222,
+     "ci95": [
+      -0.4306365655939892,
+      4.80066806048316
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:998",
+     "text": "+1.91 [-0.43, +4.80]"
+    },
+    "pooled_over_prompts": {
+     "value": 1.8480755650634784,
+     "ci95": [
+      0.6958958563884066,
+      3.1829853855129375
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:68",
+     "text": "+1.85 [+0.70, +3.18]"
+    }
+   },
+   "warm_oracle_ppo_vs_rule_71": {
+    "label": "Warm-start PPO, oracle reward / rule (11-25)",
+    "prompts": 71,
+    "coco_caption": {
+     "value": 0.6748818774108711,
+     "ci95": [
+      -0.5103044711008642,
+      2.2848067284853
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:250",
+     "text": "+0.67 [-0.51, +2.28]"
+    },
+    "sqa": {
+     "value": 0.7455229292639309,
+     "ci95": [
+      0.16060771488337622,
+      1.6370672131913455
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:529",
+     "text": "+0.75 [+0.16, +1.64]"
+    },
+    "textvqa": {
+     "value": 0.14879901489235348,
+     "ci95": [
+      -0.5417126936120398,
+      0.9169076423528377
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:773",
+     "text": "+0.15 [-0.54, +0.92]"
+    },
+    "docvqa": {
+     "value": -0.6413358387732826,
+     "ci95": [
+      -2.2342065327743965,
+      0.2226819765660526
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:1026",
+     "text": "-0.64 [-2.23, +0.22]"
+    },
+    "pooled_over_prompts": {
+     "value": 0.23398163574805952,
+     "ci95": [
+      -0.4034976739562879,
+      0.8669989868271832
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:96",
+     "text": "+0.23 [-0.40, +0.87]"
+    }
+   },
+   "warm_gain_ppo_vs_rule_71": {
+    "label": "Warm-start PPO, token-time reward / rule (11-25)",
+    "prompts": 71,
+    "coco_caption": {
+     "value": 0.6257316947522851,
+     "ci95": [
+      -0.5677747046993531,
+      2.2691383823760125
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:278",
+     "text": "+0.63 [-0.57, +2.27]"
+    },
+    "sqa": {
+     "value": 0.8387408558536924,
+     "ci95": [
+      0.2582300517976366,
+      1.7324088065101106
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:557",
+     "text": "+0.84 [+0.26, +1.73]"
+    },
+    "textvqa": {
+     "value": 0.5752656381884824,
+     "ci95": [
+      0.1345821002763481,
+      1.1752371844480969
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:801",
+     "text": "+0.58 [+0.13, +1.18]"
+    },
+    "docvqa": {
+     "value": 0.1741595629719761,
+     "ci95": [
+      -0.25100855892578045,
+      0.5288312628225711
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:1054",
+     "text": "+0.17 [-0.25, +0.53]"
+    },
+    "pooled_over_prompts": {
+     "value": 0.5373218376233391,
+     "ci95": [
+      0.06467213380492165,
+      1.1349074707931228
+     ],
+     "source": "results/2026-11-25_oracle_rl/results.json:124",
+     "text": "+0.54 [+0.06, +1.13]"
+    }
+   },
+   "history_rule_vs_default_60": {
+    "label": "Rule / default (11-25 history set)",
+    "prompts": 60,
+    "sqa": {
+     "value": -0.778722373778451,
+     "ci95": [
+      -2.374695838688845,
+      0.9125633628171537
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:270",
+     "text": "-0.78 [-2.37, +0.91]"
+    },
+    "docvqa": {
+     "value": 3.581478641776714,
+     "ci95": [
+      1.3147832260850922,
+      6.432598684238755
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:768",
+     "text": "+3.58 [+1.31, +6.43]"
+    },
+    "pooled_over_prompts": {
+     "value": 1.8958199744469884,
+     "ci95": [
+      0.18494938993176557,
+      3.850267710495814
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:29",
+     "text": "+1.90 [+0.18, +3.85]"
+    }
+   },
+   "history_one_cycle_ppo_vs_rule_60": {
+    "label": "One-cycle PPO (gamma 0) / rule (11-25 history)",
+    "prompts": 60,
+    "sqa": {
+     "value": 0.0758968459551923,
+     "ci95": [
+      -0.8563731296178156,
+      0.9968853545545997
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:340",
+     "text": "+0.08 [-0.86, +1.00]"
+    },
+    "docvqa": {
+     "value": 0.2451029208734523,
+     "ci95": [
+      -0.6753654627422057,
+      1.0081378569768873
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:838",
+     "text": "+0.25 [-0.68, +1.01]"
+    },
+    "pooled_over_prompts": {
+     "value": 0.181404667515217,
+     "ci95": [
+      -0.4608989975269151,
+      0.7824128759010618
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:99",
+     "text": "+0.18 [-0.46, +0.78]"
+    }
+   },
+   "history_seq_ppo_vs_one_cycle_60": {
+    "label": "Sequential PPO (gamma 1) / one-cycle PPO (11-25 history)",
+    "prompts": 60,
+    "sqa": {
+     "value": -0.17279544686009674,
+     "ci95": [
+      -1.0928858766391158,
+      0.7633360895556329
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:438",
+     "text": "-0.17 [-1.09, +0.76]"
+    },
+    "docvqa": {
+     "value": -0.2618389763535456,
+     "ci95": [
+      -1.0424478709212814,
+      0.6738115372492359
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:936",
+     "text": "-0.26 [-1.04, +0.67]"
+    },
+    "pooled_over_prompts": {
+     "value": -0.2283535129970593,
+     "ci95": [
+      -0.8282197183667517,
+      0.42868530376301006
+     ],
+     "source": "results/2026-11-25_history_rl/results.json:197",
+     "text": "-0.23 [-0.83, +0.43]"
+    }
+   },
+   "value_rule_vs_default_90": {
+    "label": "Rule / default (11-27 value set)",
+    "prompts": 90,
+    "sqa": {
+     "value": -0.6970372739457775,
+     "ci95": [
+      -2.5460672049441913,
+      1.0279764312975725
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:318",
+     "text": "-0.70 [-2.55, +1.03]"
+    },
+    "docvqa": {
+     "value": 2.883167399340514,
+     "ci95": [
+      0.7816838223172695,
+      5.351722572635387
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:855",
+     "text": "+2.88 [+0.78, +5.35]"
+    },
+    "pooled_over_prompts": {
+     "value": 1.5662828382446703,
+     "ci95": [
+      -0.0239942914324609,
+      3.405291463599247
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:50",
+     "text": "+1.57 [-0.02, +3.41]"
+    }
+   },
+   "value_one_cycle_vs_rule_90": {
+    "label": "One-cycle value policy / rule (11-27)",
+    "prompts": 90,
+    "sqa": {
+     "value": 0.24950839107791278,
+     "ci95": [
+      -1.0151603659243058,
+      1.9223652693164395
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:438",
+     "text": "+0.25 [-1.02, +1.92]"
+    },
+    "docvqa": {
+     "value": 0.704852121968913,
+     "ci95": [
+      -0.6736334816922929,
+      2.410466595750571
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:951",
+     "text": "+0.70 [-0.67, +2.41]"
+    },
+    "pooled_over_prompts": {
+     "value": 0.5410981434309292,
+     "ci95": [
+      -0.5133227563074771,
+      1.7851386751729148
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:170",
+     "text": "+0.54 [-0.51, +1.79]"
+    }
+   },
+   "value_sequential_vs_rule_90": {
+    "label": "Sequential value policy / rule (11-27)",
+    "prompts": 90,
+    "sqa": {
+     "value": -0.19555458924844782,
+     "ci95": [
+      -1.427993955768947,
+      1.3608081538045935
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:414",
+     "text": "-0.20 [-1.43, +1.36]"
+    },
+    "docvqa": {
+     "value": 0.8210182997558269,
+     "ci95": [
+      -0.5345139324438475,
+      2.5172557421751396
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:903",
+     "text": "+0.82 [-0.53, +2.52]"
+    },
+    "pooled_over_prompts": {
+     "value": 0.45543106585994586,
+     "ci95": [
+      -0.5681845552198861,
+      1.7237144694980833
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:146",
+     "text": "+0.46 [-0.57, +1.72]"
+    }
+   },
+   "value_sequential_vs_one_cycle_90": {
+    "label": "Sequential value / one-cycle value (11-27)",
+    "prompts": 90,
+    "sqa": {
+     "value": -0.4439552746634434,
+     "ci95": [
+      -1.5102545460766392,
+      0.5856944304172274
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:462",
+     "text": "-0.44 [-1.51, +0.59]"
+    },
+    "docvqa": {
+     "value": 0.11535310895072204,
+     "ci95": [
+      -0.35574717091005903,
+      0.6026330832346494
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:975",
+     "text": "+0.12 [-0.36, +0.60]"
+    },
+    "pooled_over_prompts": {
+     "value": -0.08520602932819976,
+     "ci95": [
+      -0.5845597579355877,
+      0.37474393281657914
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:194",
+     "text": "-0.09 [-0.58, +0.37]"
+    }
+   },
+   "value_sequential_vs_default_90": {
+    "label": "Sequential value policy / default (11-27)",
+    "prompts": 90,
+    "sqa": {
+     "value": -0.8912287748162551,
+     "ci95": [
+      -2.415935540372849,
+      0.5777461520307003
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:342",
+     "text": "-0.89 [-2.42, +0.58]"
+    },
+    "docvqa": {
+     "value": 3.7278570310575354,
+     "ci95": [
+      1.5210302419119248,
+      6.510725892036295
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:807",
+     "text": "+3.73 [+1.52, +6.51]"
+    },
+    "pooled_over_prompts": {
+     "value": 2.0288472427292037,
+     "ci95": [
+      0.3793194171568093,
+      3.9102097301572103
+     ],
+     "source": "results/2026-11-27_value_rl/results.json:74",
+     "text": "+2.03 [+0.38, +3.91]"
+    }
+   },
+   "bypass_rule_vs_default_60": {
+    "label": "Rule / default (11-30 bypass set)",
+    "prompts": 60,
+    "sqa": {
+     "value": -0.4811965332662038,
+     "ci95": [
+      -1.8163827109534902,
+      1.2286678929696482
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:376",
+     "text": "-0.48 [-1.82, +1.23]"
+    },
+    "docvqa": {
+     "value": 2.7001740367340377,
+     "ci95": [
+      -0.5622795586247675,
+      6.387590587407477
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:583",
+     "text": "+2.70 [-0.56, +6.39]"
+    },
+    "pooled_over_prompts": {
+     "value": 1.3380835803227242,
+     "ci95": [
+      -0.6719147124949587,
+      3.5458457327793402
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:791",
+     "text": "+1.34 [-0.67, +3.55]"
+    }
+   },
+   "bypass_sequential_vs_rule_60": {
+    "label": "Sequential bypass regression / rule (11-30)",
+    "prompts": 60,
+    "sqa": {
+     "value": -0.07308634535501124,
+     "ci95": [
+      -0.1411795330544141,
+      -0.0008349634099791281
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:358",
+     "text": "-0.07 [-0.14, -0.00]"
+    },
+    "docvqa": {
+     "value": -0.1104283694889352,
+     "ci95": [
+      -0.18542893880117983,
+      -0.05029875386619587
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:565",
+     "text": "-0.11 [-0.19, -0.05]"
+    },
+    "pooled_over_prompts": {
+     "value": -0.09472756141415406,
+     "ci95": [
+      -0.1417263957902093,
+      -0.04789920014510729
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:773",
+     "text": "-0.09 [-0.14, -0.05]"
+    }
+   },
+   "bypass_one_cycle_vs_rule_60": {
+    "label": "One-cycle bypass regression / rule (11-30)",
+    "prompts": 60,
+    "sqa": {
+     "value": -0.11896572096422586,
+     "ci95": [
+      -0.1853296942396332,
+      -0.03687852098914757
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:340",
+     "text": "-0.12 [-0.19, -0.04]"
+    },
+    "docvqa": {
+     "value": -0.10907254516004938,
+     "ci95": [
+      -0.1676877604926741,
+      -0.062479457912234526
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:547",
+     "text": "-0.11 [-0.17, -0.06]"
+    },
+    "pooled_over_prompts": {
+     "value": -0.1132322247209383,
+     "ci95": [
+      -0.15670586033840195,
+      -0.07040871303026774
+     ],
+     "source": "vispec_data/bypass_rl/20261130/eval/results.json:755",
+     "text": "-0.11 [-0.16, -0.07]"
+    }
+   },
+   "sweep_fixed_cv_live": {
+    "label": "Best fixed budget, cross-validated (11-23 live sweep, 36 configs)",
+    "prompts": 400,
+    "coco_caption": {
+     "value": 2.372264569526794,
+     "ci95": null,
+     "source": "results/2026-11-23_motivation/results.json:521",
+     "text": "+2.37"
+    },
+    "sqa": {
+     "value": -0.4467820135883094,
+     "ci95": null,
+     "source": "results/2026-11-23_motivation/results.json:1112",
+     "text": "-0.45"
+    },
+    "textvqa": {
+     "value": 2.032342372172957,
+     "ci95": null,
+     "source": "results/2026-11-23_motivation/results.json:1703",
+     "text": "+2.03"
+    },
+    "docvqa": {
+     "value": 0.0938335566978088,
+     "ci95": null,
+     "source": "results/2026-11-23_motivation/results.json:2293",
+     "text": "+0.09"
+    },
+    "mean_over_datasets": {
+     "value": 1.0129146212023126,
+     "ci95": null,
+     "source": "mean of the four cells",
+     "text": "+1.01"
+    }
+   },
+   "sweep_fixed_insample_live": {
+    "label": "Best fixed budget, in-sample pick (11-23 live sweep, optimistic)",
+    "prompts": 400,
+    "coco_caption": {
+     "value": 2.5695109944814165,
+     "ci95": [
+      1.91120775382565,
+      3.2148957573036707
+     ],
+     "source": "results/2026-11-23_motivation/results.json:515",
+     "text": "+2.57 [+1.91, +3.21]"
+    },
+    "sqa": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "source": "results/2026-11-23_motivation/results.json:1106",
+     "text": "+0.00 [+0.00, +0.00]"
+    },
+    "textvqa": {
+     "value": 2.0323423721729794,
+     "ci95": [
+      0.9684705929628556,
+      3.2253988270329215
+     ],
+     "source": "results/2026-11-23_motivation/results.json:1697",
+     "text": "+2.03 [+0.97, +3.23]"
+    },
+    "docvqa": {
+     "value": 1.2497831062891152,
+     "ci95": [
+      0.4063964400244924,
+      2.1431744989144796
+     ],
+     "source": "results/2026-11-23_motivation/results.json:2287",
+     "text": "+1.25 [+0.41, +2.14]"
+    },
+    "mean_over_datasets": {
+     "value": 1.4629091182358778,
+     "ci95": null,
+     "source": "mean of the four cells",
+     "text": "+1.46"
+    }
+   }
+  }
+ },
+ "b_planning_share": {
+  "description": "planning share S in %, per dataset",
+  "rows": {
+   "motivation_coco_caption": {
+    "label": "COCO caption",
+    "36_full_request": {
+     "value": 3.4035474971815414,
+     "ci95": [
+      3.197171443438844,
+      3.616274549365194
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:121",
+     "text": "3.40 [3.20, 3.62]"
+    },
+    "36_decode_only": {
+     "value": 4.758159912114294,
+     "ci95": [
+      4.4656900219145985,
+      5.059271994201712
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:128",
+     "text": "4.76 [4.47, 5.06]"
+    },
+    "36_decode_per_token": {
+     "value": 4.754149898216442,
+     "ci95": [
+      4.457411944929688,
+      5.056992788985598
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:135",
+     "text": "4.75 [4.46, 5.06]"
+    },
+    "depth_only_size30_full_request": {
+     "value": 0.5992382446020441,
+     "ci95": [
+      0.45689421420655957,
+      0.7566435059760472
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:151",
+     "text": "0.60 [0.46, 0.76]"
+    },
+    "depth_only_size30_decode_only": {
+     "value": 0.8200927245470286,
+     "ci95": [
+      0.6250405698084807,
+      1.0370016399390203
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:158",
+     "text": "0.82 [0.63, 1.04]"
+    },
+    "depth_only_size30_decode_per_token": {
+     "value": 0.8159169042752379,
+     "ci95": [
+      0.6205180788863222,
+      1.0330977362411378
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:165",
+     "text": "0.82 [0.62, 1.03]"
+    }
+   },
+   "motivation_sqa": {
+    "label": "ScienceQA",
+    "36_full_request": {
+     "value": 2.4118368985325436,
+     "ci95": [
+      2.0938249604425434,
+      2.727413207030364
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:325",
+     "text": "2.41 [2.09, 2.73]"
+    },
+    "36_decode_only": {
+     "value": 4.389940939299058,
+     "ci95": [
+      3.9486865611269684,
+      4.848851540450017
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:332",
+     "text": "4.39 [3.95, 4.85]"
+    },
+    "36_decode_per_token": {
+     "value": 4.389940939299053,
+     "ci95": [
+      3.948686561126971,
+      4.848851540450025
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:339",
+     "text": "4.39 [3.95, 4.85]"
+    },
+    "depth_only_size30_full_request": {
+     "value": 0.6293559562903581,
+     "ci95": [
+      0.45944808684304334,
+      0.8111881405946891
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:355",
+     "text": "0.63 [0.46, 0.81]"
+    },
+    "depth_only_size30_decode_only": {
+     "value": 1.1041909834249368,
+     "ci95": [
+      0.8278548730838027,
+      1.3992702320070536
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:362",
+     "text": "1.10 [0.83, 1.40]"
+    },
+    "depth_only_size30_decode_per_token": {
+     "value": 1.1041909834249353,
+     "ci95": [
+      0.8278548730838053,
+      1.3992702320070491
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:369",
+     "text": "1.10 [0.83, 1.40]"
+    }
+   },
+   "motivation_textvqa": {
+    "label": "TextVQA",
+    "36_full_request": {
+     "value": 3.4416748132602204,
+     "ci95": [
+      3.1946480021381323,
+      3.6862731831211213
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:529",
+     "text": "3.44 [3.19, 3.69]"
+    },
+    "36_decode_only": {
+     "value": 4.298614351858837,
+     "ci95": [
+      4.000870663467186,
+      4.590507593636053
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:536",
+     "text": "4.30 [4.00, 4.59]"
+    },
+    "36_decode_per_token": {
+     "value": 4.126372213581253,
+     "ci95": [
+      3.8085608577418433,
+      4.438440132537121
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:543",
+     "text": "4.13 [3.81, 4.44]"
+    },
+    "depth_only_size30_full_request": {
+     "value": 0.633436360062073,
+     "ci95": [
+      0.5352294502524966,
+      0.73891480783807
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:559",
+     "text": "0.63 [0.54, 0.74]"
+    },
+    "depth_only_size30_decode_only": {
+     "value": 0.7783497887366502,
+     "ci95": [
+      0.6601165254663995,
+      0.9080797457000491
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:566",
+     "text": "0.78 [0.66, 0.91]"
+    },
+    "depth_only_size30_decode_per_token": {
+     "value": 0.5808372324151434,
+     "ci95": [
+      0.43110002512696255,
+      0.7320542576275816
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:573",
+     "text": "0.58 [0.43, 0.73]"
+    }
+   },
+   "motivation_docvqa": {
+    "label": "DocVQA",
+    "36_full_request": {
+     "value": 3.5542877064741223,
+     "ci95": [
+      3.3360323869149417,
+      3.768219595263186
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:733",
+     "text": "3.55 [3.34, 3.77]"
+    },
+    "36_decode_only": {
+     "value": 4.430676668538282,
+     "ci95": [
+      4.189126869673114,
+      4.675050197163806
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:740",
+     "text": "4.43 [4.19, 4.68]"
+    },
+    "36_decode_per_token": {
+     "value": 4.14840661111342,
+     "ci95": [
+      3.8854539151382532,
+      4.411315236798282
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:747",
+     "text": "4.15 [3.89, 4.41]"
+    },
+    "depth_only_size30_full_request": {
+     "value": 0.8156929999542015,
+     "ci95": [
+      0.7007992150905409,
+      0.94020478020516
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:763",
+     "text": "0.82 [0.70, 0.94]"
+    },
+    "depth_only_size30_decode_only": {
+     "value": 0.9989831997115846,
+     "ci95": [
+      0.8613058932171779,
+      1.1499714627569404
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:770",
+     "text": "1.00 [0.86, 1.15]"
+    },
+    "depth_only_size30_decode_per_token": {
+     "value": 0.695730987655141,
+     "ci95": [
+      0.5302450597643025,
+      0.8680450261458816
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:777",
+     "text": "0.70 [0.53, 0.87]"
+    }
+   },
+   "motivation_mean": {
+    "label": "Mean over datasets",
+    "36_full_request": {
+     "value": 3.202836728862107,
+     "ci95": [
+      3.0765440079802513,
+      3.325132759230102
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:907",
+     "text": "3.20 [3.08, 3.33]"
+    },
+    "36_decode_only": {
+     "value": 4.4693479679526185,
+     "ci95": [
+      4.306114706224383,
+      4.632999026989126
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:914",
+     "text": "4.47 [4.31, 4.63]"
+    },
+    "36_decode_per_token": {
+     "value": 4.354717415552542,
+     "ci95": [
+      4.186027628103381,
+      4.522977093977626
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:921",
+     "text": "4.35 [4.19, 4.52]"
+    },
+    "depth_only_size30_full_request": {
+     "value": 0.6694308902271692,
+     "ci95": [
+      0.6005106643499337,
+      0.7409909631495527
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:930",
+     "text": "0.67 [0.60, 0.74]"
+    },
+    "depth_only_size30_decode_only": {
+     "value": 0.92540417410505,
+     "ci95": [
+      0.826368658559195,
+      1.0293775778516854
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:937",
+     "text": "0.93 [0.83, 1.03]"
+    },
+    "depth_only_size30_decode_per_token": {
+     "value": 0.7991690269426144,
+     "ci95": [
+      0.6960446885667282,
+      0.9074207216003942
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:944",
+     "text": "0.80 [0.70, 0.91]"
+    }
+   },
+   "depth_b20_coco_caption": {
+    "label": "COCO caption",
+    "split_n": 100,
+    "split_full": {
+     "value": 0.8838012182993115,
+     "ci95": [
+      0.7298463066318923,
+      1.0430660263813665
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2399",
+     "text": "0.88 [0.73, 1.04]"
+    },
+    "split_decode": {
+     "value": 1.212670533675356,
+     "ci95": [
+      1.002468357389522,
+      1.4346131706144536
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2406",
+     "text": "1.21 [1.00, 1.43]"
+    },
+    "sealed_n": 50,
+    "sealed_full": {
+     "value": 0.7832423901186227,
+     "ci95": [
+      0.5831819597100236,
+      0.9963009615793915
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2520",
+     "text": "0.78 [0.58, 1.00]"
+    },
+    "sealed_decode": {
+     "value": 1.0971049017983265,
+     "ci95": [
+      0.8154279369044488,
+      1.3939987331828196
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2527",
+     "text": "1.10 [0.82, 1.39]"
+    }
+   },
+   "depth_b20_sqa": {
+    "label": "ScienceQA",
+    "split_n": 100,
+    "split_full": {
+     "value": 0.8944421149799264,
+     "ci95": [
+      0.6880039268237137,
+      1.1214213928283616
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2424",
+     "text": "0.89 [0.69, 1.12]"
+    },
+    "split_decode": {
+     "value": 1.570237275434145,
+     "ci95": [
+      1.1885698893776793,
+      2.0249213549499205
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2431",
+     "text": "1.57 [1.19, 2.02]"
+    },
+    "sealed_n": 50,
+    "sealed_full": {
+     "value": 1.1154246310947988,
+     "ci95": [
+      0.7868822254943478,
+      1.466258311028792
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2549",
+     "text": "1.12 [0.79, 1.47]"
+    },
+    "sealed_decode": {
+     "value": 1.758923010044138,
+     "ci95": [
+      1.2378486952567476,
+      2.341991568995049
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2556",
+     "text": "1.76 [1.24, 2.34]"
+    }
+   },
+   "depth_b20_textvqa": {
+    "label": "TextVQA",
+    "split_n": 54,
+    "split_full": {
+     "value": 0.8462201929633238,
+     "ci95": [
+      0.7013475154909502,
+      1.0064222404951404
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2449",
+     "text": "0.85 [0.70, 1.01]"
+    },
+    "split_decode": {
+     "value": 1.0413734729460982,
+     "ci95": [
+      0.8643778416968857,
+      1.2405142727192533
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2456",
+     "text": "1.04 [0.86, 1.24]"
+    },
+    "sealed_n": 96,
+    "sealed_full": {
+     "value": 0.8866212553152641,
+     "ci95": [
+      0.7705936715926538,
+      1.0047366382602978
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2578",
+     "text": "0.89 [0.77, 1.00]"
+    },
+    "sealed_decode": {
+     "value": 1.1021859920593131,
+     "ci95": [
+      0.9577511109418734,
+      1.2508150634109079
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2585",
+     "text": "1.10 [0.96, 1.25]"
+    }
+   },
+   "depth_b20_docvqa": {
+    "label": "DocVQA",
+    "split_n": 100,
+    "split_full": {
+     "value": 0.884147668816,
+     "ci95": [
+      0.7587625084204684,
+      1.0131250158368024
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2474",
+     "text": "0.88 [0.76, 1.01]"
+    },
+    "split_decode": {
+     "value": 1.0874436058484047,
+     "ci95": [
+      0.9350393885343247,
+      1.2453820844544243
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2481",
+     "text": "1.09 [0.94, 1.25]"
+    },
+    "sealed_n": 50,
+    "sealed_full": {
+     "value": 0.8890382808701649,
+     "ci95": [
+      0.7544119446753967,
+      1.0264772922111463
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2607",
+     "text": "0.89 [0.75, 1.03]"
+    },
+    "sealed_decode": {
+     "value": 1.1230932137134935,
+     "ci95": [
+      0.9627738973679772,
+      1.2938962239944065
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2614",
+     "text": "1.12 [0.96, 1.29]"
+    }
+   },
+   "depth_b20_mean": {
+    "split_full": {
+     "value": 0.8771527987646404,
+     "ci95": [
+      0.794053177767442,
+      0.9649241933292536
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2500",
+     "text": "0.88 [0.79, 0.96]"
+    },
+    "split_decode": {
+     "value": 1.227931221976001,
+     "ci95": [
+      1.0999394131278122,
+      1.3695596101854015
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2507",
+     "text": "1.23 [1.10, 1.37]"
+    },
+    "sealed_pooled_full": {
+     "value": 0.8881618726550536,
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2636"
+    },
+    "sealed_pooled_decode": {
+     "value": 1.1509436004582938,
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2637"
+    }
+   }
+  }
+ },
+ "c_sim_vs_live": {
+  "description": "rule vs default, simulated vs live on the same prompts",
+  "rows": {
+   "coco_caption": {
+    "label": "COCO caption",
+    "prompts": 20,
+    "live_nout": {
+     "value": 1.8353829428614965,
+     "ci95": [
+      0.5311583788405932,
+      3.171704211920441
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2651",
+     "text": "+1.84 [+0.53, +3.17]"
+    },
+    "live_official": {
+     "value": 1.8353829428614965,
+     "ci95": [
+      0.5311583788405932,
+      3.171704211920441
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2644",
+     "text": "+1.84 [+0.53, +3.17]"
+    },
+    "motsim": {
+     "value": 5.149168375576352,
+     "ci95": [
+      3.6685674539109296,
+      6.6015087390201765
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2665",
+     "text": "+5.15 [+3.67, +6.60]"
+    },
+    "motsim_minus_live_nout_pp": {
+     "value": 3.3137854327148553,
+     "ci95": [
+      2.193652990717871,
+      4.763717713603105
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2672",
+     "text": "+3.31 [+2.19, +4.76]"
+    },
+    "rlsim": {
+     "value": 5.114236131150762,
+     "ci95": [
+      3.6282094924393777,
+      6.569997652782492
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2658",
+     "text": "+5.11 [+3.63, +6.57]"
+    },
+    "cycles": {
+     "value": {
+      "live_confidence": 1049.0,
+      "motsim_confidence": 1055.0,
+      "live_default": 1104.0,
+      "motsim_default": 1113.0
+     },
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2879"
+    }
+   },
+   "sqa": {
+    "label": "ScienceQA",
+    "prompts": 20,
+    "live_nout": {
+     "value": -2.1692449375025125,
+     "ci95": [
+      -3.630375452973023,
+      -0.49162526849439075
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2923",
+     "text": "-2.17 [-3.63, -0.49]"
+    },
+    "live_official": {
+     "value": -2.1692449375025125,
+     "ci95": [
+      -3.630375452973023,
+      -0.49162526849439075
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2916",
+     "text": "-2.17 [-3.63, -0.49]"
+    },
+    "motsim": {
+     "value": 0.007073715655292467,
+     "ci95": [
+      -1.1213510595593823,
+      1.1453305753054925
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2937",
+     "text": "+0.01 [-1.12, +1.15]"
+    },
+    "motsim_minus_live_nout_pp": {
+     "value": 2.176318653157805,
+     "ci95": [
+      1.2173993000903511,
+      3.158530312124594
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2944",
+     "text": "+2.18 [+1.22, +3.16]"
+    },
+    "rlsim": {
+     "value": -0.02470412983567316,
+     "ci95": [
+      -1.1611959464869128,
+      1.1205983567485054
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:2930",
+     "text": "-0.02 [-1.16, +1.12]"
+    },
+    "cycles": {
+     "value": {
+      "live_confidence": 378.0,
+      "motsim_confidence": 383.0,
+      "live_default": 376.0,
+      "motsim_default": 378.0
+     },
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3151"
+    }
+   },
+   "textvqa": {
+    "label": "TextVQA",
+    "prompts": 11,
+    "live_nout": {
+     "value": 4.25425139661082,
+     "ci95": [
+      1.6397449503968609,
+      7.786824583748413
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3195",
+     "text": "+4.25 [+1.64, +7.79]"
+    },
+    "live_official": {
+     "value": 4.112481324584505,
+     "ci95": [
+      1.452209148184752,
+      7.7429189899140765
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3188",
+     "text": "+4.11 [+1.45, +7.74]"
+    },
+    "motsim": {
+     "value": 5.81752794092556,
+     "ci95": [
+      2.5844861229456075,
+      9.869380993398785
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3209",
+     "text": "+5.82 [+2.58, +9.87]"
+    },
+    "motsim_minus_live_nout_pp": {
+     "value": 1.56327654431474,
+     "ci95": [
+      -0.07078473925442971,
+      2.7232668768098094
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3216",
+     "text": "+1.56 [-0.07, +2.72]"
+    },
+    "rlsim": {
+     "value": 5.8249632689102215,
+     "ci95": [
+      2.565461772577226,
+      9.902956517079607
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3202",
+     "text": "+5.82 [+2.57, +9.90]"
+    },
+    "cycles": {
+     "value": {
+      "live_confidence": 1010.0,
+      "motsim_confidence": 987.0,
+      "live_default": 1026.0,
+      "motsim_default": 1029.0
+     },
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3423"
+    }
+   },
+   "docvqa": {
+    "label": "DocVQA",
+    "prompts": 20,
+    "live_nout": {
+     "value": 2.681629340914471,
+     "ci95": [
+      0.8306827825773816,
+      5.377509252756689
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3467",
+     "text": "+2.68 [+0.83, +5.38]"
+    },
+    "live_official": {
+     "value": 2.56812769730832,
+     "ci95": [
+      0.7352438695416105,
+      5.15932023147123
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3460",
+     "text": "+2.57 [+0.74, +5.16]"
+    },
+    "motsim": {
+     "value": 5.557918722077271,
+     "ci95": [
+      3.639086214015896,
+      8.250817047930084
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3481",
+     "text": "+5.56 [+3.64, +8.25]"
+    },
+    "motsim_minus_live_nout_pp": {
+     "value": 2.8762893811628,
+     "ci95": [
+      2.467174486720859,
+      3.259448817446335
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3488",
+     "text": "+2.88 [+2.47, +3.26]"
+    },
+    "rlsim": {
+     "value": 5.490288101642382,
+     "ci95": [
+      3.61123948282412,
+      8.082453332355684
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3474",
+     "text": "+5.49 [+3.61, +8.08]"
+    },
+    "cycles": {
+     "value": {
+      "live_confidence": 1854.0,
+      "motsim_confidence": 1875.0,
+      "live_default": 1896.0,
+      "motsim_default": 1923.0
+     },
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3695"
+    }
+   },
+   "pooled": {
+    "label": "Pooled (71 prompts)",
+    "prompts": 71,
+    "live_nout": {
+     "value": 1.6677821279309502,
+     "ci95": [
+      0.5417720428303341,
+      2.940607639169811
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3740",
+     "text": "+1.67 [+0.54, +2.94]"
+    },
+    "live_official": {
+     "value": 1.6103260620545568,
+     "ci95": [
+      0.4971126541520432,
+      2.871186371507987
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3733",
+     "text": "+1.61 [+0.50, +2.87]"
+    },
+    "motsim": {
+     "value": 4.292212770266035,
+     "ci95": [
+      3.098461634744469,
+      5.6160040580901445
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3754",
+     "text": "+4.29 [+3.10, +5.62]"
+    },
+    "motsim_minus_live_nout_pp": {
+     "value": 2.624430642335085,
+     "ci95": [
+      2.0475187406205677,
+      3.2307903663735886
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3761",
+     "text": "+2.62 [+2.05, +3.23]"
+    },
+    "rlsim": {
+     "value": 4.2538231310425,
+     "ci95": [
+      3.0591431138942964,
+      5.559703611144176
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3747",
+     "text": "+4.25 [+3.06, +5.56]"
+    },
+    "cycles": {
+     "value": {
+      "live_confidence": 4291.0,
+      "motsim_confidence": 4300.0,
+      "live_default": 4402.0,
+      "motsim_default": 4443.0
+     },
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3968"
+    }
+   },
+   "pooled_fixed20_vs_default": {
+    "label": "Fixed (3, 20) / default",
+    "live_official": {
+     "value": 0.028625817321858982,
+     "ci95": [
+      -0.676374837769004,
+      0.7275457796608092
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3784",
+     "text": "+0.03 [-0.68, +0.73]"
+    },
+    "rlsim": {
+     "value": 1.3594763810543364,
+     "ci95": [
+      0.8981678418604533,
+      1.798421540325602
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3798",
+     "text": "+1.36 [+0.90, +1.80]"
+    },
+    "rlsim_minus_live_official_pp": {
+     "value": 1.3308505637324775,
+     "ci95": [
+      0.8167123911643309,
+      1.8442903092963652
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3805",
+     "text": "+1.33 [+0.82, +1.84]"
+    }
+   },
+   "pooled_oracle_ppo_vs_default": {
+    "label": "Warm-start PPO (oracle reward) / default",
+    "live_official": {
+     "value": 1.8480755650634784,
+     "ci95": [
+      0.640448109592025,
+      3.183067767918308
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3895",
+     "text": "+1.85 [+0.64, +3.18]"
+    },
+    "rlsim": {
+     "value": 4.483280583721139,
+     "ci95": [
+      3.313331903272445,
+      5.7695152314522895
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3909",
+     "text": "+4.48 [+3.31, +5.77]"
+    },
+    "rlsim_minus_live_official_pp": {
+     "value": 2.6352050186576603,
+     "ci95": [
+      2.0309928266499933,
+      3.2980468968418584
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3916",
+     "text": "+2.64 [+2.03, +3.30]"
+    }
+   },
+   "pooled_oracle_ppo_vs_confidence": {
+    "label": "Warm-start PPO (oracle reward) / rule",
+    "live_official": {
+     "value": 0.23398163574805952,
+     "ci95": [
+      -0.4158437574677015,
+      0.9348851152118628
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3821",
+     "text": "+0.23 [-0.42, +0.93]"
+    },
+    "rlsim": {
+     "value": 0.220095000631515,
+     "ci95": [
+      -0.023757557188573693,
+      0.47549446040769705
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3835",
+     "text": "+0.22 [-0.02, +0.48]"
+    },
+    "rlsim_minus_live_official_pp": {
+     "value": -0.013886635116544532,
+     "ci95": [
+      -0.6457356242341117,
+      0.5929381869613939
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3842",
+     "text": "-0.01 [-0.65, +0.59]"
+    }
+   },
+   "pooled_gain_ppo_vs_confidence": {
+    "label": "Warm-start PPO (token-time reward) / rule",
+    "live_official": {
+     "value": 0.5373218376233391,
+     "ci95": [
+      0.06943052079978418,
+      1.1384458953451493
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3858",
+     "text": "+0.54 [+0.07, +1.14]"
+    },
+    "rlsim": {
+     "value": 0.21804859981526814,
+     "ci95": [
+      -0.028295929315486357,
+      0.4749414870183371
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3872",
+     "text": "+0.22 [-0.03, +0.47]"
+    },
+    "rlsim_minus_live_official_pp": {
+     "value": -0.31927323780807093,
+     "ci95": [
+      -0.8740886366922912,
+      0.05070228348553195
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:3879",
+     "text": "-0.32 [-0.87, +0.05]"
+    }
+   }
+  }
+ },
+ "d_t1_bound": {
+  "description": "clairvoyant depth-shrink bound",
+  "rows": {
+   "coco_caption_T0": {
+    "label": "COCO caption T0",
+    "cycles": 5448,
+    "mean_accepted": 3.3291116005873715,
+    "zero_accept_pct": 2.1108663729809103,
+    "saturated_a4_pct": 62.90381791483113,
+    "shrink_saving": {
+     "value": 2.4042060933104255,
+     "ci95": [
+      2.2832443984107784,
+      2.5269676216531267
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4015",
+     "text": "2.40 [2.28, 2.53]"
+    },
+    "wall_tok_s": 84.81269812164112,
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4009"
+   },
+   "coco_caption_T1": {
+    "label": "COCO caption T1",
+    "cycles": 7127,
+    "mean_accepted": 2.394134979654834,
+    "zero_accept_pct": 11.673916093728076,
+    "saturated_a4_pct": 33.04335625087695,
+    "shrink_saving": {
+     "value": 4.9572126328988615,
+     "ci95": [
+      4.8280348002064875,
+      5.081014221209078
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4029",
+     "text": "4.96 [4.83, 5.08]"
+    },
+    "wall_tok_s": 69.85134759223618,
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4023"
+   },
+   "coco_caption_T1_minus_T0_pp": {
+    "value": 2.553006539588436,
+    "ci95": [
+     2.398823366153557,
+     2.7022575683245207
+    ],
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4037",
+    "text": "+2.55 [+2.40, +2.70]"
+   },
+   "sqa_T0": {
+    "label": "ScienceQA T0",
+    "cycles": 1970,
+    "mean_accepted": 2.8197969543147208,
+    "zero_accept_pct": 3.350253807106599,
+    "saturated_a4_pct": 40.203045685279186,
+    "shrink_saving": {
+     "value": 4.0807031395637035,
+     "ci95": [
+      3.8884894436009128,
+      4.2668260223642
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4055",
+     "text": "4.08 [3.89, 4.27]"
+    },
+    "wall_tok_s": 62.696264355061786,
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4049"
+   },
+   "sqa_T1": {
+    "label": "ScienceQA T1",
+    "cycles": 2629,
+    "mean_accepted": 2.079497907949791,
+    "zero_accept_pct": 14.644351464435147,
+    "saturated_a4_pct": 22.594142259414227,
+    "shrink_saving": {
+     "value": 5.7871493557207785,
+     "ci95": [
+      5.570070173466093,
+      5.994314574198661
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4069",
+     "text": "5.79 [5.57, 5.99]"
+    },
+    "wall_tok_s": 55.79210867169425,
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4063"
+   },
+   "sqa_T1_minus_T0_pp": {
+    "value": 1.706446216157075,
+    "ci95": [
+     1.4601969760859699,
+     1.9440708887808922
+    ],
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4077",
+    "text": "+1.71 [+1.46, +1.94]"
+   },
+   "textvqa_T0": {
+    "label": "TextVQA T0",
+    "cycles": 9312,
+    "mean_accepted": 2.9393256013745703,
+    "zero_accept_pct": 4.209621993127148,
+    "saturated_a4_pct": 47.422680412371136,
+    "shrink_saving": {
+     "value": 3.631917622813025,
+     "ci95": [
+      3.3949728772072243,
+      3.8860438953012855
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4095",
+     "text": "3.63 [3.39, 3.89]"
+    },
+    "wall_tok_s": 85.10591599569182,
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4089"
+   },
+   "textvqa_T1": {
+    "label": "TextVQA T1",
+    "cycles": 14309,
+    "mean_accepted": 1.794045705500035,
+    "zero_accept_pct": 21.26633587252778,
+    "saturated_a4_pct": 17.408623942972955,
+    "shrink_saving": {
+     "value": 6.409734119866874,
+     "ci95": [
+      6.248882425447128,
+      6.558521034133045
+     ],
+     "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4109",
+     "text": "6.41 [6.25, 6.56]"
+    },
+    "wall_tok_s": 62.81622990434075,
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4103"
+   },
+   "textvqa_T1_minus_T0_pp": {
+    "value": 2.777816497053849,
+    "ci95": [
+     2.479732900794272,
+     3.0559874882065285
+    ],
+    "source": "results/2026-12-08_vispec_rl_review/e3_tables/computed.json:4117",
+    "text": "+2.78 [+2.48, +3.06]"
+   }
+  }
+ },
+ "rl_or_regression": {
+  "value_policy_1127": {
+   "is_rl": false,
+   "method": "MSE regression of exact trace-computed per-action costs (one-cycle saving; V_rule - Q_rule for the sequential arm); all 16 actions labelled per state",
+   "sources": [
+    "vispec/rl/value_train.py:1",
+    "vispec/rl/value_train.py:35-40",
+    "vispec/rl/value_train.py:94-101",
+    "vispec/rl/value_train.py:112-119",
+    "vispec/rl/value_train.py:192-193",
+    "vispec/rl/value_train.py:281"
+   ]
+  },
+  "bypass_policy_1130": {
+   "is_rl": false,
+   "method": "MSE regression of exact trace-computed cost differences of bypass vs draft followed by the rule; validation chose the never-switch margin (1e6 ms); 0 bypassed cycles live",
+   "sources": [
+    "vispec/rl/bypass_train.py:1",
+    "vispec/rl/bypass_train.py:165-170",
+    "vispec/rl/bypass_train.py:296-307",
+    "vispec/rl/bypass_train.py:321-322",
+    "vispec/rl/bypass_train.py:413-414",
+    "vispec_data/bypass_rl/20261130/train/policies.json:529",
+    "vispec_data/bypass_rl/20261130/train/policies.json:1050",
+    "vispec_data/bypass_rl/20261130/logs/training.log:7",
+    "vispec_data/bypass_rl/20261130/eval/results.json:504"
+   ]
+  },
+  "rl_trained": {
+   "is_rl": true,
+   "items": [
+    "11-24 PPO (vispec/rl/train_ppo.py)",
+    "11-25 oracle_rl PPO, random init and warm start (vispec/rl/oracle_train.py:204-218, 273)",
+    "11-25 history PPO gamma 0/1 and oracle-reward (vispec/rl/history_train.py:24, 208, 221-237)",
+    "12-02 drafter policy gradient R2 (results/README.md:32)"
+   ]
+  }
+ },
+ "reproduction": [
+  {
+   "script": "sim_vs_live/sim_vs_live_rule.py",
+   "saved": "results/2026-12-08_vispec_rl_review/evidence/sim_vs_live/sim_vs_live_rule.out.txt",
+   "rerun": "results/2026-12-08_vispec_rl_review/e3_tables/reruns/sim_vs_live_rule.stdout.txt",
+   "status": "exactly",
+   "detail": "byte-identical stdout"
+  },
+  {
+   "script": "sim_vs_live/ladder_by_draft.py (sources motivation,A0,S2,S4,R2)",
+   "saved": "results/2026-12-08_vispec_rl_review/evidence/sim_vs_live/ladder_all.json",
+   "rerun": "results/2026-12-08_vispec_rl_review/e3_tables/reruns/ladder_all.json",
+   "status": "exactly",
+   "detail": "520/520 numeric fields bit-identical (timing fields `seconds` excluded)"
+  },
+  {
+   "script": "c2_coldstart/sealed_probe.py",
+   "saved": "results/2026-12-08_vispec_rl_review/evidence/c2_coldstart/sealed_probe.txt",
+   "rerun": "results/2026-12-08_vispec_rl_review/e3_tables/reruns/sealed_probe.stdout.txt",
+   "status": "exactly",
+   "detail": "identical except wall-clock timing"
+  },
+  {
+   "script": "c2_coldstart/cold_probe.py oracle 0 120 (extra)",
+   "saved": "results/2026-12-08_vispec_rl_review/evidence/c2_coldstart/cold_oracle_s0.txt",
+   "rerun": "results/2026-12-08_vispec_rl_review/e3_tables/reruns/cold_probe_oracle_s0.stdout.txt",
+   "status": "exactly",
+   "detail": "identical except wall-clock timing"
+  },
+  {
+   "script": "planning_share/planning_share_v2.py",
+   "saved": "no saved stdout; numbers quoted in review_workflow_result.json",
+   "rerun": "results/2026-12-08_vispec_rl_review/e3_tables/reruns/planning_share_v2.stdout.txt",
+   "status": "within rounding",
+   "detail": "rerun gives the quoted string verbatim: 'S = 3.40/2.41/3.44/3.55% of request time and 4.75/4.39/4.13/4.15% of decode time per token (CIs within [3.81, 5.05])'"
+  },
+  {
+   "script": "c4_t1/t1_bound.py",
+   "saved": "no saved stdout; numbers quoted in review_workflow_result.json",
+   "rerun": "results/2026-12-08_vispec_rl_review/e3_tables/reruns/t1_bound.stdout.txt",
+   "status": "within rounding",
+   "detail": "rerun gives the quoted strings verbatim: '5.0 / 5.8 / 6.4% of decode-cycle time at T=1, vs 2.4 / 4.1 / 3.6% at T=0'; saturated '33.0 / 22.6 / 17.4% at T=1, vs 62.9 / 40.2 / 47.4% at T=0'"
+  }
+ ]
+}

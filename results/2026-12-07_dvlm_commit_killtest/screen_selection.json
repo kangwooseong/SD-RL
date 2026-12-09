@@ -1,0 +1,368 @@
+{
+ "config": {
+  "always": "factor1",
+  "harm_slack_pts": 3.0,
+  "n_best": 2,
+  "rules": [
+   "topk2",
+   "topk4",
+   "thr0.7",
+   "thr0.8",
+   "thr0.9",
+   "thr0.95",
+   "factor0.5",
+   "factor1",
+   "factor2",
+   "eb0.1",
+   "margin0.5",
+   "l2r0.9"
+  ]
+ },
+ "sets": {
+  "coco_caption": {
+   "floor_pts": 70.0,
+   "n": 100,
+   "ranked_admissible": [
+    "topk4",
+    "margin0.5",
+    "thr0.7",
+    "thr0.8",
+    "eb0.1",
+    "factor0.5",
+    "thr0.9",
+    "thr0.95",
+    "l2r0.9"
+   ],
+   "selected": [
+    "factor1",
+    "topk4",
+    "margin0.5"
+   ],
+   "table": {
+    "b0_cached": {
+     "harmless_pts": 73.0,
+     "nfe": 128.0
+    },
+    "eb0.1": {
+     "admissible": true,
+     "harmless_pts": 79.0,
+     "nfe": 116.26
+    },
+    "factor0.5": {
+     "admissible": true,
+     "harmless_pts": 77.0,
+     "nfe": 116.34
+    },
+    "factor1": {
+     "admissible": true,
+     "harmless_pts": 73.0,
+     "nfe": 105.98
+    },
+    "factor2": {
+     "admissible": false,
+     "harmless_pts": 67.0,
+     "nfe": 72.45
+    },
+    "l2r0.9": {
+     "admissible": true,
+     "harmless_pts": 76.0,
+     "nfe": 126.05
+    },
+    "margin0.5": {
+     "admissible": true,
+     "harmless_pts": 72.0,
+     "nfe": 102.44
+    },
+    "thr0.7": {
+     "admissible": true,
+     "harmless_pts": 75.0,
+     "nfe": 106.96
+    },
+    "thr0.8": {
+     "admissible": true,
+     "harmless_pts": 76.0,
+     "nfe": 114.76
+    },
+    "thr0.9": {
+     "admissible": true,
+     "harmless_pts": 78.0,
+     "nfe": 120.1
+    },
+    "thr0.95": {
+     "admissible": true,
+     "harmless_pts": 78.0,
+     "nfe": 122.67
+    },
+    "topk2": {
+     "admissible": false,
+     "harmless_pts": 65.0,
+     "nfe": 64.0
+    },
+    "topk4": {
+     "admissible": true,
+     "harmless_pts": 72.0,
+     "nfe": 32.0
+    }
+   }
+  },
+  "docvqa": {
+   "floor_pts": 48.0,
+   "n": 100,
+   "ranked_admissible": [
+    "factor2",
+    "topk2",
+    "thr0.7",
+    "thr0.8",
+    "factor0.5",
+    "thr0.9",
+    "eb0.1",
+    "thr0.95",
+    "l2r0.9"
+   ],
+   "selected": [
+    "factor1",
+    "factor2",
+    "topk2"
+   ],
+   "table": {
+    "b0_cached": {
+     "harmless_pts": 51.0,
+     "nfe": 31.72
+    },
+    "eb0.1": {
+     "admissible": true,
+     "harmless_pts": 50.0,
+     "nfe": 24.92
+    },
+    "factor0.5": {
+     "admissible": true,
+     "harmless_pts": 49.0,
+     "nfe": 21.95
+    },
+    "factor1": {
+     "admissible": true,
+     "harmless_pts": 50.0,
+     "nfe": 18.19
+    },
+    "factor2": {
+     "admissible": true,
+     "harmless_pts": 48.0,
+     "nfe": 11.37
+    },
+    "l2r0.9": {
+     "admissible": true,
+     "harmless_pts": 50.0,
+     "nfe": 28.58
+    },
+    "margin0.5": {
+     "admissible": false,
+     "harmless_pts": 47.0,
+     "nfe": 15.63
+    },
+    "thr0.7": {
+     "admissible": true,
+     "harmless_pts": 49.0,
+     "nfe": 17.89
+    },
+    "thr0.8": {
+     "admissible": true,
+     "harmless_pts": 50.0,
+     "nfe": 21.01
+    },
+    "thr0.9": {
+     "admissible": true,
+     "harmless_pts": 50.0,
+     "nfe": 24.16
+    },
+    "thr0.95": {
+     "admissible": true,
+     "harmless_pts": 51.0,
+     "nfe": 26.18
+    },
+    "topk2": {
+     "admissible": true,
+     "harmless_pts": 48.0,
+     "nfe": 16.0
+    },
+    "topk4": {
+     "admissible": false,
+     "harmless_pts": 39.0,
+     "nfe": 8.0
+    }
+   }
+  },
+  "sqa": {
+   "floor_pts": 95.0,
+   "n": 100,
+   "ranked_admissible": [
+    "topk2",
+    "margin0.5",
+    "thr0.7",
+    "thr0.8",
+    "factor0.5",
+    "thr0.9",
+    "eb0.1",
+    "thr0.95",
+    "l2r0.9"
+   ],
+   "selected": [
+    "factor1",
+    "topk2",
+    "margin0.5"
+   ],
+   "table": {
+    "b0_cached": {
+     "harmless_pts": 98.0,
+     "nfe": 96.0
+    },
+    "eb0.1": {
+     "admissible": true,
+     "harmless_pts": 95.0,
+     "nfe": 75.7
+    },
+    "factor0.5": {
+     "admissible": true,
+     "harmless_pts": 97.0,
+     "nfe": 70.76
+    },
+    "factor1": {
+     "admissible": true,
+     "harmless_pts": 97.0,
+     "nfe": 60.02
+    },
+    "factor2": {
+     "admissible": false,
+     "harmless_pts": 93.0,
+     "nfe": 39.68
+    },
+    "l2r0.9": {
+     "admissible": true,
+     "harmless_pts": 98.0,
+     "nfe": 86.48
+    },
+    "margin0.5": {
+     "admissible": true,
+     "harmless_pts": 96.0,
+     "nfe": 53.8
+    },
+    "thr0.7": {
+     "admissible": true,
+     "harmless_pts": 96.0,
+     "nfe": 58.98
+    },
+    "thr0.8": {
+     "admissible": true,
+     "harmless_pts": 97.0,
+     "nfe": 66.69
+    },
+    "thr0.9": {
+     "admissible": true,
+     "harmless_pts": 97.0,
+     "nfe": 73.5
+    },
+    "thr0.95": {
+     "admissible": true,
+     "harmless_pts": 97.0,
+     "nfe": 78.93
+    },
+    "topk2": {
+     "admissible": true,
+     "harmless_pts": 97.0,
+     "nfe": 48.0
+    },
+    "topk4": {
+     "admissible": false,
+     "harmless_pts": 92.0,
+     "nfe": 24.0
+    }
+   }
+  },
+  "textvqa": {
+   "floor_pts": 66.0,
+   "n": 100,
+   "ranked_admissible": [
+    "factor2",
+    "topk2",
+    "margin0.5",
+    "thr0.7",
+    "thr0.8",
+    "factor0.5",
+    "eb0.1",
+    "thr0.9",
+    "thr0.95",
+    "l2r0.9"
+   ],
+   "selected": [
+    "factor1",
+    "factor2",
+    "topk2"
+   ],
+   "table": {
+    "b0_cached": {
+     "harmless_pts": 69.0,
+     "nfe": 31.73
+    },
+    "eb0.1": {
+     "admissible": true,
+     "harmless_pts": 66.0,
+     "nfe": 26.16
+    },
+    "factor0.5": {
+     "admissible": true,
+     "harmless_pts": 70.0,
+     "nfe": 24.77
+    },
+    "factor1": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 21.91
+    },
+    "factor2": {
+     "admissible": true,
+     "harmless_pts": 67.0,
+     "nfe": 15.56
+    },
+    "l2r0.9": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 29.24
+    },
+    "margin0.5": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 20.33
+    },
+    "thr0.7": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 22.45
+    },
+    "thr0.8": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 24.4
+    },
+    "thr0.9": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 26.7
+    },
+    "thr0.95": {
+     "admissible": true,
+     "harmless_pts": 69.0,
+     "nfe": 28.08
+    },
+    "topk2": {
+     "admissible": true,
+     "harmless_pts": 68.0,
+     "nfe": 16.0
+    },
+    "topk4": {
+     "admissible": false,
+     "harmless_pts": 60.0,
+     "nfe": 8.0
+    }
+   }
+  }
+ }
+}

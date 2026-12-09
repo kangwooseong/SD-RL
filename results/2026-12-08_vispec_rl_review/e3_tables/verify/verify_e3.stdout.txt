@@ -1,0 +1,23 @@
+[A] coco_caption n=100 cvfixed +3.41 cvrule +5.09 dp36 +23.03 gr36 +18.86 S36 full 3.40 dec 4.76 tok 4.75 fulltok 3.40 | Sd30 full 0.60 | gap share 76.7 | dp check 6.7e-16 default check 5.6e-16 [4s]
+[A] sqa n=100 cvfixed -0.18 cvrule +2.43 dp36 +17.67 gr36 +14.58 S36 full 2.41 dec 4.39 tok 4.39 fulltok 2.41 | Sd30 full 0.63 | gap share 79.7 | dp check 5.6e-16 default check 5.6e-16 [1s]
+[A] textvqa n=100 cvfixed +2.36 cvrule +6.58 dp36 +25.87 gr36 +21.84 S36 full 3.44 dec 4.30 tok 4.13 fulltok 3.27 | Sd30 full 0.63 | gap share 79.1 | dp check 6.7e-16 default check 1.3e-15 [5s]
+[A] docvqa n=100 cvfixed +2.08 cvrule +6.24 dp36 +26.02 gr36 +21.98 S36 full 3.55 dec 4.43 tok 4.15 fulltok 3.27 | Sd30 full 0.82 | gap share 79.6 | dp check 6.7e-16 default check 1.0e-15 [5s]
+[A] mean over datasets: {"S36_full": 3.203, "S36_decode": 4.469, "S36_per_token": 4.355, "S36_full_per_token": 3.087, "S36_full_ci": [3.0777, 3.3259], "S36_tok_ci": [4.1891, 4.5267], "S36_full_tok_ci": [2.9577, 3.2147], "Sd30_full": 0.669, "Sd30_full_ci": [0.603, 0.7397], "cv_fixed_pct": 1.918, "cv_rule_pct": 5.085, "gap_share_pct": 78.793, "dp36_gain": 23.147, "one_cycle36_gain": 19.315}
+[oracle-train] coco_caption train=65, val=15, test=20
+[oracle-train] sqa train=65, val=15, test=20
+[oracle-train] textvqa train=35, val=8, test=11
+[oracle-train] docvqa train=65, val=15, test=20
+[B] n=71 tau=0.1 (val re-selection 0.1) probe u90 val 1.0346 sim mismatches 0
+[B]   rule             vs default +4.25 [3.0882, 5.5122]  vs rule +0.00 None
+[B]   warm_oracle      vs default +4.48 [3.319, 5.6971]  vs rule +0.22 [-0.024, 0.4738]
+[B]   warm_gain        vs default +4.48 [3.3203, 5.6967]  vs rule +0.22 [-0.0275, 0.4754]
+[B]   cold1125_oracle  vs default -2.02 [-3.2451, -0.6774]  vs rule -6.02 [-6.5453, -5.5043]
+[B]   probe_u90        vs default +4.20 [3.2631, 5.2241]  vs rule -0.05 [-0.5892, 0.5001]
+[B]   dp_b20           vs default +14.01 [12.9702, 15.0145]  vs rule +9.36 [8.5593, 10.1428]
+[B]   one_cycle_b20    vs default +13.07 [12.0223, 14.0695]  vs rule +8.45 [7.6218, 9.2638]
+[B]   fixed20          vs default +1.36 [0.8956, 1.7874]  vs rule -2.78 [-3.7814, -1.8054]
+[B] plan b20 split: coco_caption=0.88/1.21 sqa=0.89/1.57 textvqa=0.85/1.04 docvqa=0.88/1.09 mean 0.877/1.228
+[C] n=71 rule/default live(n_out) +1.67 [0.5677, 2.9362] sim +4.29 [3.1018, 5.6232] diff +2.62 [2.0557, 3.2347]
+[C] cycles live def 4402 rule 4291 | sim def 4443 rule 4300 | sim/live cycles def 1.0093 rule 1.0021 | n_out sim/live def 1.0150 rule 1.0085
+[C] tok/cycle {"live_def": 3.9153, "live_rule": 4.0433, "sim_def": 3.9372, "sim_rule": 4.0693}; counterfactual gain with sim time/cycle but live cycles+n_out: +4.33
+wrote results/2026-12-08_vispec_rl_review/e3_tables/verify/verify_e3.json in 33s

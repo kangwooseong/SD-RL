@@ -24,6 +24,7 @@ from types import SimpleNamespace
 
 VAL_RESERVE = 500  # prompts at the end of each list that are never used for training
 NAMES = ("llava_pretrain", "scienceqa", "textvqa", "coco_caption")
+SCIENCEQA_REVISION = "f18b0a70359ebfb41f658fd564208d0355b013f4"
 
 
 class PromptPool:
@@ -80,13 +81,13 @@ def _llava_pretrain(split, num, args):
 def _scienceqa(split, num, args):
     from datasets import load_dataset
 
-    from ..evaluation.scienceqa_prompt import build_prompt
+    from ..evaluation.scienceqa_prompt import build_prompt, load_processor
 
     root = args.scienceqa_dir
     problems = json.load(open(os.path.join(root, "problems.json")))
     pid_splits = json.load(open(os.path.join(root, "pid_splits.json")))
     hf_split = "train" if split == "train" else "validation"
-    hf = load_dataset("derek-thomas/ScienceQA")[hf_split]
+    hf = load_dataset("derek-thomas/ScienceQA", revision=SCIENCEQA_REVISION, split=hf_split)
     # problems.json and the HF split are in the same order (as in gen_spec_answer_sqa.py)
     pairs = [
         (qid, i)
@@ -101,11 +102,12 @@ def _scienceqa(split, num, args):
     sqa_args = SimpleNamespace(
         model=args.model, use_caption=False, options=["A", "B", "C", "D", "E"], prompt_format="QCM-ALE"
     )
+    processor = load_processor(args.model)
 
     def builder(pair):
         qid, i = pair
         problems[qid]["image"] = hf[i]["image"]
-        inputs = build_prompt(problems, [], qid, sqa_args)
+        inputs = build_prompt(problems, [], qid, sqa_args, processor=processor)
         problems[qid]["image"] = True  # drop the decoded image again
         return inputs
 

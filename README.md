@@ -1,13 +1,11 @@
 # SD-RL
 
-ViSpec 기반 강화학습 적용: ViSpec의 고정된 draft 깊이와 검증 후보 수를 PPO 정책으로 동적으로 조절해, Target 모델의 출력 분포를 유지하면서 추론 처리량을 높이는 것이 목표입니다.
+LLaVA-v1.6-Vicuna-7B와 ViSpec에서 트리 깊이·후보 수 제어, 손실 허용 수락, draft 모델 학습을 차례로 조사했습니다. 각 결정에서 강화학습을 쓸 근거와 실제로 확보한 속도·수락 길이를 정리했습니다. [연구 결과와 실험별 기록](results/README.md)
 
 - 기반 코드: [ViSpec](https://github.com/KangJialiang/ViSpec) (NeurIPS 2025, Apache-2.0, 커밋 `49a33ff`). 원본 설명은 `README_ViSpec.md`에 있습니다.
 - 참고 방법: [Learning to Draft](https://github.com/zhzihao/Learning-to-Draft) (ICLR 2026)의 depth/size 두 정책 구조를 따릅니다.
 
-> **상태: 아직 GPU에서 실행해 보지 않은 코드입니다.** 문법 검사만 통과했습니다. 본 학습 전에 아래 "실험 시작 전 체크리스트"를 순서대로 진행하세요.
-
-## 구조
+## 깊이·후보 수 제어 실험의 구조
 
 ViSpec과 Target VLM은 고정하고 작은 MLP 정책 두 개만 학습합니다.
 
