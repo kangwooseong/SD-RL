@@ -759,6 +759,7 @@ class Model(nn.Module):
             nn.init.zeros_(self.img_fc.bias)
 
         self.last_img_hidden = None
+        self._pending_draft_hidden = []
 
         for param in self.embed_tokens.parameters():
             param.requires_grad = False
@@ -1041,6 +1042,7 @@ class Model(nn.Module):
 
     def reset_kv(self):
         self.stable_kv = None
+        self._pending_draft_hidden = []
 
     @torch.no_grad()
     def topK_genrate(
@@ -1066,6 +1068,23 @@ class Model(nn.Module):
             depth = ctrl.loop_depth(depth)
 
         sample_token = input_ids[:, -1]
+        stable_kv = getattr(self, "stable_kv", None)
+        should_bypass = getattr(ctrl, "should_bypass_draft", None)
+        if (
+            stable_kv is not None
+            and logits_processor is None
+            and should_bypass is not None
+            and should_bypass()
+        ):
+            # Keep the committed Target states so the draft cache can catch up later.
+            self._pending_draft_hidden.append(hidden_states)
+            self.reset()
+            draft_tokens = sample_token[:, None]
+            retrieve_indices = torch.zeros((1, 1), dtype=torch.long)
+            tree_mask = torch.ones((1, 1, 1, 1), dtype=torch.float32)
+            tree_position_ids = sample_token.new_zeros(1)
+            ctrl.on_draft_end()
+            return draft_tokens, retrieve_indices, tree_mask, tree_position_ids
 
         scores_list = []
         parents_list = []
@@ -1095,14 +1114,19 @@ class Model(nn.Module):
         len_posi = input_ids.shape[1]
         self.reset()
 
-        if hasattr(self, "stable_kv") and self.stable_kv is not None:
+        if stable_kv is not None:
+            pending = self._pending_draft_hidden
+            if pending:
+                hidden_states = torch.cat([*pending, hidden_states], dim=1)
             out_hidden, past_key_values = self(
                 hidden_states,
                 input_ids=input_ids[:, -hidden_states.shape[1] :],
-                past_key_values=self.stable_kv,
+                past_key_values=stable_kv,
                 use_cache=True,
                 image_mask=image_mask,
             )
+            if pending:
+                pending.clear()
         else:
             if inputs_embeds is not None:
                 input_ids = None
