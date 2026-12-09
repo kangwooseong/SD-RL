@@ -1,0 +1,1655 @@
+{
+  "meta": {
+    "created": "2026-12-02T23:17:18Z",
+    "interval_note": "95 % paired prompt-cluster bootstrap interval (10,000 replicates); one training seed per arm; seed variance not estimated.",
+    "config_status": "FROZEN 2026-12-02T05:35:27Z (copy of gate_config.draft.json; PREREG v3 section 12.4)",
+    "config_sha256": "e67ee2aad2f23ea4e16aaaf51e42f94b053b229b40c32bf4141e6d5af4d03a49",
+    "inputs": {
+      "config": "vispec_data/drafter_rl/gate_config.json",
+      "eval_tau": "vispec_data/drafter_rl/runs/eval_tau_final/eval_tau.json",
+      "out_dir": "vispec_data/drafter_rl/runs/gate_final",
+      "selection": "vispec_data/drafter_rl/runs/selection.json",
+      "x_star": null,
+      "xd_star": null,
+      "mechanics": "vispec_data/drafter_rl/runs/mechanics.json",
+      "tests": "vispec_data/drafter_rl/runs/tests.json",
+      "g06": [
+        "train=vispec_data/drafter_rl/data/features/train",
+        "v=vispec_data/drafter_rl/data/features/v",
+        "b=vispec_data/drafter_rl/data/features/bench_coco_caption,vispec_data/drafter_rl/data/features/bench_sqa,vispec_data/drafter_rl/data/features/bench_textvqa,vispec_data/drafter_rl/data/features/bench_docvqa"
+      ],
+      "g013": "vispec_data/drafter_rl/runs/g013.json",
+      "live_summary": [
+        "A0=vispec_data/drafter_rl/runs/live/A0/summary.json",
+        "S2=vispec_data/drafter_rl/runs/live/S2/summary.json",
+        "S4=vispec_data/drafter_rl/runs/live/S4/summary.json",
+        "R2=vispec_data/drafter_rl/runs/live/R2/summary.json",
+        "S4d=vispec_data/drafter_rl/runs/live/S4d/summary.json",
+        "R2d=vispec_data/drafter_rl/runs/live/R2d/summary.json"
+      ],
+      "code_hash": "vispec_data/drafter_rl/CODE_HASH.txt",
+      "prereg": "vispec_data/drafter_rl/PREREG.md",
+      "manifest_dir": "vispec_data/drafter_rl/data/manifests",
+      "allow_hash_mismatch": "PREREG.md section 15 entries 9-10 appended after the freeze (launcher fix; registered contingency runs); PREREG.md is the only hashed file changed since CODE_HASH.txt"
+    },
+    "sets": [
+      "coco_caption",
+      "sqa",
+      "textvqa",
+      "docvqa"
+    ],
+    "arms": [
+      "A0",
+      "S2",
+      "S4",
+      "R2",
+      "S4d",
+      "R2d"
+    ],
+    "code_hash": {
+      "expected": "9715888f4e92185be3fb7109da37fdaef4ecb2ebee33baf9ee517b0fee6c78ba",
+      "actual": "cc166f73855292bc46f2c574a8cd6400dba67313fd988241ad8de0ba32a6e05e",
+      "match": false,
+      "override_reason": "PREREG.md section 15 entries 9-10 appended after the freeze (launcher fix; registered contingency runs); PREREG.md is the only hashed file changed since CODE_HASH.txt"
+    }
+  },
+  "warnings": [
+    "code hash mismatch overridden: PREREG.md section 15 entries 9-10 appended after the freeze (launcher fix; registered contingency runs); PREREG.md is the only hashed file changed since CODE_HASH.txt"
+  ],
+  "g0": {
+    "g0_1": {
+      "status": "PASS",
+      "per_test": {
+        "T1": "PASS",
+        "T2": "PASS",
+        "T8": "PASS",
+        "T9": "PASS",
+        "T12": "PASS",
+        "T13": "PASS",
+        "T14": "PASS",
+        "T15": "PASS",
+        "T16": "PASS",
+        "T17": "PASS",
+        "T18": "PASS",
+        "T19": "PASS",
+        "T3": "PASS",
+        "T4": "PASS",
+        "T6": "PASS",
+        "T7": "PASS",
+        "T11": "PASS",
+        "TP": "PASS"
+      },
+      "failed_or_missing": []
+    },
+    "g0_3": {
+      "budgets": [
+        "3x30",
+        "5x40",
+        "7x50"
+      ],
+      "min_agreement": 0.99,
+      "max_abs_tau_ratio_dev": 0.003,
+      "per_set": {
+        "coco_caption": {
+          "3x30": {
+            "share": 0.9976001010483769,
+            "ratio": 1.0,
+            "status": "PASS"
+          },
+          "5x40": {
+            "share": 0.9945686497410635,
+            "ratio": 1.0,
+            "status": "PASS"
+          },
+          "7x50": {
+            "share": 0.9930950275777862,
+            "ratio": 1.0005499643987474,
+            "status": "PASS"
+          }
+        },
+        "sqa": {
+          "3x30": {
+            "share": 0.9963054187192119,
+            "ratio": 1.0,
+            "status": "PASS"
+          },
+          "5x40": {
+            "share": 0.9963054187192119,
+            "ratio": 1.0007468264474668,
+            "status": "PASS"
+          },
+          "7x50": {
+            "share": 0.99480021893815,
+            "ratio": 1.0,
+            "status": "PASS"
+          }
+        },
+        "textvqa": {
+          "3x30": {
+            "share": 0.9968364786735028,
+            "ratio": 0.9995319898343394,
+            "status": "PASS"
+          },
+          "5x40": {
+            "share": 0.9949001854478019,
+            "ratio": 0.9994960391775272,
+            "status": "PASS"
+          },
+          "7x50": {
+            "share": 0.9935638704047125,
+            "ratio": 0.9993502043633091,
+            "status": "PASS"
+          }
+        },
+        "docvqa": {
+          "3x30": {
+            "share": 0.996444104050986,
+            "ratio": 0.9997195276711878,
+            "status": "PASS"
+          },
+          "5x40": {
+            "share": 0.9946661560764791,
+            "ratio": 0.9992468592568442,
+            "status": "PASS"
+          },
+          "7x50": {
+            "share": 0.9931343855138269,
+            "ratio": 1.001007542794312,
+            "status": "PASS"
+          }
+        }
+      },
+      "status": "PASS",
+      "sets": [
+        "coco_caption",
+        "docvqa",
+        "sqa",
+        "textvqa"
+      ]
+    },
+    "g0_5": {
+      "min_agreement": 0.99,
+      "per_arm": {
+        "A0": {
+          "shares": {
+            "3x30": 0.9977991861141101,
+            "4x30": 0.9968441159372146,
+            "5x40": 0.9961589568972676,
+            "6x40": 0.995868283365169,
+            "7x50": 0.9956814218088199
+          },
+          "status": "PASS"
+        },
+        "S2": {
+          "shares": {
+            "3x30": 0.9986712067104061,
+            "4x30": 0.9977368989286605,
+            "5x40": 0.9969894527032639,
+            "6x40": 0.9958267585748692,
+            "7x50": 0.9954737978573208
+          },
+          "status": "PASS"
+        },
+        "S4": {
+          "shares": {
+            "3x30": 0.9989618802425048,
+            "4x30": 0.99784071090441,
+            "5x40": 0.9974462253965617,
+            "6x40": 0.9961797192924176,
+            "7x50": 0.9953907482767212
+          },
+          "status": "PASS"
+        },
+        "R2": {
+          "shares": {
+            "3x30": 0.9989618802425048,
+            "4x30": 0.9984428203637572,
+            "5x40": 0.9974462253965617,
+            "6x40": 0.9966157295905655,
+            "7x50": 0.9955360850427706
+          },
+          "status": "PASS"
+        },
+        "S4d": {
+          "shares": {
+            "3x30": 0.9987334938958559,
+            "4x30": 0.9981106220413587,
+            "5x40": 0.9971140270741633,
+            "6x40": 0.9963873432439166,
+            "7x50": 0.9955153226476207
+          },
+          "status": "PASS"
+        },
+        "R2d": {
+          "shares": {
+            "3x30": 0.9988373058716054,
+            "4x30": 0.9979652852753094,
+            "5x40": 0.9977784237189602,
+            "6x40": 0.9964288680342164,
+            "7x50": 0.9965949671954156
+          },
+          "status": "PASS"
+        }
+      },
+      "status": "PASS",
+      "missing_arms": []
+    },
+    "g0_6": {
+      "max_mismatch_rate": 0.005,
+      "per_set": {
+        "train": {
+          "mismatch": 987,
+          "positions": 1260389,
+          "rate": 0.000783091569348828,
+          "status": "PASS"
+        },
+        "v": {
+          "mismatch": 39,
+          "positions": 48379,
+          "rate": 0.000806134893238802,
+          "status": "PASS"
+        },
+        "b": {
+          "mismatch": 115,
+          "positions": 104899,
+          "rate": 0.001096292624333883,
+          "status": "PASS"
+        }
+      },
+      "status": "PASS"
+    },
+    "g0_8": {
+      "budgets": {
+        "3x30": {
+          "a": {
+            "coco_caption": {
+              "ratio": 0.9973146441909332,
+              "status": "PASS"
+            },
+            "sqa": {
+              "ratio": 0.9999524134321018,
+              "status": "PASS"
+            },
+            "textvqa": {
+              "ratio": 1.0059487968743004,
+              "status": "PASS"
+            },
+            "docvqa": {
+              "ratio": 1.0000562807677416,
+              "status": "PASS"
+            }
+          },
+          "b": {
+            "S4": {
+              "coco_caption": {
+                "ratio": 1.0012546184232074,
+                "a0_ratio": 0.9973146441909332,
+                "status": "PASS"
+              },
+              "sqa": {
+                "ratio": 1.001316814159292,
+                "a0_ratio": 0.9999524134321018,
+                "status": "PASS"
+              },
+              "textvqa": {
+                "ratio": 0.9960659712237148,
+                "a0_ratio": 1.0059487968743004,
+                "status": "PASS"
+              },
+              "docvqa": {
+                "ratio": 1.0042903017837652,
+                "a0_ratio": 1.0000562807677416,
+                "status": "PASS"
+              }
+            },
+            "R2": {
+              "coco_caption": {
+                "ratio": 1.0024899181106552,
+                "a0_ratio": 0.9973146441909332,
+                "status": "PASS"
+              },
+              "sqa": {
+                "ratio": 0.9960491826910388,
+                "a0_ratio": 0.9999524134321018,
+                "status": "PASS"
+              },
+              "textvqa": {
+                "ratio": 0.9978592530679293,
+                "a0_ratio": 1.0059487968743004,
+                "status": "PASS"
+              },
+              "docvqa": {
+                "ratio": 1.0045753264376103,
+                "a0_ratio": 1.0000562807677416,
+                "status": "PASS"
+              }
+            }
+          },
+          "status": "PASS",
+          "c": {
+            "delta_pool_live": -0.004233295934323311,
+            "delta_pool_replay": -0.004720874771465433,
+            "abs_diff_points": 0.04875788371421219,
+            "status": "PASS"
+          }
+        },
+        "5x40": {
+          "a": {
+            "coco_caption": {
+              "ratio": 0.997627238855662,
+              "status": "PASS"
+            },
+            "sqa": {
+              "ratio": 0.9959081248313416,
+              "status": "PASS"
+            },
+            "textvqa": {
+              "ratio": 1.0081161494564614,
+              "status": "PASS"
+            },
+            "docvqa": {
+              "ratio": 1.0032383007401078,
+              "status": "PASS"
+            }
+          },
+          "b": {
+            "S4": {
+              "coco_caption": {
+                "ratio": 0.9980586591036686,
+                "a0_ratio": 0.997627238855662,
+                "status": "PASS"
+              },
+              "sqa": {
+                "ratio": 1.0018510637418758,
+                "a0_ratio": 0.9959081248313416,
+                "status": "PASS"
+              },
+              "textvqa": {
+                "ratio": 0.9953760259431993,
+                "a0_ratio": 1.0081161494564614,
+                "status": "FAIL"
+              },
+              "docvqa": {
+                "ratio": 1.007131503734622,
+                "a0_ratio": 1.0032383007401078,
+                "status": "PASS"
+              }
+            },
+            "R2": {
+              "coco_caption": {
+                "ratio": 1.0001000974098246,
+                "a0_ratio": 0.997627238855662,
+                "status": "PASS"
+              },
+              "sqa": {
+                "ratio": 0.9980453847814931,
+                "a0_ratio": 0.9959081248313416,
+                "status": "PASS"
+              },
+              "textvqa": {
+                "ratio": 0.9994862331864446,
+                "a0_ratio": 1.0081161494564614,
+                "status": "PASS"
+              },
+              "docvqa": {
+                "ratio": 0.9960464918425087,
+                "a0_ratio": 1.0032383007401078,
+                "status": "PASS"
+              }
+            }
+          },
+          "status": "FAIL"
+        }
+      },
+      "report_only": {
+        "7x50": {
+          "a": {
+            "coco_caption": {
+              "status": "MISSING"
+            },
+            "sqa": {
+              "status": "MISSING"
+            },
+            "textvqa": {
+              "status": "MISSING"
+            },
+            "docvqa": {
+              "status": "MISSING"
+            }
+          },
+          "b": {
+            "S4": {
+              "coco_caption": {
+                "status": "MISSING"
+              },
+              "sqa": {
+                "status": "MISSING"
+              },
+              "textvqa": {
+                "status": "MISSING"
+              },
+              "docvqa": {
+                "status": "MISSING"
+              }
+            },
+            "R2": {
+              "coco_caption": {
+                "status": "MISSING"
+              },
+              "sqa": {
+                "status": "MISSING"
+              },
+              "textvqa": {
+                "status": "MISSING"
+              },
+              "docvqa": {
+                "status": "MISSING"
+              }
+            }
+          },
+          "status": "MISSING"
+        }
+      },
+      "status": "FAIL",
+      "arms": [
+        "A0",
+        "S4",
+        "R2"
+      ],
+      "endpoint": {
+        "3x30": "replay",
+        "5x40": "live"
+      }
+    },
+    "g0_13": {
+      "min_agreement": 0.98,
+      "budgets": [
+        "3x30",
+        "5x40"
+      ],
+      "checks": [
+        {
+          "construction": "bf16",
+          "per_budget": {
+            "3x30": {
+              "agree": 41033,
+              "roots": 41584,
+              "share": 0.9867497114274721,
+              "status": "PASS"
+            },
+            "5x40": {
+              "agree": 40704,
+              "roots": 41584,
+              "share": 0.9788380146210081,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        },
+        {
+          "construction": "fp32_tf32",
+          "per_budget": {
+            "3x30": {
+              "agree": 41350,
+              "roots": 41584,
+              "share": 0.9943728357060407,
+              "status": "PASS"
+            },
+            "5x40": {
+              "agree": 41214,
+              "roots": 41584,
+              "share": 0.9911023470565602,
+              "status": "PASS"
+            }
+          },
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS (fallback)",
+      "construction": "fp32_tf32"
+    },
+    "hygiene": {
+      "per_arm": {
+        "A0": {
+          "per_set": {
+            "coco_caption": {
+              "trees": 23760,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.08964646464646464,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "sqa": {
+              "trees": 7308,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.08798576902025178,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "textvqa": {
+              "trees": 36879,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.09357629002955611,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "docvqa": {
+              "trees": 36952,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.08730244641697336,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        },
+        "S2": {
+          "per_set": {
+            "coco_caption": {
+              "trees": 23760,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11742424242424243,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "sqa": {
+              "trees": 7308,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.10919540229885058,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "textvqa": {
+              "trees": 36879,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.130236720084601,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "docvqa": {
+              "trees": 36952,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.13682615284693656,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        },
+        "S4": {
+          "per_set": {
+            "coco_caption": {
+              "trees": 23760,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11443602693602693,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "sqa": {
+              "trees": 7308,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11494252873563218,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "textvqa": {
+              "trees": 36879,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.13012825727378724,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "docvqa": {
+              "trees": 36952,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.13709677419354838,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        },
+        "R2": {
+          "per_set": {
+            "coco_caption": {
+              "trees": 23760,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11746632996632997,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "sqa": {
+              "trees": 7308,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11206896551724138,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "textvqa": {
+              "trees": 36879,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.1287995878413189,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "docvqa": {
+              "trees": 36952,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.13991123619831133,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        },
+        "S4d": {
+          "per_set": {
+            "coco_caption": {
+              "trees": 23760,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11712962962962963,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "sqa": {
+              "trees": 7308,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.1116584564860427,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "textvqa": {
+              "trees": 36879,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.13240597630087583,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "docvqa": {
+              "trees": 36952,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.1332810132063217,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        },
+        "R2d": {
+          "per_set": {
+            "coco_caption": {
+              "trees": 23760,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11805555555555555,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "sqa": {
+              "trees": 7308,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.11288998357963875,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "textvqa": {
+              "trees": 36879,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.12709129857100246,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            },
+            "docvqa": {
+              "trees": 36952,
+              "max_orphan_share": 0.0,
+              "max_tie_share": 0.1313325395107166,
+              "nonfinite_trees": 0,
+              "status": "FAIL"
+            }
+          },
+          "status": "FAIL"
+        }
+      },
+      "failing_arms": [
+        "A0",
+        "S2",
+        "S4",
+        "R2",
+        "S4d",
+        "R2d"
+      ],
+      "status": "FAIL",
+      "detail": "tau of ['A0', 'S2', 'S4', 'R2', 'S4d', 'R2d'] comes from live runs (hygiene failure)"
+    },
+    "lossless": {
+      "delta_clip": [
+        0.05,
+        0.1
+      ],
+      "per_arm": {
+        "A0": {
+          "compared_runs": 800,
+          "references_disagree_runs": 0,
+          "no_reference_runs": 0,
+          "divergences": 170,
+          "not_at_near_tie": [],
+          "status": "PASS"
+        },
+        "S2": {
+          "compared_runs": 800,
+          "references_disagree_runs": 0,
+          "no_reference_runs": 0,
+          "divergences": 167,
+          "not_at_near_tie": [],
+          "status": "PASS"
+        },
+        "S4": {
+          "compared_runs": 800,
+          "references_disagree_runs": 0,
+          "no_reference_runs": 0,
+          "divergences": 169,
+          "not_at_near_tie": [],
+          "status": "PASS"
+        },
+        "R2": {
+          "compared_runs": 800,
+          "references_disagree_runs": 0,
+          "no_reference_runs": 0,
+          "divergences": 179,
+          "not_at_near_tie": [],
+          "status": "PASS"
+        },
+        "S4d": {
+          "compared_runs": 800,
+          "references_disagree_runs": 0,
+          "no_reference_runs": 0,
+          "divergences": 176,
+          "not_at_near_tie": [],
+          "status": "PASS"
+        },
+        "R2d": {
+          "compared_runs": 800,
+          "references_disagree_runs": 0,
+          "no_reference_runs": 0,
+          "divergences": 174,
+          "not_at_near_tie": [],
+          "status": "PASS"
+        }
+      },
+      "status": "PASS",
+      "delta": 0.05,
+      "a0_divergence_gaps": [
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0078125,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.0,
+        0.015625,
+        0.0078125,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.015625,
+        0.015625,
+        0.0,
+        0.0,
+        0.03125,
+        0.0,
+        0.0,
+        0.015625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0078125,
+        0.015625,
+        0.0,
+        0.03125,
+        0.0,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0,
+        0.03125,
+        0.0,
+        0.015625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.015625,
+        0.03125
+      ],
+      "delta_source": "largest gap among A0's divergences, clipped",
+      "failing_arms": []
+    },
+    "required": [
+      "g0_1",
+      "g0_3",
+      "g0_5",
+      "g0_6",
+      "g0_8",
+      "g0_13"
+    ],
+    "required_failed_or_missing": [],
+    "status": "PASS"
+  },
+  "mechanics": {
+    "status": "PASS",
+    "m_r2": {
+      "rise_ok": true,
+      "share_ok": true,
+      "share": 0.44444791601574707,
+      "diff_points": 2.23800339002864,
+      "se_points": 0.25905602264469296,
+      "status": "PASS",
+      "reason": ""
+    },
+    "m_s4": {
+      "diff_points": 3.6728418944516084,
+      "se_points": 0.2848055959093849,
+      "status": "PASS",
+      "note": ""
+    },
+    "rises": {
+      "A_det": {
+        "S2@1000": {
+          "value": 3.2704787234042554,
+          "rise": 0.12733773377337743
+        },
+        "S2@2000": {
+          "value": 3.3688829787234043,
+          "rise": 0.16125779244591132
+        },
+        "S4@1000": {
+          "value": 3.3643617021276597,
+          "rise": 0.15969930326365978
+        },
+        "S4@2000": {
+          "value": 3.467553191489362,
+          "rise": 0.19526952695269517
+        },
+        "R2@1000": {
+          "value": 3.3273936170212766,
+          "rise": 0.14695636230289688
+        },
+        "R2@2000": {
+          "value": 3.426595744680851,
+          "rise": 0.1811514484781811
+        },
+        "A0": {
+          "value": 2.901063829787234,
+          "rise": 0.0
+        }
+      },
+      "J_beta": {
+        "S2@1000": {
+          "value": 3.229753989361702,
+          "rise": 0.13567128411946938
+        },
+        "S2@2000": {
+          "value": 3.332147606382979,
+          "rise": 0.17167572622596294
+        },
+        "S4@1000": {
+          "value": 3.3337932180851064,
+          "rise": 0.1722543690455316
+        },
+        "S4@2000": {
+          "value": 3.4309009308510636,
+          "rise": 0.20640014027704723
+        },
+        "R2@1000": {
+          "value": 3.2945478723404253,
+          "rise": 0.15845461453036425
+        },
+        "R2@2000": {
+          "value": 3.3957945478723404,
+          "rise": 0.19405576012624937
+        },
+        "A0": {
+          "value": 2.843916223404255,
+          "rise": 0.0
+        }
+      },
+      "A_tilde": {
+        "S2@1000": {
+          "value": 3.1695364049140444,
+          "rise": 0.13816884793264994
+        },
+        "S2@2000": {
+          "value": 3.2724445779272853,
+          "rise": 0.17512279379670148
+        },
+        "S4@1000": {
+          "value": 3.2751200462909456,
+          "rise": 0.1760835446309328
+        },
+        "S4@2000": {
+          "value": 3.3747247107485507,
+          "rise": 0.21185121274121754
+        },
+        "R2@1000": {
+          "value": 3.234221337703948,
+          "rise": 0.16139696902882728
+        },
+        "R2@2000": {
+          "value": 3.335702212313388,
+          "rise": 0.19783837729356568
+        },
+        "A0": {
+          "value": 2.7847681920579137,
+          "rise": 0.0
+        }
+      }
+    },
+    "diffs": {
+      "J_beta": {
+        "pair": "R2@2000 - S2@2000",
+        "diff_points": 2.23800339002864,
+        "se_points": 0.25905602264469296,
+        "lb_points": 1.7555629092525349,
+        "ub_points": 2.749169558392496,
+        "n_sequences": 64,
+        "n_boot": 2000,
+        "seed": 20261130,
+        "status": "COMPUTED"
+      },
+      "A_tilde": {
+        "pair": "S4@2000 - S2@2000",
+        "diff_points": 3.6728418944516084,
+        "se_points": 0.2848055959093849,
+        "lb_points": 3.1072712704417746,
+        "ub_points": 4.229750951867758,
+        "n_sequences": 64,
+        "n_boot": 2000,
+        "seed": 20261130,
+        "status": "COMPUTED"
+      }
+    },
+    "advantage_share_first_100": 0.44444791601574707
+  },
+  "selection": {
+    "x_star": "S4",
+    "xd_star": "S4d",
+    "source": "selection.json",
+    "v_scores": {
+      "S2": 1.14505952748585,
+      "S4": 1.152954241499824,
+      "R2": 1.1437141992225504,
+      "S4d": 1.1507323599374288,
+      "R2d": 1.1373757942516944
+    },
+    "flat_flags": {
+      "S4": false,
+      "R2": true
+    },
+    "beta": 0.5
+  },
+  "g1": {
+    "arm": "S4",
+    "budget": "3x30",
+    "endpoint": "live",
+    "endpoint_reasons": [
+      "S4 failed the tree hygiene check",
+      "A0 failed the tree hygiene check"
+    ],
+    "min_delta_pool_pct": 2.0,
+    "delta_pool": 0.11728690494095817,
+    "lb": 0.10539585762333425,
+    "ub": 0.12995896647341154,
+    "per_set": {
+      "coco_caption": {
+        "delta": 0.029064312634864198,
+        "lb": 0.02037432245041515,
+        "ub": 0.037857518709217386,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "sqa": {
+        "delta": 0.16154011839872018,
+        "lb": 0.12697723181032905,
+        "ub": 0.1998123515998751,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "textvqa": {
+        "delta": 0.18085800500738825,
+        "lb": 0.15715074857023947,
+        "ub": 0.2036710374869195,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "docvqa": {
+        "delta": 0.1040390249992198,
+        "lb": 0.08283875531776652,
+        "ub": 0.1260545592229736,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      }
+    },
+    "nolast_delta_pool": null,
+    "nolast_lb": null,
+    "headroom_gain": {
+      "coco_caption": 0.15307576294628258,
+      "sqa": 0.37285714285714294,
+      "textvqa": 0.471185499086838,
+      "docvqa": 0.24745634518715148
+    },
+    "zero_cycle_prompts": {
+      "S4": {
+        "coco_caption": 21,
+        "sqa": 13,
+        "textvqa": 16,
+        "docvqa": 6
+      },
+      "A0": {
+        "coco_caption": 21,
+        "sqa": 30,
+        "textvqa": 23,
+        "docvqa": 20
+      }
+    },
+    "tau_nolast": {
+      "S4": {
+        "coco_caption": 3.421161825726141,
+        "sqa": 3.2910769230769232,
+        "textvqa": 3.454701273261508,
+        "docvqa": 3.082572941309001
+      },
+      "A0": {
+        "coco_caption": 3.313292884721456,
+        "sqa": 2.8411572052401746,
+        "textvqa": 2.95191577119288,
+        "docvqa": 2.7822009170487703
+      }
+    },
+    "status": "PASS",
+    "note": "live endpoint: the pair is paired by prompt, trajectories may differ; tau^-last not available for live pairs"
+  },
+  "g1_d": {
+    "arm": "S4d",
+    "budget": "5x40",
+    "endpoint": "live",
+    "endpoint_reasons": [
+      "G0.8 failed or incomplete at 5x40",
+      "S4d failed the tree hygiene check",
+      "A0 failed the tree hygiene check"
+    ],
+    "min_delta_pool_pct": 2.0,
+    "delta_pool": 0.2270181842258776,
+    "lb": 0.20791522226139048,
+    "ub": 0.24710870897673254,
+    "per_set": {
+      "coco_caption": {
+        "delta": 0.08719381462770626,
+        "lb": 0.07117436460896553,
+        "ub": 0.10327211437560413,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "sqa": {
+        "delta": 0.31026413999487024,
+        "lb": 0.2567671996111629,
+        "ub": 0.3713147119762159,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "textvqa": {
+        "delta": 0.3275163397237113,
+        "lb": 0.28422256989062666,
+        "ub": 0.3691858185084709,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "docvqa": {
+        "delta": 0.19866629156930182,
+        "lb": 0.16719457693130368,
+        "ub": 0.23369410169114624,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      }
+    },
+    "nolast_delta_pool": null,
+    "nolast_lb": null,
+    "headroom_gain": {
+      "coco_caption": 0.18105984342880355,
+      "sqa": 0.3372614865596806,
+      "textvqa": 0.42940922803373777,
+      "docvqa": 0.22254332887571454
+    },
+    "zero_cycle_prompts": {
+      "S4d": {
+        "coco_caption": 7,
+        "sqa": 18,
+        "textvqa": 12,
+        "docvqa": 6
+      },
+      "A0": {
+        "coco_caption": 16,
+        "sqa": 23,
+        "textvqa": 17,
+        "docvqa": 17
+      }
+    },
+    "tau_nolast": {
+      "S4d": {
+        "coco_caption": 4.3691599539700805,
+        "sqa": 4.228228228228228,
+        "textvqa": 4.5650107329040175,
+        "docvqa": 3.832332131891603
+      },
+      "A0": {
+        "coco_caption": 3.997859589041096,
+        "sqa": 3.1788715486194477,
+        "textvqa": 3.456564417177914,
+        "docvqa": 3.210715946071595
+      }
+    },
+    "status": "PASS",
+    "note": "live endpoint: the pair is paired by prompt, trajectories may differ; tau^-last not available for live pairs"
+  },
+  "g2": {
+    "pair": [
+      "R2",
+      "S4"
+    ],
+    "budget": "3x30",
+    "endpoint": "live",
+    "endpoint_reasons": [
+      "R2 failed the tree hygiene check",
+      "S4 failed the tree hygiene check"
+    ],
+    "rules": {
+      "min_delta_set_pct": 5.0,
+      "min_sets": 2,
+      "lb_gt": 0.0,
+      "min_every_set_pct": -1.0,
+      "kill_max_delta_set_pct": 2.0
+    },
+    "per_set": {
+      "coco_caption": {
+        "delta": -0.007478684989073114,
+        "lb": -0.012747236782340798,
+        "ub": -0.002249028222051752,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "sqa": {
+        "delta": 0.0014853572273063609,
+        "lb": -0.007478460596751169,
+        "ub": 0.01072478399584198,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "textvqa": {
+        "delta": -0.005595884804721063,
+        "lb": -0.01153704425165103,
+        "ub": -7.458333909493575e-05,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "docvqa": {
+        "delta": -0.005320785191446964,
+        "lb": -0.01417675244303962,
+        "ub": 0.0037922286025140473,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      }
+    },
+    "pool": {
+      "delta": -0.004233295934323311,
+      "lb": -0.007728864922166734,
+      "ub": -0.0006533735363170035,
+      "nolast_delta": null,
+      "nolast_lb": null,
+      "nolast_ub": null
+    },
+    "classes": {
+      "coco_caption": {
+        "delta": -0.007478684989073114,
+        "lb": -0.012747236782340798,
+        "go": false,
+        "neg": false,
+        "kill": true,
+        "defined": true
+      },
+      "sqa": {
+        "delta": 0.0014853572273063609,
+        "lb": -0.007478460596751169,
+        "go": false,
+        "neg": false,
+        "kill": true,
+        "defined": true
+      },
+      "textvqa": {
+        "delta": -0.005595884804721063,
+        "lb": -0.01153704425165103,
+        "go": false,
+        "neg": false,
+        "kill": true,
+        "defined": true
+      },
+      "docvqa": {
+        "delta": -0.005320785191446964,
+        "lb": -0.01417675244303962,
+        "go": false,
+        "neg": false,
+        "kill": true,
+        "defined": true
+      }
+    },
+    "headroom_gain": {
+      "coco_caption": -0.03525072017150131,
+      "sqa": -0.01603749983541161,
+      "textvqa": -0.023424745804530397,
+      "docvqa": -0.016896773095183084
+    },
+    "outcome": "KILL",
+    "sets_go": 0,
+    "any_set_below_min": false,
+    "all_sets_below_kill": true,
+    "complete": true,
+    "kill_blocked_by": [],
+    "labels": {
+      "kill_strong": true,
+      "strong_go": false,
+      "tree_pg_not_effective": false,
+      "supervised_flag": false,
+      "delta_pool_S2_vs_S4": -0.00656581808933665
+    },
+    "status": "DECIDED",
+    "note": "live endpoint (G0.8 failed at 3x30 or a hygiene failure): paired by prompt, trajectories may differ"
+  },
+  "depth": {
+    "pair": [
+      "R2d",
+      "S4d"
+    ],
+    "budget": "5x40",
+    "endpoint": "live",
+    "endpoint_reasons": [
+      "G0.8 failed or incomplete at 5x40",
+      "R2d failed the tree hygiene check",
+      "S4d failed the tree hygiene check"
+    ],
+    "per_set": {
+      "coco_caption": {
+        "delta": -0.02492864026153052,
+        "lb": -0.035012784257030805,
+        "ub": -0.014431374396719487,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "sqa": {
+        "delta": -0.021119107664101522,
+        "lb": -0.03352581897183593,
+        "ub": -0.008898422801880135,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "textvqa": {
+        "delta": -0.01615273070339196,
+        "lb": -0.024222878373176715,
+        "ub": -0.007890971770765143,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      },
+      "docvqa": {
+        "delta": -0.02145276616307601,
+        "lb": -0.029772227278756835,
+        "ub": -0.013587081659633293,
+        "nolast_delta": null,
+        "nolast_lb": null,
+        "nolast_ub": null,
+        "G": null
+      }
+    },
+    "pool": {
+      "delta": -0.020918301868507072,
+      "lb": -0.025818345288226574,
+      "ub": -0.016043287771735693,
+      "nolast_delta": null,
+      "nolast_lb": null,
+      "nolast_ub": null
+    },
+    "classes": {
+      "coco_caption": {
+        "delta": -0.02492864026153052,
+        "lb": -0.035012784257030805,
+        "go": false,
+        "neg": true,
+        "kill": true,
+        "defined": true
+      },
+      "sqa": {
+        "delta": -0.021119107664101522,
+        "lb": -0.03352581897183593,
+        "go": false,
+        "neg": true,
+        "kill": true,
+        "defined": true
+      },
+      "textvqa": {
+        "delta": -0.01615273070339196,
+        "lb": -0.024222878373176715,
+        "go": false,
+        "neg": true,
+        "kill": true,
+        "defined": true
+      },
+      "docvqa": {
+        "delta": -0.02145276616307601,
+        "lb": -0.029772227278756835,
+        "go": false,
+        "neg": true,
+        "kill": true,
+        "defined": true
+      }
+    },
+    "outcome": "KILL-D",
+    "status": "DECIDED",
+    "headroom_gain": {
+      "coco_caption": -0.0722437636620555,
+      "sqa": -0.0334020618556701,
+      "textvqa": -0.0652567943775528,
+      "docvqa": -0.03624192041628966
+    },
+    "sets_go": 0,
+    "any_set_below_min": true,
+    "all_sets_below_kill": true,
+    "complete": true,
+    "kill_blocked_by": [],
+    "speed_qualifier": {
+      "delta_pool": -0.01882179940360762,
+      "lb": -0.022446701604610153,
+      "ub": -0.015381965837550582,
+      "budgets": {
+        "R2d": "6x40",
+        "S4d": "6x40"
+      },
+      "status": "FAIL",
+      "label": null
+    },
+    "g2_pair_deeper": {
+      "5x40": {
+        "pool": {
+          "delta": -0.005910357066586602,
+          "lb": -0.009889490451818195,
+          "ub": -0.001753511035177513,
+          "nolast_delta": -0.006328101709981104,
+          "nolast_lb": -0.010442238410849347,
+          "nolast_ub": -0.0020974154472940265
+        },
+        "per_set": {
+          "coco_caption": {
+            "delta": -0.008355608043955076,
+            "lb": -0.0139980545572721,
+            "ub": -0.002420413128035759
+          },
+          "sqa": {
+            "delta": -0.007755572357277973,
+            "lb": -0.021110278439269936,
+            "ub": 0.005524527387434475
+          },
+          "textvqa": {
+            "delta": -0.00460803946013133,
+            "lb": -0.009086392675293098,
+            "ub": -0.000218736082609583
+          },
+          "docvqa": {
+            "delta": -0.0029121167213399524,
+            "lb": -0.008387908042349235,
+            "ub": 0.0025407797692293954
+          }
+        }
+      },
+      "7x50": {
+        "pool": {
+          "delta": -0.007619550269179376,
+          "lb": -0.011724045131905059,
+          "ub": -0.0034367076139754094,
+          "nolast_delta": -0.007562436003877071,
+          "nolast_lb": -0.011954413538104336,
+          "nolast_ub": -0.0031345983393262777
+        },
+        "per_set": {
+          "coco_caption": {
+            "delta": -0.011061194225149285,
+            "lb": -0.01844913810714688,
+            "ub": -0.0033854941263549154
+          },
+          "sqa": {
+            "delta": -0.013941399827442913,
+            "lb": -0.026141847690381192,
+            "ub": -0.0010281924309009094
+          },
+          "textvqa": {
+            "delta": 0.0003321599246601803,
+            "lb": -0.004612162376403939,
+            "ub": 0.005358052456769791
+          },
+          "docvqa": {
+            "delta": -0.005748112140065764,
+            "lb": -0.011537783532200807,
+            "ub": 0.0003050408825697737
+          }
+        }
+      }
+    }
+  },
+  "signature": {
+    "applies_to_outcome": false,
+    "conditions": {
+      "margin_by_rl_arm": {
+        "status": "PASS",
+        "note": "R2 / R2d are the only RL arms in the reduced scope"
+      },
+      "msel_minus_nsel": {
+        "status": "MISSING",
+        "detail": "no pooled mechanism block (denominator not positive, or eval_tau run without --g2-pair)"
+      },
+      "stop_cause_shift": {
+        "cut_or_beam": {
+          "share_x": 0.17557127089890856,
+          "share_y": 0.17557032660430003,
+          "diff": 9.442946085347348e-07,
+          "lb": -0.0033093875002927486,
+          "ub": 0.003433902878752958
+        },
+        "miss": {
+          "share_x": 0.15431467931161347,
+          "share_y": 0.14758739537173807,
+          "diff": 0.0067272839398754,
+          "lb": 0.0034908877619549707,
+          "ub": 0.009900776775799343
+        },
+        "status": "FAIL"
+      },
+      "depth_margin": {
+        "delta_pool_3x30": -0.004233295934323311,
+        "delta_pool_5x40": -0.020918301868507072,
+        "status": "FAIL"
+      }
+    },
+    "status": "MISSING",
+    "claim_allowed": false
+  },
+  "sensitivity": {
+    "note": "every class recomputed with tau^-last (each prompt's final cycle removed); the registered outcome stands",
+    "flags": []
+  },
+  "outcome": {
+    "outcome": "KILL",
+    "labels": [
+      "KILL-strong"
+    ],
+    "inconclusive_reasons": [],
+    "g1": "PASS",
+    "g2": "KILL",
+    "depth": "KILL-D",
+    "mechanics": "PASS",
+    "signature": "MISSING",
+    "sensitivity_flags": [],
+    "scope_note": "G2 KILL (scope: continued training from A0, 12,000 sequence passes, bench-template T=0 data, tree terms at 3x30 / 5x40, one estimator at fixed beta, K=8, K'=32, one seed; does not rule out a true effect of +1 to +2 %)"
+  }
+}
