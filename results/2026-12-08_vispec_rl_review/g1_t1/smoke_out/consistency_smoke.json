@@ -1,0 +1,446 @@
+[
+ {
+  "dataset": "coco_caption",
+  "t1": {
+   "prompts": 2,
+   "sim": {
+    "cycles": 108,
+    "zero_share": 0.09259259259259259,
+    "mean_acc": 2.425925925925926,
+    "dist": [
+     0.09259259259259259,
+     0.19444444444444445,
+     0.21296296296296297,
+     0.19444444444444445,
+     0.3055555555555556
+    ],
+    "cycles_per_prompt": 54.0
+   },
+   "live": {
+    "cycles": 107,
+    "zero_share": 0.11214953271028037,
+    "mean_acc": 2.411214953271028,
+    "dist": [
+     0.11214953271028037,
+     0.19626168224299065,
+     0.22429906542056074,
+     0.102803738317757,
+     0.3644859813084112
+    ],
+    "cycles_per_prompt": 53.5
+   },
+   "live_all_100": {
+    "cycles": 7127,
+    "zero_share": 0.11673916093728076,
+    "mean_acc": 2.394134979654834,
+    "dist": [
+     0.11673916093728076,
+     0.19194612038725972,
+     0.20218885926757402,
+     0.15869229689911604,
+     0.3304335625087695
+    ],
+    "cycles_per_prompt": 71.27
+   },
+   "zero_share_diff_ci95": [
+    -0.09673202614379085,
+    0.027462946817785536
+   ],
+   "mean_acc_diff_ci95": [
+    -0.14341761115954688,
+    0.3137254901960782
+   ],
+   "per_prompt_mean_acc_spearman": null,
+   "coupling_first_level": {
+    "positions": 368,
+    "realised_first_level_accept": 0.8831521739130435,
+    "expected_first_level_accept": 0.8795607089996338,
+    "diff": 0.00359146491340967,
+    "diff_ci95": [
+     -0.0019192941334782443,
+     0.014568176211380401
+    ],
+    "z_naive": 0.2545668941538957
+   },
+   "time": {
+    "cost_source": "gpu4_t1",
+    "cost": {
+     "form": "ntok",
+     "draft": {
+      "one": 0.002043452725561072,
+      "levels": 0.0016273392155562198,
+      "size": 3.4419170941996063e-06,
+      "prev": 1.0911392339431754e-05
+     },
+     "verify": {
+      "one": 0.02390546149370424,
+      "size": 0.00019024401086495803,
+      "ctx_k": 0.001004210461474613,
+      "ntok": 4.785659546634994e-05
+     },
+     "stats": {
+      "draft": {
+       "n": 246,
+       "n_used": 240,
+       "r2": 0.9990665391271006,
+       "mae_ms": 0.055294862466913224,
+       "mean_ms": 7.449108333333332
+      },
+      "verify": {
+       "n": 249,
+       "n_used": 249,
+       "r2": 0.9418300854802334,
+       "mae_ms": 0.4864197410015727,
+       "mean_ms": 32.60942971887551
+      },
+      "n_cycles": 249,
+      "auto_choice": "ntok (ext had negative leaves weights [-0.0088] ms)"
+     }
+    },
+    "sim_tok_s_mean_prompt": 66.12079444445772,
+    "live_tok_s_mean_prompt": 67.65177760458462,
+    "sim_over_live_pct": -2.2630346375749233,
+    "sim_decode_ms_per_cycle": 39.049601764887846,
+    "live_decode_ms_per_cycle": 37.939717592109915,
+    "decode_ms_per_cycle_sim_over_live_pct": 2.925388598592904,
+    "sim_decode_tok_s": 87.73267257763456,
+    "live_decode_tok_s": 89.91144820699553,
+    "note": "decode = wall minus the per-prompt prefix of the 11-23 T=0 profile (same prompt on both sides); per-prompt tok/s mixes different sampled output lengths; live = upstream gen_spec_answer script on 11-28 (GPUs 0-2), new_tokens include post-EOS tokens; sim = trace + cost model"
+   }
+  },
+  "t0_reference": {
+   "prompts": 100,
+   "sim": {
+    "cycles": 5539,
+    "zero_share": 0.026900162484202926,
+    "mean_acc": 3.2883191911897454,
+    "dist": [
+     0.026900162484202926,
+     0.059216465065896375,
+     0.1278209063007763,
+     0.1707889510742011,
+     0.6152735150749232
+    ],
+    "cycles_per_prompt": 55.39
+   },
+   "live": {
+    "cycles": 5448,
+    "zero_share": 0.021108663729809105,
+    "mean_acc": 3.3291116005873715,
+    "dist": [
+     0.021108663729809105,
+     0.05616740088105727,
+     0.12426578560939794,
+     0.1694199706314244,
+     0.6290381791483113
+    ],
+    "cycles_per_prompt": 54.48
+   },
+   "zero_share_diff_ci95": [
+    0.0021330424182157298,
+    0.01084310648100363
+   ],
+   "mean_acc_diff_ci95": [
+    -0.05943463668884693,
+    -0.024214928537141994
+   ],
+   "per_prompt_mean_acc_spearman": 0.9220851312197591
+  }
+ },
+ {
+  "dataset": "sqa",
+  "t1": {
+   "prompts": 2,
+   "sim": {
+    "cycles": 10,
+    "zero_share": 0.2,
+    "mean_acc": 2.7,
+    "dist": [
+     0.2,
+     0.0,
+     0.2,
+     0.1,
+     0.5
+    ],
+    "cycles_per_prompt": 5.0
+   },
+   "live": {
+    "cycles": 6,
+    "zero_share": 0.0,
+    "mean_acc": 3.6666666666666665,
+    "dist": [
+     0.0,
+     0.0,
+     0.16666666666666666,
+     0.0,
+     0.8333333333333334
+    ],
+    "cycles_per_prompt": 3.0
+   },
+   "live_all_100": {
+    "cycles": 2629,
+    "zero_share": 0.14644351464435146,
+    "mean_acc": 2.079497907949791,
+    "dist": [
+     0.14644351464435146,
+     0.2403955876759224,
+     0.22632179535945227,
+     0.16089767972613161,
+     0.22594142259414227
+    ],
+    "cycles_per_prompt": 26.29
+   },
+   "zero_share_diff_ci95": [
+    0.0,
+    0.6666666666666666
+   ],
+   "mean_acc_diff_ci95": [
+    -2.666666666666667,
+    -0.2142857142857144
+   ],
+   "per_prompt_mean_acc_spearman": null,
+   "coupling_first_level": {
+    "positions": 35,
+    "realised_first_level_accept": 0.9428571428571428,
+    "expected_first_level_accept": 0.9645262360572815,
+    "diff": -0.021669093200138656,
+    "diff_ci95": [
+     -0.12714264790217078,
+     0.0001529640164869006
+    ],
+    "z_naive": -0.7969022536407347
+   },
+   "time": {
+    "cost_source": "gpu4_t1",
+    "cost": {
+     "form": "ntok",
+     "draft": {
+      "one": 0.0023554355780421566,
+      "levels": 0.0016289995169925708,
+      "size": 3.160890737123076e-06,
+      "prev": -2.505706782636715e-05
+     },
+     "verify": {
+      "one": 0.025057758915936593,
+      "size": 0.00014632409055148195,
+      "ctx_k": 0.0005350748502616359,
+      "ntok": -1.885367451882285e-05
+     },
+     "stats": {
+      "draft": {
+       "n": 171,
+       "n_used": 148,
+       "r2": 0.9954668082339818,
+       "mae_ms": 0.09382343203009426,
+       "mean_ms": 7.762040540540541
+      },
+      "verify": {
+       "n": 174,
+       "n_used": 173,
+       "r2": 0.9311341585330852,
+       "mae_ms": 0.33052298262855156,
+       "mean_ms": 30.369005780346818
+      },
+      "n_cycles": 174,
+      "auto_choice": "ntok (ext had negative leaves weights [-0.0099, -0.0304] ms)"
+     }
+    },
+    "sim_tok_s_mean_prompt": 23.689476962929024,
+    "live_tok_s_mean_prompt": 21.48378378023947,
+    "sim_over_live_pct": 10.266781704991491,
+    "sim_decode_ms_per_cycle": 38.53647652575686,
+    "live_decode_ms_per_cycle": 37.077750946128994,
+    "decode_ms_per_cycle_sim_over_live_pct": 3.934234257485758,
+    "sim_decode_tok_s": 96.0129294002011,
+    "live_decode_tok_s": 125.86164337332544,
+    "note": "decode = wall minus the per-prompt prefix of the 11-23 T=0 profile (same prompt on both sides); per-prompt tok/s mixes different sampled output lengths; live = upstream gen_spec_answer script on 11-28 (GPUs 0-2), new_tokens include post-EOS tokens; sim = trace + cost model"
+   }
+  },
+  "t0_reference": {
+   "prompts": 100,
+   "sim": {
+    "cycles": 1932,
+    "zero_share": 0.046583850931677016,
+    "mean_acc": 2.782608695652174,
+    "dist": [
+     0.046583850931677016,
+     0.13043478260869565,
+     0.2127329192546584,
+     0.21428571428571427,
+     0.39596273291925466
+    ],
+    "cycles_per_prompt": 19.32
+   },
+   "live": {
+    "cycles": 1970,
+    "zero_share": 0.03350253807106599,
+    "mean_acc": 2.8197969543147208,
+    "dist": [
+     0.03350253807106599,
+     0.1350253807106599,
+     0.2116751269035533,
+     0.21776649746192894,
+     0.4020304568527919
+    ],
+    "cycles_per_prompt": 19.7
+   },
+   "zero_share_diff_ci95": [
+    0.008037514169288839,
+    0.019116919563318853
+   ],
+   "mean_acc_diff_ci95": [
+    -0.05083970044404342,
+    -0.024846277318866315
+   ],
+   "per_prompt_mean_acc_spearman": 0.9407778274391566
+  }
+ },
+ {
+  "dataset": "textvqa",
+  "t1": {
+   "prompts": 2,
+   "sim": {
+    "cycles": 206,
+    "zero_share": 0.16990291262135923,
+    "mean_acc": 1.912621359223301,
+    "dist": [
+     0.16990291262135923,
+     0.24757281553398058,
+     0.24271844660194175,
+     0.1796116504854369,
+     0.16019417475728157
+    ],
+    "cycles_per_prompt": 103.0
+   },
+   "live": {
+    "cycles": 40,
+    "zero_share": 0.25,
+    "mean_acc": 1.725,
+    "dist": [
+     0.25,
+     0.275,
+     0.2,
+     0.05,
+     0.225
+    ],
+    "cycles_per_prompt": 20.0
+   },
+   "live_all_100": {
+    "cycles": 14309,
+    "zero_share": 0.2126633587252778,
+    "mean_acc": 1.794045705500035,
+    "dist": [
+     0.2126633587252778,
+     0.26179327695855753,
+     0.2184639038367461,
+     0.132993221049689,
+     0.17408623942972953
+    ],
+    "cycles_per_prompt": 143.09
+   },
+   "zero_share_diff_ci95": [
+    -0.12843488649940263,
+    -0.007936507936507936
+   ],
+   "mean_acc_diff_ci95": [
+    -0.6394557823129252,
+    0.5627240143369177
+   ],
+   "per_prompt_mean_acc_spearman": null,
+   "coupling_first_level": {
+    "positions": 598,
+    "realised_first_level_accept": 0.8394648829431438,
+    "expected_first_level_accept": 0.8194372653961182,
+    "diff": 0.020027617547025645,
+    "diff_ci95": [
+     0.012074488197442723,
+     0.026271471514630718
+    ],
+    "z_naive": 1.5042908522621783
+   },
+   "time": {
+    "cost_source": "gpu4_t1",
+    "cost": {
+     "form": "ntok",
+     "draft": {
+      "one": 0.0021506019942334376,
+      "levels": 0.001642270578924082,
+      "size": 3.3691494695378056e-06,
+      "prev": 1.9968286927596153e-05
+     },
+     "verify": {
+      "one": 0.020789482907087292,
+      "size": 0.0002104655706479651,
+      "ctx_k": 0.002257427418083275,
+      "ntok": 4.219021580427465e-05
+     },
+     "stats": {
+      "draft": {
+       "n": 516,
+       "n_used": 511,
+       "r2": 0.9994691291583472,
+       "mae_ms": 0.04229388244858315,
+       "mean_ms": 7.86589432485323
+      },
+      "verify": {
+       "n": 519,
+       "n_used": 519,
+       "r2": 0.9486775731688224,
+       "mae_ms": 0.5198845858305513,
+       "mean_ms": 33.82501348747592
+      },
+      "n_cycles": 519,
+      "auto_choice": "ntok (ext had negative leaves weights [-0.0, -0.0003] ms)"
+     }
+    },
+    "sim_tok_s_mean_prompt": 63.33400407878656,
+    "live_tok_s_mean_prompt": 36.568979533979636,
+    "sim_over_live_pct": 73.19051525607121,
+    "sim_decode_ms_per_cycle": 39.57705494116849,
+    "live_decode_ms_per_cycle": 38.738679696991674,
+    "decode_ms_per_cycle_sim_over_live_pct": 2.164181254328934,
+    "sim_decode_tok_s": 73.59368612831167,
+    "live_decode_tok_s": 70.34313046584329,
+    "note": "decode = wall minus the per-prompt prefix of the 11-23 T=0 profile (same prompt on both sides); per-prompt tok/s mixes different sampled output lengths; live = upstream gen_spec_answer script on 11-28 (GPUs 0-2), new_tokens include post-EOS tokens; sim = trace + cost model"
+   }
+  },
+  "t0_reference": {
+   "prompts": 100,
+   "sim": {
+    "cycles": 9310,
+    "zero_share": 0.04360902255639098,
+    "mean_acc": 2.9442534908700324,
+    "dist": [
+     0.04360902255639098,
+     0.11342642320085929,
+     0.17551020408163265,
+     0.19001074113856067,
+     0.4774436090225564
+    ],
+    "cycles_per_prompt": 93.1
+   },
+   "live": {
+    "cycles": 9312,
+    "zero_share": 0.04209621993127148,
+    "mean_acc": 2.9393256013745703,
+    "dist": [
+     0.04209621993127148,
+     0.11587199312714777,
+     0.17686855670103094,
+     0.19093642611683848,
+     0.4742268041237113
+    ],
+    "cycles_per_prompt": 93.12
+   },
+   "zero_share_diff_ci95": [
+    -0.0008521754643055218,
+    0.00400746776764604
+   ],
+   "mean_acc_diff_ci95": [
+    -0.010863962073637467,
+    0.023265606051906248
+   ],
+   "per_prompt_mean_acc_spearman": 0.8686161612319048
+  }
+ }
+]

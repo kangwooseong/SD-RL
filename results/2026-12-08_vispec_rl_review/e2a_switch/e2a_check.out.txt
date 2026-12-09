@@ -1,0 +1,11 @@
+[13:32:53] loaded [('train', 230), ('val', 53)] in 10.1s
+max |DP(sigma=0) - oracle_values[0]| = 0.0
+rule lockstep vs oracle_train: [0.98743 1.01052 1.03383 1.03338 1.01733 0.97905 0.94002] [0.98743 1.01052 1.03383 1.03338 1.01733 0.97905 0.94002] max abs diff 1.1102230246251565e-16
+fixed depth 1..6 rel: [0.86105 0.96853 1.      1.00388 0.98957 0.96801]
+probe u90 lockstep [1.03456761] oracle_train 1.0345676085719786
+hysteresis(h=1,0,0) == rule at sigma 4ms: True
+hysteresis lockstep, 600 combos x 53 prompts: 0.8s
+sigma 0 ms: S(full) 0.98%  S(decode) 1.29%
+sigma 2 ms: S(full) 2.06%  S(decode) 2.69%
+sigma 8 ms: S(full) 4.47%  S(decode) 5.73%
+sigma 32 ms: S(full) 5.23%  S(decode) 6.62%

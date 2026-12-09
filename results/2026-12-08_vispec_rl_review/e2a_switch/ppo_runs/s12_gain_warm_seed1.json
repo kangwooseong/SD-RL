@@ -1,0 +1,5711 @@
+{
+ "sigma_ms": 12.0,
+ "kind": "gain",
+ "init": "warm",
+ "seed": 1,
+ "updates": 500,
+ "rollout_decisions": 1024,
+ "lr": 0.005,
+ "val_every": 10,
+ "gamma": 1.0,
+ "gae_lambda": 0.9,
+ "warm_tau": 0.01,
+ "warm_schmitt": null,
+ "init_policy": {
+  "weights": [
+   0.0,
+   12.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bias": 13.815510557964274
+ },
+ "rule_tau_selected": 0.01,
+ "rule_train": 0.9295555314320767,
+ "rule_val": 0.9169604382657313,
+ "best": {
+  "policy": {
+   "weights": [
+    2.213334321975708,
+    9.69062614440918,
+    1.3869165182113647,
+    1.831493616104126,
+    1.9794588088989258,
+    1.8829923868179321,
+    2.025160074234009,
+    2.0345563888549805,
+    0.09034161269664764
+   ],
+   "bias": 15.753695487976074
+  },
+  "seed": 1,
+  "update": 260,
+  "cycles": 64589,
+  "validation_vs_fixed20": 0.9679152338215959
+ },
+ "log": [
+  {
+   "update": 0,
+   "validation_vs_fixed20": 0.9169604382657313,
+   "val_switch_per_cycle": 0.3108022741629817,
+   "val_mean_depth": 5.645609602021478,
+   "cycles": 0
+  },
+  {
+   "update": 1,
+   "cycles": 282,
+   "reward_per_cycle": -0.10729943189293308,
+   "rate_ref": 103.79614957067542,
+   "entropy": 0.09960579872131348,
+   "action_dist": [
+    0.072,
+    0.928
+   ]
+  },
+  {
+   "update": 2,
+   "cycles": 591,
+   "reward_per_cycle": -0.08804757106766081,
+   "rate_ref": 99.09460738127427,
+   "entropy": 0.051628269255161285,
+   "action_dist": [
+    0.041,
+    0.959
+   ]
+  },
+  {
+   "update": 3,
+   "cycles": 837,
+   "reward_per_cycle": -0.004870406820228495,
+   "rate_ref": 95.09403816059816,
+   "entropy": 0.11503131687641144,
+   "action_dist": [
+    0.059,
+    0.941
+   ]
+  },
+  {
+   "update": 4,
+   "cycles": 1051,
+   "reward_per_cycle": 0.0627068071189446,
+   "rate_ref": 94.87383154223778,
+   "entropy": 0.05501953512430191,
+   "action_dist": [
+    0.028,
+    0.972
+   ]
+  },
+  {
+   "update": 5,
+   "cycles": 1301,
+   "reward_per_cycle": 0.028459284954136663,
+   "rate_ref": 97.74992612122786,
+   "entropy": 0.042647749185562134,
+   "action_dist": [
+    0.029,
+    0.971
+   ]
+  },
+  {
+   "update": 6,
+   "cycles": 1542,
+   "reward_per_cycle": -0.0033387319911247276,
+   "rate_ref": 99.05654265660854,
+   "entropy": 0.033482491970062256,
+   "action_dist": [
+    0.019,
+    0.981
+   ]
+  },
+  {
+   "update": 7,
+   "cycles": 1772,
+   "reward_per_cycle": 0.15548926809282868,
+   "rate_ref": 98.90090340616679,
+   "entropy": 0.03800371289253235,
+   "action_dist": [
+    0.017,
+    0.983
+   ]
+  },
+  {
+   "update": 8,
+   "cycles": 1985,
+   "reward_per_cycle": -0.13307565557141562,
+   "rate_ref": 106.21658085101436,
+   "entropy": 0.06104926019906998,
+   "action_dist": [
+    0.023,
+    0.977
+   ]
+  },
+  {
+   "update": 9,
+   "cycles": 2298,
+   "reward_per_cycle": -0.21120890430632694,
+   "rate_ref": 100.05578413318793,
+   "entropy": 0.04793526232242584,
+   "action_dist": [
+    0.036,
+    0.964
+   ]
+  },
+  {
+   "update": 10,
+   "cycles": 2682,
+   "reward_per_cycle": -0.16977777006110562,
+   "rate_ref": 90.58232725094354,
+   "entropy": 0.10497511923313141,
+   "action_dist": [
+    0.061,
+    0.939
+   ],
+   "validation_vs_fixed20": 0.9469457800801537,
+   "val_switch_per_cycle": 0.13866077068856603,
+   "val_mean_depth": 5.854390397978522
+  },
+  {
+   "update": 11,
+   "cycles": 2970,
+   "reward_per_cycle": 0.0639623973807684,
+   "rate_ref": 83.1670039167762,
+   "entropy": 0.030755264684557915,
+   "action_dist": [
+    0.022,
+    0.978
+   ]
+  },
+  {
+   "update": 12,
+   "cycles": 3203,
+   "reward_per_cycle": 0.07226162326110244,
+   "rate_ref": 86.04591306781978,
+   "entropy": 0.04181060567498207,
+   "action_dist": [
+    0.018,
+    0.982
+   ]
+  },
+  {
+   "update": 13,
+   "cycles": 3480,
+   "reward_per_cycle": 0.2366407668544195,
+   "rate_ref": 89.43222236260196,
+   "entropy": 0.016905859112739563,
+   "action_dist": [
+    0.045,
+    0.955
+   ]
+  },
+  {
+   "update": 14,
+   "cycles": 3811,
+   "reward_per_cycle": -0.0018404197672012208,
+   "rate_ref": 100.1512311397188,
+   "entropy": 0.07511445879936218,
+   "action_dist": [
+    0.036,
+    0.964
+   ]
+  },
+  {
+   "update": 15,
+   "cycles": 4089,
+   "reward_per_cycle": -0.05077626922186214,
+   "rate_ref": 100.06526743250694,
+   "entropy": 0.038934942334890366,
+   "action_dist": [
+    0.02,
+    0.98
+   ]
+  },
+  {
+   "update": 16,
+   "cycles": 4334,
+   "reward_per_cycle": -0.011938043594786821,
+   "rate_ref": 97.723709773293,
+   "entropy": 0.009885995648801327,
+   "action_dist": [
+    0.011,
+    0.989
+   ]
+  },
+  {
+   "update": 17,
+   "cycles": 4557,
+   "reward_per_cycle": -0.05572556557859039,
+   "rate_ref": 97.16420203520369,
+   "entropy": 0.018047628924250603,
+   "action_dist": [
+    0.015,
+    0.985
+   ]
+  },
+  {
+   "update": 18,
+   "cycles": 4767,
+   "reward_per_cycle": -0.19493163515432455,
+   "rate_ref": 94.56673864193988,
+   "entropy": 0.10076123476028442,
+   "action_dist": [
+    0.042,
+    0.958
+   ]
+  },
+  {
+   "update": 19,
+   "cycles": 5006,
+   "reward_per_cycle": 0.26042293223336693,
+   "rate_ref": 85.91363460194162,
+   "entropy": 0.02189168520271778,
+   "action_dist": [
+    0.021,
+    0.979
+   ]
+  },
+  {
+   "update": 20,
+   "cycles": 5220,
+   "reward_per_cycle": -0.042806807535731975,
+   "rate_ref": 97.8759256206522,
+   "entropy": 0.05136960744857788,
+   "action_dist": [
+    0.016,
+    0.984
+   ],
+   "validation_vs_fixed20": 0.9589702876257205,
+   "val_switch_per_cycle": 0.07106759317751106,
+   "val_mean_depth": 5.921983575489577
+  },
+  {
+   "update": 21,
+   "cycles": 5442,
+   "reward_per_cycle": -0.25434500170121643,
+   "rate_ref": 95.86478856320655,
+   "entropy": 0.027366098016500473,
+   "action_dist": [
+    0.02,
+    0.98
+   ]
+  },
+  {
+   "update": 22,
+   "cycles": 5665,
+   "reward_per_cycle": 0.1158272256981255,
+   "rate_ref": 84.27209690682518,
+   "entropy": 0.026491234079003334,
+   "action_dist": [
+    0.007,
+    0.993
+   ]
+  },
+  {
+   "update": 23,
+   "cycles": 5914,
+   "reward_per_cycle": 0.056449476108579734,
+   "rate_ref": 89.76409343538948,
+   "entropy": 0.008335595019161701,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 24,
+   "cycles": 6151,
+   "reward_per_cycle": 0.16399994244120827,
+   "rate_ref": 92.44353407686495,
+   "entropy": 0.004744083620607853,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 25,
+   "cycles": 6394,
+   "reward_per_cycle": 0.231679860686266,
+   "rate_ref": 100.6326603452334,
+   "entropy": 0.0016576738562434912,
+   "action_dist": [
+    0.007,
+    0.993
+   ]
+  },
+  {
+   "update": 26,
+   "cycles": 6606,
+   "reward_per_cycle": 0.07437664688115153,
+   "rate_ref": 111.62489709396088,
+   "entropy": 0.0007167415460571647,
+   "action_dist": [
+    0.005,
+    0.995
+   ]
+  },
+  {
+   "update": 27,
+   "cycles": 6886,
+   "reward_per_cycle": -0.16662288337519585,
+   "rate_ref": 115.15945676304602,
+   "entropy": 0.007697020657360554,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 28,
+   "cycles": 7108,
+   "reward_per_cycle": -0.2252185122287279,
+   "rate_ref": 107.21531040747888,
+   "entropy": 0.013440378941595554,
+   "action_dist": [
+    0.008,
+    0.992
+   ]
+  },
+  {
+   "update": 29,
+   "cycles": 7314,
+   "reward_per_cycle": -0.09937585676732118,
+   "rate_ref": 96.57912500890532,
+   "entropy": 0.0021582990884780884,
+   "action_dist": [
+    0.009,
+    0.991
+   ]
+  },
+  {
+   "update": 30,
+   "cycles": 7523,
+   "reward_per_cycle": 0.15611457767374315,
+   "rate_ref": 91.9644781669939,
+   "entropy": 0.00024387973826378584,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9646810026148084,
+   "val_switch_per_cycle": 0.03253316487681617,
+   "val_mean_depth": 5.964939987365761
+  },
+  {
+   "update": 31,
+   "cycles": 7736,
+   "reward_per_cycle": -0.049481944950726546,
+   "rate_ref": 99.53711343290254,
+   "entropy": 0.010399292223155499,
+   "action_dist": [
+    0.006,
+    0.994
+   ]
+  },
+  {
+   "update": 32,
+   "cycles": 7975,
+   "reward_per_cycle": 0.016540924464434035,
+   "rate_ref": 97.16135274223032,
+   "entropy": 0.011364636942744255,
+   "action_dist": [
+    0.022,
+    0.978
+   ]
+  },
+  {
+   "update": 33,
+   "cycles": 8180,
+   "reward_per_cycle": -0.05489143871639104,
+   "rate_ref": 97.93639553950487,
+   "entropy": 0.0002132434310624376,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 34,
+   "cycles": 8436,
+   "reward_per_cycle": -0.006295237705703262,
+   "rate_ref": 95.31249345819435,
+   "entropy": 0.004012740682810545,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 35,
+   "cycles": 8704,
+   "reward_per_cycle": -0.03659667985581058,
+   "rate_ref": 95.00906247933699,
+   "entropy": 0.0035983806010335684,
+   "action_dist": [
+    0.005,
+    0.995
+   ]
+  },
+  {
+   "update": 36,
+   "cycles": 8946,
+   "reward_per_cycle": 0.1879402618573395,
+   "rate_ref": 93.29175104447891,
+   "entropy": 0.01136411540210247,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 37,
+   "cycles": 9252,
+   "reward_per_cycle": -0.021401786410442054,
+   "rate_ref": 102.19568419859218,
+   "entropy": 0.003889452898874879,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 38,
+   "cycles": 9470,
+   "reward_per_cycle": -0.07264824135685573,
+   "rate_ref": 101.17870163467765,
+   "entropy": 0.00929548405110836,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 39,
+   "cycles": 9712,
+   "reward_per_cycle": 0.11652782091498345,
+   "rate_ref": 97.77422852432213,
+   "entropy": 0.004861536901444197,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 40,
+   "cycles": 10044,
+   "reward_per_cycle": -0.032417835415103166,
+   "rate_ref": 103.34321282639122,
+   "entropy": 0.001962837530300021,
+   "action_dist": [
+    0.002,
+    0.998
+   ],
+   "validation_vs_fixed20": 0.9654200610457995,
+   "val_switch_per_cycle": 0.025900189513581806,
+   "val_mean_depth": 5.971572962728995
+  },
+  {
+   "update": 41,
+   "cycles": 10291,
+   "reward_per_cycle": 0.04727992891847358,
+   "rate_ref": 101.78221003660644,
+   "entropy": 0.004355644341558218,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 42,
+   "cycles": 10556,
+   "reward_per_cycle": -0.15485084392336232,
+   "rate_ref": 104.06082878062121,
+   "entropy": 0.013726607896387577,
+   "action_dist": [
+    0.005,
+    0.995
+   ]
+  },
+  {
+   "update": 43,
+   "cycles": 10778,
+   "reward_per_cycle": -0.03651943336559964,
+   "rate_ref": 96.7684837348308,
+   "entropy": 0.007762107532471418,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 44,
+   "cycles": 11084,
+   "reward_per_cycle": 0.013125296105519463,
+   "rate_ref": 95.03361614388186,
+   "entropy": 0.004118382465094328,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 45,
+   "cycles": 11348,
+   "reward_per_cycle": -0.049813032416469095,
+   "rate_ref": 95.67514276159876,
+   "entropy": 0.0009423753945156932,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 46,
+   "cycles": 11598,
+   "reward_per_cycle": 0.161856012822436,
+   "rate_ref": 93.34214364432475,
+   "entropy": 0.016518259420990944,
+   "action_dist": [
+    0.006,
+    0.994
+   ]
+  },
+  {
+   "update": 47,
+   "cycles": 11806,
+   "reward_per_cycle": 0.21269822340313022,
+   "rate_ref": 100.97133060814973,
+   "entropy": 0.009544947184622288,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 48,
+   "cycles": 12047,
+   "reward_per_cycle": -0.022080858195139517,
+   "rate_ref": 111.10039694314975,
+   "entropy": 0.0008800824289210141,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 49,
+   "cycles": 12289,
+   "reward_per_cycle": -0.06184671986961668,
+   "rate_ref": 110.0315606264067,
+   "entropy": 0.0037488483358174562,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 50,
+   "cycles": 12523,
+   "reward_per_cycle": -0.13027894808912946,
+   "rate_ref": 107.0956847504833,
+   "entropy": 0.006516554392874241,
+   "action_dist": [
+    0.003,
+    0.997
+   ],
+   "validation_vs_fixed20": 0.9660345294815956,
+   "val_switch_per_cycle": 0.02021478205938092,
+   "val_mean_depth": 5.976626658243841
+  },
+  {
+   "update": 51,
+   "cycles": 12807,
+   "reward_per_cycle": -0.030199029074648772,
+   "rate_ref": 100.91192830371753,
+   "entropy": 0.002015361562371254,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 52,
+   "cycles": 13013,
+   "reward_per_cycle": 0.10749030107894529,
+   "rate_ref": 99.46622681921758,
+   "entropy": 0.0010650587501004338,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 53,
+   "cycles": 13238,
+   "reward_per_cycle": -0.03877417460791793,
+   "rate_ref": 104.68891537764361,
+   "entropy": 0.0026751398108899593,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 54,
+   "cycles": 13512,
+   "reward_per_cycle": -0.13888806601891357,
+   "rate_ref": 102.84362008318357,
+   "entropy": 0.015970278531312943,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 55,
+   "cycles": 13735,
+   "reward_per_cycle": 0.16494819294305987,
+   "rate_ref": 96.21700770769739,
+   "entropy": 0.0014932152116671205,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 56,
+   "cycles": 13979,
+   "reward_per_cycle": -0.15431687635891764,
+   "rate_ref": 104.2073637197534,
+   "entropy": 0.002743443474173546,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 57,
+   "cycles": 14190,
+   "reward_per_cycle": 0.003979274538297435,
+   "rate_ref": 96.91829699350593,
+   "entropy": 0.024663567543029785,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 58,
+   "cycles": 14405,
+   "reward_per_cycle": -0.12334251149202707,
+   "rate_ref": 97.10784108766336,
+   "entropy": 0.010296331718564034,
+   "action_dist": [
+    0.006,
+    0.994
+   ]
+  },
+  {
+   "update": 59,
+   "cycles": 14629,
+   "reward_per_cycle": 0.07202617192976624,
+   "rate_ref": 91.33440466889282,
+   "entropy": 0.030870171263813972,
+   "action_dist": [
+    0.02,
+    0.98
+   ]
+  },
+  {
+   "update": 60,
+   "cycles": 14853,
+   "reward_per_cycle": 0.11741739975018486,
+   "rate_ref": 94.73575958330031,
+   "entropy": 0.010839519090950489,
+   "action_dist": [
+    0.003,
+    0.997
+   ],
+   "validation_vs_fixed20": 0.9664282569636398,
+   "val_switch_per_cycle": 0.016424510423247,
+   "val_mean_depth": 5.982312065698042
+  },
+  {
+   "update": 61,
+   "cycles": 15062,
+   "reward_per_cycle": 0.03745858571604557,
+   "rate_ref": 100.36801369069232,
+   "entropy": 0.0008644646732136607,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 62,
+   "cycles": 15335,
+   "reward_per_cycle": -0.0839858158833973,
+   "rate_ref": 102.17295096242044,
+   "entropy": 0.006642788648605347,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 63,
+   "cycles": 15633,
+   "reward_per_cycle": -0.07278799447098289,
+   "rate_ref": 98.14334871974013,
+   "entropy": 0.005115560255944729,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 64,
+   "cycles": 15888,
+   "reward_per_cycle": 0.029167884661585965,
+   "rate_ref": 94.67838527154322,
+   "entropy": 0.0006311768665909767,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 65,
+   "cycles": 16131,
+   "reward_per_cycle": 0.23462613324897047,
+   "rate_ref": 96.08362502090176,
+   "entropy": 0.0044283801689744,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 66,
+   "cycles": 16369,
+   "reward_per_cycle": -0.13383873407977068,
+   "rate_ref": 107.26412025039184,
+   "entropy": 0.011406655423343182,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 67,
+   "cycles": 16609,
+   "reward_per_cycle": 0.08564418624499111,
+   "rate_ref": 100.86819344806293,
+   "entropy": 0.0003701084351632744,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 68,
+   "cycles": 16818,
+   "reward_per_cycle": -0.02766757938173816,
+   "rate_ref": 104.95440447397701,
+   "entropy": 0.0006227612611837685,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 69,
+   "cycles": 17025,
+   "reward_per_cycle": -0.054582708896828605,
+   "rate_ref": 103.59231071284952,
+   "entropy": 0.0010685307206586003,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 70,
+   "cycles": 17299,
+   "reward_per_cycle": 0.02130412833490215,
+   "rate_ref": 100.99763683134599,
+   "entropy": 0.00023724217317067087,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9665107895517326,
+   "val_switch_per_cycle": 0.015161086544535692,
+   "val_mean_depth": 5.983259633607076
+  },
+  {
+   "update": 71,
+   "cycles": 17506,
+   "reward_per_cycle": -0.07618433038978649,
+   "rate_ref": 102.04327386386355,
+   "entropy": 0.00639011524617672,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 72,
+   "cycles": 17715,
+   "reward_per_cycle": -0.12939537609716892,
+   "rate_ref": 98.42733539439448,
+   "entropy": 0.0005240737227723002,
+   "action_dist": [
+    0.006,
+    0.994
+   ]
+  },
+  {
+   "update": 73,
+   "cycles": 17985,
+   "reward_per_cycle": 0.326809154762311,
+   "rate_ref": 92.37891501645936,
+   "entropy": 0.007424245122820139,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 74,
+   "cycles": 18288,
+   "reward_per_cycle": -0.11365970127405213,
+   "rate_ref": 108.00885541086785,
+   "entropy": 0.0002902103296946734,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 75,
+   "cycles": 18524,
+   "reward_per_cycle": -0.007614282416382062,
+   "rate_ref": 102.54575300117551,
+   "entropy": 0.00015197873290162534,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 76,
+   "cycles": 18771,
+   "reward_per_cycle": -0.04233384753183025,
+   "rate_ref": 102.18164726227053,
+   "entropy": 0.0014830800937488675,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 77,
+   "cycles": 18980,
+   "reward_per_cycle": 0.1826672857573665,
+   "rate_ref": 100.15195099127259,
+   "entropy": 0.002176997484639287,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 78,
+   "cycles": 19219,
+   "reward_per_cycle": -0.054402811020670114,
+   "rate_ref": 108.8985836269945,
+   "entropy": 0.001166945556178689,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 79,
+   "cycles": 19440,
+   "reward_per_cycle": 0.05705873319674946,
+   "rate_ref": 106.31243342417869,
+   "entropy": 0.0005200404557399452,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 80,
+   "cycles": 19646,
+   "reward_per_cycle": -0.011325719896785836,
+   "rate_ref": 109.0301547074217,
+   "entropy": 4.255075054970803e-06,
+   "action_dist": [
+    0.002,
+    0.998
+   ],
+   "validation_vs_fixed20": 0.9669931064759459,
+   "val_switch_per_cycle": 0.009791535060012634,
+   "val_mean_depth": 5.98989260897031
+  },
+  {
+   "update": 81,
+   "cycles": 19874,
+   "reward_per_cycle": -0.15252405222284732,
+   "rate_ref": 108.48212240708682,
+   "entropy": 0.001693657599389553,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 82,
+   "cycles": 20089,
+   "reward_per_cycle": -0.09964664307704456,
+   "rate_ref": 101.24885368598976,
+   "entropy": 0.003754261415451765,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 83,
+   "cycles": 20301,
+   "reward_per_cycle": -0.07181552404082224,
+   "rate_ref": 96.39992616481359,
+   "entropy": 0.006207711528986692,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 84,
+   "cycles": 20521,
+   "reward_per_cycle": 0.15972938463823838,
+   "rate_ref": 93.06391274467302,
+   "entropy": 5.0076130719389766e-05,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 85,
+   "cycles": 20781,
+   "reward_per_cycle": -0.003931893763400264,
+   "rate_ref": 100.72775848614206,
+   "entropy": 0.00013205825234763324,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 86,
+   "cycles": 21040,
+   "reward_per_cycle": 0.01725391428148598,
+   "rate_ref": 100.5398664374544,
+   "entropy": 3.959839523304254e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 87,
+   "cycles": 21274,
+   "reward_per_cycle": -0.095989466677355,
+   "rate_ref": 101.37178670305627,
+   "entropy": 0.0034399041905999184,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 88,
+   "cycles": 21494,
+   "reward_per_cycle": 0.07716164299281628,
+   "rate_ref": 96.78965701099878,
+   "entropy": 0.000522860384080559,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 89,
+   "cycles": 21701,
+   "reward_per_cycle": 0.058526809519364904,
+   "rate_ref": 100.61473690012969,
+   "entropy": 3.729073432623409e-05,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 90,
+   "cycles": 22011,
+   "reward_per_cycle": -0.05082741915024938,
+   "rate_ref": 103.43462448112135,
+   "entropy": 7.932736480142921e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9672715748185521,
+   "val_switch_per_cycle": 0.0066329753632343655,
+   "val_mean_depth": 5.994314592545799
+  },
+  {
+   "update": 91,
+   "cycles": 22299,
+   "reward_per_cycle": -0.05606071677136702,
+   "rate_ref": 100.94837683326074,
+   "entropy": 0.0011338305193930864,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 92,
+   "cycles": 22602,
+   "reward_per_cycle": -0.00861050960549594,
+   "rate_ref": 98.21733577797161,
+   "entropy": 0.0011854731710627675,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 93,
+   "cycles": 22898,
+   "reward_per_cycle": 0.036474675157346224,
+   "rate_ref": 97.80384526974947,
+   "entropy": 0.00018811017798725516,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 94,
+   "cycles": 23144,
+   "reward_per_cycle": 0.057785671943309753,
+   "rate_ref": 99.55091240349392,
+   "entropy": 0.00016055209562182426,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 95,
+   "cycles": 23373,
+   "reward_per_cycle": -0.005827250620338778,
+   "rate_ref": 102.39502517545681,
+   "entropy": 7.464316149707884e-05,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 96,
+   "cycles": 23677,
+   "reward_per_cycle": 0.05877710266212438,
+   "rate_ref": 102.11683153802247,
+   "entropy": 0.0030660992488265038,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 97,
+   "cycles": 23907,
+   "reward_per_cycle": -0.14174630310482025,
+   "rate_ref": 104.9056894110785,
+   "entropy": 6.480620504589751e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 98,
+   "cycles": 24120,
+   "reward_per_cycle": 0.09211415754987648,
+   "rate_ref": 98.15598293974423,
+   "entropy": 7.213128264993429e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 99,
+   "cycles": 24358,
+   "reward_per_cycle": -0.05877911140039903,
+   "rate_ref": 102.642434485819,
+   "entropy": 0.0009412859799340367,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 100,
+   "cycles": 24597,
+   "reward_per_cycle": -0.1070247094742517,
+   "rate_ref": 99.84327623591962,
+   "entropy": 0.00012456928379833698,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9674843054879888,
+   "val_switch_per_cycle": 0.004421983575489577,
+   "val_mean_depth": 5.996525584333544
+  },
+  {
+   "update": 101,
+   "cycles": 24869,
+   "reward_per_cycle": 0.03550364527889291,
+   "rate_ref": 94.75239221613836,
+   "entropy": 0.0005791187286376953,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 102,
+   "cycles": 25172,
+   "reward_per_cycle": -0.02664902622780921,
+   "rate_ref": 96.44004741030047,
+   "entropy": 0.004328652750700712,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 103,
+   "cycles": 25475,
+   "reward_per_cycle": -0.02438384226578443,
+   "rate_ref": 95.15640611505358,
+   "entropy": 0.0008160481229424477,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 104,
+   "cycles": 25706,
+   "reward_per_cycle": 0.008536108913586062,
+   "rate_ref": 94.00155807085713,
+   "entropy": 0.00466323783621192,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 105,
+   "cycles": 25923,
+   "reward_per_cycle": 0.13264558645610242,
+   "rate_ref": 94.40799064076427,
+   "entropy": 0.00010065653623314574,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 106,
+   "cycles": 26139,
+   "reward_per_cycle": -0.08919839438692197,
+   "rate_ref": 100.78799845898038,
+   "entropy": 0.00023347677779383957,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 107,
+   "cycles": 26435,
+   "reward_per_cycle": 0.10255514679666945,
+   "rate_ref": 96.59872906460518,
+   "entropy": 0.00024403724819421768,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 108,
+   "cycles": 26687,
+   "reward_per_cycle": -0.024525542125758186,
+   "rate_ref": 101.49593046566312,
+   "entropy": 8.462975529255345e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 109,
+   "cycles": 26948,
+   "reward_per_cycle": -0.029188198147151453,
+   "rate_ref": 100.32202497142234,
+   "entropy": 0.00015855429228395224,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 110,
+   "cycles": 27174,
+   "reward_per_cycle": -0.07249034480383758,
+   "rate_ref": 98.92798141601034,
+   "entropy": 0.00012479396536946297,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.967702261160694,
+   "val_switch_per_cycle": 0.002526847757422615,
+   "val_mean_depth": 5.997789008212255
+  },
+  {
+   "update": 111,
+   "cycles": 27406,
+   "reward_per_cycle": 0.018010970416810376,
+   "rate_ref": 95.47056264778328,
+   "entropy": 4.46900085080415e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 112,
+   "cycles": 27639,
+   "reward_per_cycle": 0.0522109109155349,
+   "rate_ref": 96.33005666759907,
+   "entropy": 0.00010724825551733375,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 113,
+   "cycles": 27875,
+   "reward_per_cycle": 0.15420027732106745,
+   "rate_ref": 98.83314220012525,
+   "entropy": 0.0007075179019011557,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 114,
+   "cycles": 28104,
+   "reward_per_cycle": -0.16871514928792847,
+   "rate_ref": 106.11800315383236,
+   "entropy": 0.006037389859557152,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 115,
+   "cycles": 28385,
+   "reward_per_cycle": 0.10503119914232392,
+   "rate_ref": 98.09887756458069,
+   "entropy": 0.001976523082703352,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 116,
+   "cycles": 28628,
+   "reward_per_cycle": 0.15240957642077255,
+   "rate_ref": 103.08665490210348,
+   "entropy": 8.255374996224418e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 117,
+   "cycles": 28864,
+   "reward_per_cycle": -0.02910737684282886,
+   "rate_ref": 110.43678166850975,
+   "entropy": 0.00011451126920292154,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 118,
+   "cycles": 29177,
+   "reward_per_cycle": -0.24044012020379169,
+   "rate_ref": 109.04796038906812,
+   "entropy": 0.00016387829964514822,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 119,
+   "cycles": 29463,
+   "reward_per_cycle": -0.18783727421760046,
+   "rate_ref": 97.59432847504995,
+   "entropy": 0.0017822027439251542,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 120,
+   "cycles": 29688,
+   "reward_per_cycle": 0.04057079157171291,
+   "rate_ref": 88.7446829303733,
+   "entropy": 0.0004023572546429932,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.967702261160694,
+   "val_switch_per_cycle": 0.002526847757422615,
+   "val_mean_depth": 5.997789008212255
+  },
+  {
+   "update": 121,
+   "cycles": 29939,
+   "reward_per_cycle": 0.07202839743606024,
+   "rate_ref": 90.68391154428869,
+   "entropy": 0.0010567600838840008,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 122,
+   "cycles": 30167,
+   "reward_per_cycle": 0.018895016363651637,
+   "rate_ref": 94.08645198629435,
+   "entropy": 0.0036554548423737288,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 123,
+   "cycles": 30394,
+   "reward_per_cycle": 0.10965433741576051,
+   "rate_ref": 94.98542055904608,
+   "entropy": 0.0046572256833314896,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 124,
+   "cycles": 30647,
+   "reward_per_cycle": 0.1565448896597593,
+   "rate_ref": 100.43047051894484,
+   "entropy": 4.870598058914766e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 125,
+   "cycles": 30868,
+   "reward_per_cycle": -0.04956595901296803,
+   "rate_ref": 107.85436343975815,
+   "entropy": 0.00010702765575842932,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 126,
+   "cycles": 31123,
+   "reward_per_cycle": -0.09144912236601671,
+   "rate_ref": 105.48392670747569,
+   "entropy": 0.0009598060860298574,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 127,
+   "cycles": 31386,
+   "reward_per_cycle": 0.1075755316675327,
+   "rate_ref": 101.07671817713027,
+   "entropy": 1.7204036339535378e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 128,
+   "cycles": 31593,
+   "reward_per_cycle": 0.07351169290981352,
+   "rate_ref": 106.3102823572575,
+   "entropy": 5.474130011862144e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 129,
+   "cycles": 31806,
+   "reward_per_cycle": -0.14655560614766114,
+   "rate_ref": 109.84962797590802,
+   "entropy": 2.9261162126204e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 130,
+   "cycles": 32071,
+   "reward_per_cycle": -0.11156243596285956,
+   "rate_ref": 102.85763117478811,
+   "entropy": 6.056360143702477e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.967702261160694,
+   "val_switch_per_cycle": 0.002526847757422615,
+   "val_mean_depth": 5.997789008212255
+  },
+  {
+   "update": 131,
+   "cycles": 32373,
+   "reward_per_cycle": -0.008672367635882828,
+   "rate_ref": 97.52393908198101,
+   "entropy": 0.001859314856119454,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 132,
+   "cycles": 32694,
+   "reward_per_cycle": 0.04778726636540011,
+   "rate_ref": 97.1111302398199,
+   "entropy": 0.0005262050544843078,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 133,
+   "cycles": 32902,
+   "reward_per_cycle": -0.0329170173244323,
+   "rate_ref": 99.42490658777828,
+   "entropy": 0.0018509954679757357,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 134,
+   "cycles": 33257,
+   "reward_per_cycle": -0.18097871844974356,
+   "rate_ref": 97.83326098502263,
+   "entropy": 0.0018110903911292553,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 135,
+   "cycles": 33462,
+   "reward_per_cycle": 0.20492373840773703,
+   "rate_ref": 89.304657675009,
+   "entropy": 8.354825808964961e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 136,
+   "cycles": 33685,
+   "reward_per_cycle": 0.07780334847884307,
+   "rate_ref": 99.19086921397708,
+   "entropy": 1.9108327251160517e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 137,
+   "cycles": 33953,
+   "reward_per_cycle": 0.04354223771692694,
+   "rate_ref": 102.92968570383562,
+   "entropy": 0.003540187841281295,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 138,
+   "cycles": 34159,
+   "reward_per_cycle": 0.0919946471618214,
+   "rate_ref": 104.99466627729277,
+   "entropy": 9.238953424528518e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 139,
+   "cycles": 34425,
+   "reward_per_cycle": 0.12247088376977565,
+   "rate_ref": 109.43013462171182,
+   "entropy": 5.827138465974713e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 140,
+   "cycles": 34640,
+   "reward_per_cycle": -0.26541881813459944,
+   "rate_ref": 115.25666022097172,
+   "entropy": 3.035267218365334e-05,
+   "action_dist": [
+    0.001,
+    0.999
+   ],
+   "validation_vs_fixed20": 0.9677570635652922,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.998420720151611
+  },
+  {
+   "update": 141,
+   "cycles": 34875,
+   "reward_per_cycle": -0.014125635341650919,
+   "rate_ref": 102.58714498849903,
+   "entropy": 2.9912724130554125e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 142,
+   "cycles": 35154,
+   "reward_per_cycle": 0.0263994802840589,
+   "rate_ref": 101.90693332274,
+   "entropy": 1.3678022696694825e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 143,
+   "cycles": 35403,
+   "reward_per_cycle": 0.06903724293976668,
+   "rate_ref": 103.18286460020786,
+   "entropy": 1.3734584172198083e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 144,
+   "cycles": 35649,
+   "reward_per_cycle": -0.10295382229178128,
+   "rate_ref": 106.51621701217549,
+   "entropy": 2.0499965103226714e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 145,
+   "cycles": 35883,
+   "reward_per_cycle": -0.024299762767463554,
+   "rate_ref": 101.61713076706003,
+   "entropy": 5.866070932825096e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 146,
+   "cycles": 36142,
+   "reward_per_cycle": -0.008064222856255594,
+   "rate_ref": 100.44479931146753,
+   "entropy": 1.735850310069509e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 147,
+   "cycles": 36469,
+   "reward_per_cycle": -0.02292077494632594,
+   "rate_ref": 100.05497906540697,
+   "entropy": 4.163328412687406e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 148,
+   "cycles": 36831,
+   "reward_per_cycle": -0.1922280495529576,
+   "rate_ref": 98.95537172724585,
+   "entropy": 0.0064797974191606045,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 149,
+   "cycles": 37077,
+   "reward_per_cycle": 0.08357048015904485,
+   "rate_ref": 89.88502500298944,
+   "entropy": 0.0005717328749597073,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 150,
+   "cycles": 37356,
+   "reward_per_cycle": -0.028965444898464556,
+   "rate_ref": 93.89447086615266,
+   "entropy": 0.00014496908988803625,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9677570635652922,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.998420720151611
+  },
+  {
+   "update": 151,
+   "cycles": 37599,
+   "reward_per_cycle": 0.044198668052693395,
+   "rate_ref": 92.50260213839134,
+   "entropy": 2.69013053184608e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 152,
+   "cycles": 37848,
+   "reward_per_cycle": 0.09623388075120701,
+   "rate_ref": 94.58315302360113,
+   "entropy": 0.00021858036052435637,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 153,
+   "cycles": 38092,
+   "reward_per_cycle": 0.18535983248525267,
+   "rate_ref": 99.19837764186323,
+   "entropy": 0.00028810687945224345,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 154,
+   "cycles": 38415,
+   "reward_per_cycle": -0.24103692423017775,
+   "rate_ref": 107.9093242756513,
+   "entropy": 0.0007311299559660256,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 155,
+   "cycles": 38627,
+   "reward_per_cycle": -0.0787828700458068,
+   "rate_ref": 96.38826147347118,
+   "entropy": 0.0003853781381621957,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 156,
+   "cycles": 38912,
+   "reward_per_cycle": -0.10303245906518534,
+   "rate_ref": 92.66948332240426,
+   "entropy": 0.0004780621384270489,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 157,
+   "cycles": 39122,
+   "reward_per_cycle": 0.1652600214105683,
+   "rate_ref": 87.80354758274711,
+   "entropy": 0.0004219578404445201,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 158,
+   "cycles": 39341,
+   "reward_per_cycle": 0.2598714409874785,
+   "rate_ref": 95.70619324568376,
+   "entropy": 0.00015979826275724918,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 159,
+   "cycles": 39561,
+   "reward_per_cycle": 0.04759556748087164,
+   "rate_ref": 108.1085382286901,
+   "entropy": 0.008719775825738907,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 160,
+   "cycles": 39839,
+   "reward_per_cycle": 0.0827544400660646,
+   "rate_ref": 110.38595314405852,
+   "entropy": 4.0671533497516066e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9677570635652922,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.998420720151611
+  },
+  {
+   "update": 161,
+   "cycles": 40092,
+   "reward_per_cycle": -0.25197865545976156,
+   "rate_ref": 114.33242583021081,
+   "entropy": 7.120332156773657e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 162,
+   "cycles": 40354,
+   "reward_per_cycle": -0.017543706984908588,
+   "rate_ref": 102.43243162471308,
+   "entropy": 4.212196927255718e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 163,
+   "cycles": 40607,
+   "reward_per_cycle": -0.06719452118965281,
+   "rate_ref": 101.58667685712507,
+   "entropy": 0.00034243371919728816,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 164,
+   "cycles": 40949,
+   "reward_per_cycle": 0.1061554250617642,
+   "rate_ref": 98.35563130051429,
+   "entropy": 0.0010132256429642439,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 165,
+   "cycles": 41178,
+   "reward_per_cycle": 0.20210078516991226,
+   "rate_ref": 103.38573179362565,
+   "entropy": 4.006880772067234e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 166,
+   "cycles": 41403,
+   "reward_per_cycle": -0.22366637218778634,
+   "rate_ref": 113.07278735496378,
+   "entropy": 7.695786916883662e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 167,
+   "cycles": 41655,
+   "reward_per_cycle": 0.22671594335720888,
+   "rate_ref": 102.30879991888048,
+   "entropy": 0.00033536218688823283,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 168,
+   "cycles": 41953,
+   "reward_per_cycle": -0.10587636299061988,
+   "rate_ref": 113.2397232647466,
+   "entropy": 2.8974056476727128e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 169,
+   "cycles": 42161,
+   "reward_per_cycle": -0.3809093297233631,
+   "rate_ref": 108.16899878524225,
+   "entropy": 3.305112841189839e-05,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 170,
+   "cycles": 42377,
+   "reward_per_cycle": 0.1418071924536488,
+   "rate_ref": 90.01032427217623,
+   "entropy": 0.00024079717695713043,
+   "action_dist": [
+    0.001,
+    0.999
+   ],
+   "validation_vs_fixed20": 0.9677570635652922,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.998420720151611
+  },
+  {
+   "update": 171,
+   "cycles": 42609,
+   "reward_per_cycle": -0.03862437060095874,
+   "rate_ref": 96.87310345859419,
+   "entropy": 5.2766834414796904e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 172,
+   "cycles": 42819,
+   "reward_per_cycle": 0.08902587543783595,
+   "rate_ref": 95.041438607527,
+   "entropy": 2.6504540073801763e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 173,
+   "cycles": 43036,
+   "reward_per_cycle": 0.048162229369439834,
+   "rate_ref": 99.3064457566793,
+   "entropy": 2.0431702068890445e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 174,
+   "cycles": 43299,
+   "reward_per_cycle": -0.12033181544654524,
+   "rate_ref": 101.6303989488359,
+   "entropy": 0.0002689784741960466,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 175,
+   "cycles": 43556,
+   "reward_per_cycle": 0.08607322133100581,
+   "rate_ref": 95.9103995213506,
+   "entropy": 7.37575192033546e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 176,
+   "cycles": 43888,
+   "reward_per_cycle": -0.016745409195697412,
+   "rate_ref": 100.04805310008834,
+   "entropy": 2.6141919079236686e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 177,
+   "cycles": 44100,
+   "reward_per_cycle": 0.06708132914599757,
+   "rate_ref": 99.24324991248393,
+   "entropy": 5.638669244945049e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 178,
+   "cycles": 44331,
+   "reward_per_cycle": 0.09972668546424708,
+   "rate_ref": 102.40733122466949,
+   "entropy": 1.3199113709561061e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 179,
+   "cycles": 44583,
+   "reward_per_cycle": -0.1713068984084314,
+   "rate_ref": 107.25728266889035,
+   "entropy": 8.576816617278382e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 180,
+   "cycles": 44839,
+   "reward_per_cycle": -0.0077150055550660665,
+   "rate_ref": 99.11033416739085,
+   "entropy": 7.221668784040958e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9677524500946946,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.9987365761212885
+  },
+  {
+   "update": 181,
+   "cycles": 45076,
+   "reward_per_cycle": 0.057592222831322516,
+   "rate_ref": 98.73602116551913,
+   "entropy": 4.9087931984104216e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 182,
+   "cycles": 45284,
+   "reward_per_cycle": 0.00278125298293994,
+   "rate_ref": 101.5483741814624,
+   "entropy": 7.724011084064841e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 183,
+   "cycles": 45609,
+   "reward_per_cycle": -0.12837377279644527,
+   "rate_ref": 101.6844092628198,
+   "entropy": 0.0005506096058525145,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 184,
+   "cycles": 45894,
+   "reward_per_cycle": 0.15248757746901806,
+   "rate_ref": 95.53546079898868,
+   "entropy": 1.4598974303225987e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 185,
+   "cycles": 46127,
+   "reward_per_cycle": -0.10322719444560222,
+   "rate_ref": 102.89586431152458,
+   "entropy": 3.313200795673765e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 186,
+   "cycles": 46389,
+   "reward_per_cycle": -0.2269067789333561,
+   "rate_ref": 97.96691452732766,
+   "entropy": 0.00342348450794816,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 187,
+   "cycles": 46620,
+   "reward_per_cycle": 0.1620979349688653,
+   "rate_ref": 87.20943270394413,
+   "entropy": 9.169954864773899e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 188,
+   "cycles": 46913,
+   "reward_per_cycle": -0.0022418759713306725,
+   "rate_ref": 95.01962245897982,
+   "entropy": 1.5769473975524306e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 189,
+   "cycles": 47169,
+   "reward_per_cycle": 0.07539523768187571,
+   "rate_ref": 94.91289530319753,
+   "entropy": 0.0071364957839250565,
+   "action_dist": [
+    0.009,
+    0.991
+   ]
+  },
+  {
+   "update": 190,
+   "cycles": 47379,
+   "reward_per_cycle": 0.010063988378234237,
+   "rate_ref": 98.48114497991814,
+   "entropy": 6.000639405101538e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9677524500946946,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.9987365761212885
+  },
+  {
+   "update": 191,
+   "cycles": 47589,
+   "reward_per_cycle": -0.02408248749989834,
+   "rate_ref": 98.97055693312896,
+   "entropy": 2.3179545678431168e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 192,
+   "cycles": 47846,
+   "reward_per_cycle": 0.11207401856016756,
+   "rate_ref": 97.81089745880327,
+   "entropy": 1.2365440852590837e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 193,
+   "cycles": 48077,
+   "reward_per_cycle": -0.05322545178272646,
+   "rate_ref": 103.214200436441,
+   "entropy": 1.5831048585823737e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 194,
+   "cycles": 48422,
+   "reward_per_cycle": -0.08426760726226791,
+   "rate_ref": 100.67151999393894,
+   "entropy": 0.0006731661269441247,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 195,
+   "cycles": 48670,
+   "reward_per_cycle": 0.010400097959798066,
+   "rate_ref": 96.65205064578214,
+   "entropy": 0.0010806205682456493,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 196,
+   "cycles": 48887,
+   "reward_per_cycle": -0.01069650775512993,
+   "rate_ref": 97.14292681847877,
+   "entropy": 0.0035216978285461664,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 197,
+   "cycles": 49154,
+   "reward_per_cycle": -0.07206689476395874,
+   "rate_ref": 96.63524593975504,
+   "entropy": 9.835905802901834e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 198,
+   "cycles": 49364,
+   "reward_per_cycle": 0.16353151752392583,
+   "rate_ref": 93.26353815023282,
+   "entropy": 2.2449389689427335e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 199,
+   "cycles": 49688,
+   "reward_per_cycle": -0.016390572681536063,
+   "rate_ref": 101.30442712180823,
+   "entropy": 7.999949593795463e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 200,
+   "cycles": 49914,
+   "reward_per_cycle": -0.04588553350581006,
+   "rate_ref": 100.51166989456513,
+   "entropy": 4.437354800757021e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9677524500946946,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.9987365761212885
+  },
+  {
+   "update": 201,
+   "cycles": 50144,
+   "reward_per_cycle": 0.17435456580466063,
+   "rate_ref": 98.31842318112922,
+   "entropy": 1.8894732420449145e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 202,
+   "cycles": 50372,
+   "reward_per_cycle": -0.13229414214956361,
+   "rate_ref": 106.68410769689669,
+   "entropy": 0.0002683635102584958,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 203,
+   "cycles": 50675,
+   "reward_per_cycle": 0.008281064906269068,
+   "rate_ref": 100.40310926449993,
+   "entropy": 0.0003429141652304679,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 204,
+   "cycles": 50895,
+   "reward_per_cycle": -0.026453134705142108,
+   "rate_ref": 100.80556151441778,
+   "entropy": 2.2469959731097333e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 205,
+   "cycles": 51141,
+   "reward_per_cycle": 0.12894787762903556,
+   "rate_ref": 99.51091110805979,
+   "entropy": 1.0159205885429401e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 206,
+   "cycles": 51353,
+   "reward_per_cycle": -0.05307647633278281,
+   "rate_ref": 105.79824354956583,
+   "entropy": 4.236174572724849e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 207,
+   "cycles": 51561,
+   "reward_per_cycle": 0.1264517337188123,
+   "rate_ref": 103.25181980792561,
+   "entropy": 2.621449993966962e-06,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 208,
+   "cycles": 51786,
+   "reward_per_cycle": -0.09670253696708248,
+   "rate_ref": 109.33548726604133,
+   "entropy": 6.638307240791619e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 209,
+   "cycles": 52057,
+   "reward_per_cycle": -0.12297787583611247,
+   "rate_ref": 104.7028592297825,
+   "entropy": 2.7953190510743298e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 210,
+   "cycles": 52298,
+   "reward_per_cycle": 0.0133135808937387,
+   "rate_ref": 98.83978413636609,
+   "entropy": 8.213160617742687e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9677524500946946,
+   "val_switch_per_cycle": 0.0018951358180669614,
+   "val_mean_depth": 5.9987365761212885
+  },
+  {
+   "update": 211,
+   "cycles": 52591,
+   "reward_per_cycle": 0.13438400906873701,
+   "rate_ref": 99.49423292593096,
+   "entropy": 0.00016061858332250267,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 212,
+   "cycles": 52816,
+   "reward_per_cycle": -0.10404321718878082,
+   "rate_ref": 105.94549825403608,
+   "entropy": 0.009048836305737495,
+   "action_dist": [
+    0.003,
+    0.997
+   ]
+  },
+  {
+   "update": 213,
+   "cycles": 53033,
+   "reward_per_cycle": -0.006997685518114858,
+   "rate_ref": 100.96346135207563,
+   "entropy": 6.836819011368789e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 214,
+   "cycles": 53258,
+   "reward_per_cycle": 0.023730128065327788,
+   "rate_ref": 100.62764455923785,
+   "entropy": 8.60024374560453e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 215,
+   "cycles": 53465,
+   "reward_per_cycle": -0.034325447002060326,
+   "rate_ref": 101.759183708114,
+   "entropy": 9.004139087664953e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 216,
+   "cycles": 53696,
+   "reward_per_cycle": -0.0936085538129269,
+   "rate_ref": 100.09974238256825,
+   "entropy": 2.9639748390763998e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 217,
+   "cycles": 53931,
+   "reward_per_cycle": 0.01144442991984804,
+   "rate_ref": 95.68008548036049,
+   "entropy": 0.000124209065688774,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 218,
+   "cycles": 54136,
+   "reward_per_cycle": 0.3090265689066752,
+   "rate_ref": 96.2339258845556,
+   "entropy": 7.664956669373169e-09,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 219,
+   "cycles": 54402,
+   "reward_per_cycle": -0.21698928179840643,
+   "rate_ref": 111.02042938544633,
+   "entropy": 1.5901567167020403e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 220,
+   "cycles": 54675,
+   "reward_per_cycle": 0.057078361705749266,
+   "rate_ref": 100.62522077693312,
+   "entropy": 3.406866017030552e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9678149145728185,
+   "val_switch_per_cycle": 0.0012634238787113076,
+   "val_mean_depth": 5.999052432090966
+  },
+  {
+   "update": 221,
+   "cycles": 54931,
+   "reward_per_cycle": 0.08641032099365442,
+   "rate_ref": 103.31779658413181,
+   "entropy": 9.151983249466866e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 222,
+   "cycles": 55217,
+   "reward_per_cycle": -0.059729106204704396,
+   "rate_ref": 107.40445726722592,
+   "entropy": 1.6678974134265445e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 223,
+   "cycles": 55438,
+   "reward_per_cycle": 0.13747602466021977,
+   "rate_ref": 104.53168497007925,
+   "entropy": 8.752587018534541e-05,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 224,
+   "cycles": 55705,
+   "reward_per_cycle": -0.1671835732340299,
+   "rate_ref": 111.2144813136996,
+   "entropy": 0.0010650851763784885,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 225,
+   "cycles": 56004,
+   "reward_per_cycle": -0.058411823344892,
+   "rate_ref": 103.24948128809288,
+   "entropy": 0.0001482705702073872,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 226,
+   "cycles": 56226,
+   "reward_per_cycle": 0.09384440167673587,
+   "rate_ref": 100.44471966602197,
+   "entropy": 6.868661876069382e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 227,
+   "cycles": 56508,
+   "reward_per_cycle": 0.16930996668045808,
+   "rate_ref": 104.97091696893011,
+   "entropy": 3.37819392370875e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 228,
+   "cycles": 56805,
+   "reward_per_cycle": -0.16347895054645833,
+   "rate_ref": 113.26174150555967,
+   "entropy": 0.0001494090975029394,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 229,
+   "cycles": 57071,
+   "reward_per_cycle": -0.093473397491756,
+   "rate_ref": 105.4791560271185,
+   "entropy": 1.63656677614199e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 230,
+   "cycles": 57295,
+   "reward_per_cycle": 0.08373654888608516,
+   "rate_ref": 101.03197636258342,
+   "entropy": 2.655659227457363e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9678149145728185,
+   "val_switch_per_cycle": 0.0012634238787113076,
+   "val_mean_depth": 5.999052432090966
+  },
+  {
+   "update": 231,
+   "cycles": 57507,
+   "reward_per_cycle": -0.1311090555495115,
+   "rate_ref": 105.01748878186909,
+   "entropy": 7.341809123317944e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 232,
+   "cycles": 57774,
+   "reward_per_cycle": -0.04372059352566907,
+   "rate_ref": 98.80148718418357,
+   "entropy": 2.334758210054133e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 233,
+   "cycles": 58102,
+   "reward_per_cycle": -0.007269850386907173,
+   "rate_ref": 96.71339844021472,
+   "entropy": 5.2345803851494566e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 234,
+   "cycles": 58372,
+   "reward_per_cycle": 0.09902026990010043,
+   "rate_ref": 96.36727075335752,
+   "entropy": 0.00019813784456346184,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 235,
+   "cycles": 58590,
+   "reward_per_cycle": 0.06628311033356839,
+   "rate_ref": 101.06424082831234,
+   "entropy": 1.6419084204244427e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 236,
+   "cycles": 58823,
+   "reward_per_cycle": -0.13955003690410997,
+   "rate_ref": 104.23477490849942,
+   "entropy": 5.873879126738757e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 237,
+   "cycles": 59085,
+   "reward_per_cycle": 0.22501515246314377,
+   "rate_ref": 97.57660520201517,
+   "entropy": 1.924586649693083e-05,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 238,
+   "cycles": 59385,
+   "reward_per_cycle": -0.17413227158181688,
+   "rate_ref": 108.44905762411308,
+   "entropy": 8.218470611609519e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 239,
+   "cycles": 59608,
+   "reward_per_cycle": 0.08853139476268179,
+   "rate_ref": 100.12965099486726,
+   "entropy": 8.245795470429584e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 240,
+   "cycles": 59893,
+   "reward_per_cycle": -0.05884760814996957,
+   "rate_ref": 104.3044073314672,
+   "entropy": 5.028473879065132e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9678149145728185,
+   "val_switch_per_cycle": 0.0012634238787113076,
+   "val_mean_depth": 5.999052432090966
+  },
+  {
+   "update": 241,
+   "cycles": 60161,
+   "reward_per_cycle": -0.015241223799097085,
+   "rate_ref": 101.52343987150644,
+   "entropy": 5.7137208386848215e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 242,
+   "cycles": 60417,
+   "reward_per_cycle": -0.07476605028990992,
+   "rate_ref": 100.79357376230598,
+   "entropy": 1.933373641804792e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 243,
+   "cycles": 60630,
+   "reward_per_cycle": -0.1331274461165115,
+   "rate_ref": 97.23600350159822,
+   "entropy": 2.450254214636516e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 244,
+   "cycles": 60879,
+   "reward_per_cycle": 0.2178902504269527,
+   "rate_ref": 90.87870543895451,
+   "entropy": 0.00021356430079322308,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 245,
+   "cycles": 61095,
+   "reward_per_cycle": -0.019169330992282543,
+   "rate_ref": 101.48234732227138,
+   "entropy": 1.5584733773721382e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 246,
+   "cycles": 61301,
+   "reward_per_cycle": -0.08335730235720681,
+   "rate_ref": 100.56844443711296,
+   "entropy": 7.355973252742842e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 247,
+   "cycles": 61551,
+   "reward_per_cycle": 0.03198919608850107,
+   "rate_ref": 96.5925067514016,
+   "entropy": 8.692103438079357e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 248,
+   "cycles": 61790,
+   "reward_per_cycle": 0.07713770926480533,
+   "rate_ref": 98.14677388159346,
+   "entropy": 6.350652984110638e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 249,
+   "cycles": 61995,
+   "reward_per_cycle": 0.001631297049513079,
+   "rate_ref": 101.83475070221957,
+   "entropy": 6.453335288369999e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 250,
+   "cycles": 62217,
+   "reward_per_cycle": 0.06823592056059141,
+   "rate_ref": 101.91279958296582,
+   "entropy": 1.0741591722762678e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9678149145728185,
+   "val_switch_per_cycle": 0.0012634238787113076,
+   "val_mean_depth": 5.999052432090966
+  },
+  {
+   "update": 251,
+   "cycles": 62486,
+   "reward_per_cycle": -0.051594745638023104,
+   "rate_ref": 105.24930788795618,
+   "entropy": 9.534061973681673e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 252,
+   "cycles": 62777,
+   "reward_per_cycle": -0.08105039960508809,
+   "rate_ref": 102.77453618165839,
+   "entropy": 1.3104690879117697e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 253,
+   "cycles": 63034,
+   "reward_per_cycle": -0.01191312299737729,
+   "rate_ref": 98.90647043969601,
+   "entropy": 3.65162406978925e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 254,
+   "cycles": 63258,
+   "reward_per_cycle": -0.10043620129989685,
+   "rate_ref": 98.33524633824997,
+   "entropy": 1.9489847545628436e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 255,
+   "cycles": 63486,
+   "reward_per_cycle": -0.009263110971314657,
+   "rate_ref": 93.59282512831138,
+   "entropy": 2.603551183710806e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 256,
+   "cycles": 63691,
+   "reward_per_cycle": -0.010462278733350986,
+   "rate_ref": 93.14835382729146,
+   "entropy": 7.025964805507101e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 257,
+   "cycles": 63945,
+   "reward_per_cycle": 0.13856297652892385,
+   "rate_ref": 92.64294826721559,
+   "entropy": 3.5853725421475247e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 258,
+   "cycles": 64276,
+   "reward_per_cycle": -0.1175971705559351,
+   "rate_ref": 99.24181925740103,
+   "entropy": 1.1016926691809203e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 259,
+   "cycles": 64589,
+   "reward_per_cycle": 0.04511271879716371,
+   "rate_ref": 93.67037890945234,
+   "entropy": 6.383256163644546e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 260,
+   "cycles": 64809,
+   "reward_per_cycle": -0.05641693652565375,
+   "rate_ref": 95.83596487942651,
+   "entropy": 0.0002373435563640669,
+   "action_dist": [
+    0.001,
+    0.999
+   ],
+   "validation_vs_fixed20": 0.9679152338215959,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999368288060644
+  },
+  {
+   "update": 261,
+   "cycles": 65098,
+   "reward_per_cycle": 0.22615307297830084,
+   "rate_ref": 93.16489571629918,
+   "entropy": 2.5927360184141435e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 262,
+   "cycles": 65312,
+   "reward_per_cycle": -0.0919145116060508,
+   "rate_ref": 103.94618302219475,
+   "entropy": 1.2863405345342471e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 263,
+   "cycles": 65532,
+   "reward_per_cycle": 0.1255740346610688,
+   "rate_ref": 99.59450294071532,
+   "entropy": 0.005653324071317911,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 264,
+   "cycles": 65766,
+   "reward_per_cycle": -0.02514457423641016,
+   "rate_ref": 105.5791506756185,
+   "entropy": 1.1295607009742525e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 265,
+   "cycles": 66005,
+   "reward_per_cycle": -0.20219867638679684,
+   "rate_ref": 104.37354461753978,
+   "entropy": 9.726245480123907e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 266,
+   "cycles": 66247,
+   "reward_per_cycle": 0.08440857172029399,
+   "rate_ref": 94.90411278673788,
+   "entropy": 3.313508386781905e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 267,
+   "cycles": 66455,
+   "reward_per_cycle": -0.001357767792954372,
+   "rate_ref": 99.02749861079482,
+   "entropy": 4.421576988988818e-07,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 268,
+   "cycles": 66691,
+   "reward_per_cycle": 0.08423803841964293,
+   "rate_ref": 98.96246906550326,
+   "entropy": 7.855144758650567e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 269,
+   "cycles": 67002,
+   "reward_per_cycle": -0.07433069302772588,
+   "rate_ref": 103.00444802637705,
+   "entropy": 7.2112129601009656e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 270,
+   "cycles": 67212,
+   "reward_per_cycle": 0.047050837120710017,
+   "rate_ref": 99.49106519548923,
+   "entropy": 6.812058927607723e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 271,
+   "cycles": 67439,
+   "reward_per_cycle": -0.0020076574361691983,
+   "rate_ref": 101.84995118670422,
+   "entropy": 0.00011195991828572005,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 272,
+   "cycles": 67692,
+   "reward_per_cycle": -0.18182841858399174,
+   "rate_ref": 101.75663424592088,
+   "entropy": 2.4403831048402935e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 273,
+   "cycles": 67974,
+   "reward_per_cycle": 0.08428182668038528,
+   "rate_ref": 93.0880716282422,
+   "entropy": 7.955048204166815e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 274,
+   "cycles": 68222,
+   "reward_per_cycle": 0.1076736865384815,
+   "rate_ref": 97.12936783108535,
+   "entropy": 8.481091526846285e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 275,
+   "cycles": 68492,
+   "reward_per_cycle": -0.07237592444813006,
+   "rate_ref": 102.27454608424446,
+   "entropy": 0.0005047574522905052,
+   "action_dist": [
+    0.004,
+    0.996
+   ]
+  },
+  {
+   "update": 276,
+   "cycles": 68699,
+   "reward_per_cycle": -0.09844489404139746,
+   "rate_ref": 98.85277554096922,
+   "entropy": 2.9029092729615513e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 277,
+   "cycles": 68914,
+   "reward_per_cycle": 0.16624204485369423,
+   "rate_ref": 94.15446184891434,
+   "entropy": 5.949048613729246e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 278,
+   "cycles": 69145,
+   "reward_per_cycle": -0.06041605059028305,
+   "rate_ref": 102.05386735091741,
+   "entropy": 1.5703009921708144e-05,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 279,
+   "cycles": 69351,
+   "reward_per_cycle": -0.024956544072781858,
+   "rate_ref": 99.16728546627036,
+   "entropy": 4.7525850277452264e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 280,
+   "cycles": 69587,
+   "reward_per_cycle": -0.0110673775016984,
+   "rate_ref": 97.96990354945027,
+   "entropy": 0.0006252925959415734,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 281,
+   "cycles": 69820,
+   "reward_per_cycle": -0.132912994666487,
+   "rate_ref": 97.4425433977899,
+   "entropy": 9.966659126803279e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 282,
+   "cycles": 70139,
+   "reward_per_cycle": 0.1638466130970167,
+   "rate_ref": 91.09539602127941,
+   "entropy": 6.629069844166224e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 283,
+   "cycles": 70375,
+   "reward_per_cycle": 0.10346849330591444,
+   "rate_ref": 98.86936303964177,
+   "entropy": 0.00028396883863024414,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 284,
+   "cycles": 70611,
+   "reward_per_cycle": 0.05386564118386422,
+   "rate_ref": 103.88689048258193,
+   "entropy": 1.787745532055851e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 285,
+   "cycles": 70898,
+   "reward_per_cycle": -0.09666000574629144,
+   "rate_ref": 106.53571826288052,
+   "entropy": 1.4295686924015172e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 286,
+   "cycles": 71108,
+   "reward_per_cycle": -0.04076101077804125,
+   "rate_ref": 101.95349981825404,
+   "entropy": 5.374406555347377e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 287,
+   "cycles": 71414,
+   "reward_per_cycle": 0.04860818984945617,
+   "rate_ref": 99.9884823548407,
+   "entropy": 5.784801032859832e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 288,
+   "cycles": 71691,
+   "reward_per_cycle": 0.0856853776482792,
+   "rate_ref": 102.32048568770382,
+   "entropy": 7.300418474187609e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 289,
+   "cycles": 71902,
+   "reward_per_cycle": -0.09818388004899185,
+   "rate_ref": 106.42257528761533,
+   "entropy": 2.604503492875665e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 290,
+   "cycles": 72123,
+   "reward_per_cycle": -0.10672604350242262,
+   "rate_ref": 101.64973546638905,
+   "entropy": 1.7942394379133475e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 291,
+   "cycles": 72394,
+   "reward_per_cycle": -0.13178145360297985,
+   "rate_ref": 96.54499785764034,
+   "entropy": 5.73662009628606e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 292,
+   "cycles": 72698,
+   "reward_per_cycle": 0.05485764815374169,
+   "rate_ref": 90.2979783173619,
+   "entropy": 3.259513732700725e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 293,
+   "cycles": 72997,
+   "reward_per_cycle": 0.10993614710444237,
+   "rate_ref": 92.92306959727267,
+   "entropy": 5.5022181186359376e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 294,
+   "cycles": 73212,
+   "reward_per_cycle": 0.006551211903472932,
+   "rate_ref": 98.1198762999762,
+   "entropy": 9.069730140254251e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 295,
+   "cycles": 73446,
+   "reward_per_cycle": -0.015916769016086452,
+   "rate_ref": 98.43599766909736,
+   "entropy": 1.6414199990322231e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 296,
+   "cycles": 73667,
+   "reward_per_cycle": -0.03708066409604973,
+   "rate_ref": 97.67527984542834,
+   "entropy": 3.582068529794924e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 297,
+   "cycles": 73895,
+   "reward_per_cycle": -0.04564327809769181,
+   "rate_ref": 95.90593788251701,
+   "entropy": 2.6370607884018682e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 298,
+   "cycles": 74164,
+   "reward_per_cycle": 0.22009368198226414,
+   "rate_ref": 93.69692561809549,
+   "entropy": 5.256296162770013e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 299,
+   "cycles": 74397,
+   "reward_per_cycle": -0.04048546739740753,
+   "rate_ref": 104.29176033726182,
+   "entropy": 9.866217851595138e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 300,
+   "cycles": 74673,
+   "reward_per_cycle": -0.04082266750800234,
+   "rate_ref": 102.34506109157488,
+   "entropy": 0.003424804424867034,
+   "action_dist": [
+    0.003,
+    0.997
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 301,
+   "cycles": 74988,
+   "reward_per_cycle": -0.13026634877602025,
+   "rate_ref": 100.40551290715239,
+   "entropy": 9.030120054376312e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 302,
+   "cycles": 75248,
+   "reward_per_cycle": 0.015196928061116853,
+   "rate_ref": 94.2751347457043,
+   "entropy": 7.075658459143597e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 303,
+   "cycles": 75525,
+   "reward_per_cycle": 0.07754507992182041,
+   "rate_ref": 95.00395843117342,
+   "entropy": 1.1585714219108922e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 304,
+   "cycles": 75739,
+   "reward_per_cycle": -0.03171806954064557,
+   "rate_ref": 98.74462585972319,
+   "entropy": 1.2366417934117635e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 305,
+   "cycles": 75985,
+   "reward_per_cycle": 0.1350862863360943,
+   "rate_ref": 97.23701719187383,
+   "entropy": 5.719683485949645e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 306,
+   "cycles": 76331,
+   "reward_per_cycle": -0.17180114152369888,
+   "rate_ref": 103.60992853712241,
+   "entropy": 1.9180554318154464e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 307,
+   "cycles": 76569,
+   "reward_per_cycle": 0.056928336309798495,
+   "rate_ref": 95.49955776381705,
+   "entropy": 0.0011682313634082675,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 308,
+   "cycles": 76823,
+   "reward_per_cycle": 0.09818712513620838,
+   "rate_ref": 98.17348319685027,
+   "entropy": 1.684424660197692e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 309,
+   "cycles": 77088,
+   "reward_per_cycle": -0.14504282017471534,
+   "rate_ref": 102.9450688315933,
+   "entropy": 7.309801048904774e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 310,
+   "cycles": 77309,
+   "reward_per_cycle": 0.2931200451219036,
+   "rate_ref": 96.02598970800138,
+   "entropy": 1.6920169798595452e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 311,
+   "cycles": 77532,
+   "reward_per_cycle": -0.10670818247027988,
+   "rate_ref": 110.57892064053688,
+   "entropy": 8.757043019613775e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 312,
+   "cycles": 77759,
+   "reward_per_cycle": -0.06429117221211156,
+   "rate_ref": 105.46549400713495,
+   "entropy": 3.852780537272338e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 313,
+   "cycles": 78009,
+   "reward_per_cycle": -0.10673981647432644,
+   "rate_ref": 102.39444489235424,
+   "entropy": 1.1676991562126204e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 314,
+   "cycles": 78338,
+   "reward_per_cycle": -0.09318321792979953,
+   "rate_ref": 97.28592967796206,
+   "entropy": 1.757985955919139e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 315,
+   "cycles": 78560,
+   "reward_per_cycle": 0.08569519829756313,
+   "rate_ref": 92.87922502449486,
+   "entropy": 3.252546036947024e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 316,
+   "cycles": 78876,
+   "reward_per_cycle": -0.056547895758994104,
+   "rate_ref": 97.0032999632044,
+   "entropy": 4.095643646451208e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 317,
+   "cycles": 79088,
+   "reward_per_cycle": 0.09411642309395515,
+   "rate_ref": 94.33139798342279,
+   "entropy": 2.553148306105868e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 318,
+   "cycles": 79301,
+   "reward_per_cycle": 0.03519323719279334,
+   "rate_ref": 98.84395746680553,
+   "entropy": 6.811742281342958e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 319,
+   "cycles": 79637,
+   "reward_per_cycle": -0.06775321362347932,
+   "rate_ref": 100.52790550915276,
+   "entropy": 6.6782813519239426e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 320,
+   "cycles": 79895,
+   "reward_per_cycle": 0.02872313854975701,
+   "rate_ref": 97.29337796587576,
+   "entropy": 4.19350953961839e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 321,
+   "cycles": 80133,
+   "reward_per_cycle": -0.023251010001638806,
+   "rate_ref": 98.67280885107175,
+   "entropy": 9.347872946818825e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 322,
+   "cycles": 80350,
+   "reward_per_cycle": 0.05700330188228573,
+   "rate_ref": 97.55519515739032,
+   "entropy": 7.952545274747536e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 323,
+   "cycles": 80675,
+   "reward_per_cycle": 0.0013236840764780202,
+   "rate_ref": 100.34042464741017,
+   "entropy": 1.3226833743829047e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 324,
+   "cycles": 80957,
+   "reward_per_cycle": 0.13884135535980116,
+   "rate_ref": 100.40375163416293,
+   "entropy": 0.00011410084698582068,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 325,
+   "cycles": 81185,
+   "reward_per_cycle": -0.16254715087392713,
+   "rate_ref": 107.14445532749079,
+   "entropy": 5.829845122207189e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 326,
+   "cycles": 81462,
+   "reward_per_cycle": -0.04332522566402541,
+   "rate_ref": 99.45825970957942,
+   "entropy": 2.19695971281908e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 327,
+   "cycles": 81675,
+   "reward_per_cycle": -0.006899162117857234,
+   "rate_ref": 97.38242881689808,
+   "entropy": 2.503831410649582e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 328,
+   "cycles": 81920,
+   "reward_per_cycle": -0.0077189439781992705,
+   "rate_ref": 97.05188441765564,
+   "entropy": 9.53040910189884e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 329,
+   "cycles": 82157,
+   "reward_per_cycle": -0.06787859954031045,
+   "rate_ref": 96.6839105925479,
+   "entropy": 2.692476982701919e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 330,
+   "cycles": 82374,
+   "reward_per_cycle": 0.04922428792324652,
+   "rate_ref": 93.478102655591,
+   "entropy": 2.6486770821065875e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 331,
+   "cycles": 82583,
+   "reward_per_cycle": -0.30667226886483656,
+   "rate_ref": 95.82400559508487,
+   "entropy": 5.6177050282713026e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 332,
+   "cycles": 82829,
+   "reward_per_cycle": 0.2245607291188182,
+   "rate_ref": 81.34510112804901,
+   "entropy": 7.93376148067182e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 333,
+   "cycles": 83036,
+   "reward_per_cycle": 0.09720695475957693,
+   "rate_ref": 92.2120562788468,
+   "entropy": 4.590900516632246e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 334,
+   "cycles": 83309,
+   "reward_per_cycle": 0.008542762626273114,
+   "rate_ref": 96.91236406732995,
+   "entropy": 1.2204814083816018e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 335,
+   "cycles": 83562,
+   "reward_per_cycle": -0.20393969977859655,
+   "rate_ref": 97.32796115843269,
+   "entropy": 1.481562230765121e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 336,
+   "cycles": 83782,
+   "reward_per_cycle": 0.04338011652578139,
+   "rate_ref": 87.65564050065956,
+   "entropy": 2.6275597519997973e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 337,
+   "cycles": 84016,
+   "reward_per_cycle": 0.18400525784600802,
+   "rate_ref": 89.72676259429599,
+   "entropy": 1.2727800822176505e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 338,
+   "cycles": 84239,
+   "reward_per_cycle": 0.11556514416045514,
+   "rate_ref": 98.60024491133736,
+   "entropy": 4.934311164106475e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 339,
+   "cycles": 84473,
+   "reward_per_cycle": -0.12902522535412644,
+   "rate_ref": 104.24750508897426,
+   "entropy": 7.088724487402942e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 340,
+   "cycles": 84706,
+   "reward_per_cycle": 0.029117012055556304,
+   "rate_ref": 98.02585794434466,
+   "entropy": 9.820435479923617e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 341,
+   "cycles": 84930,
+   "reward_per_cycle": 0.02689704722348948,
+   "rate_ref": 99.40722438701201,
+   "entropy": 5.073765123597695e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 342,
+   "cycles": 85145,
+   "reward_per_cycle": -0.07405742173615343,
+   "rate_ref": 100.7009326972468,
+   "entropy": 2.7634365324047394e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 343,
+   "cycles": 85368,
+   "reward_per_cycle": -0.04660870885747061,
+   "rate_ref": 97.1680169430285,
+   "entropy": 2.172454742321861e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 344,
+   "cycles": 85613,
+   "reward_per_cycle": 0.09145706556280236,
+   "rate_ref": 94.92514024399804,
+   "entropy": 6.750026955160138e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 345,
+   "cycles": 85826,
+   "reward_per_cycle": 0.06073159645648756,
+   "rate_ref": 99.37317019755884,
+   "entropy": 2.551165152908652e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 346,
+   "cycles": 86126,
+   "reward_per_cycle": 0.07656263966510497,
+   "rate_ref": 102.351367692656,
+   "entropy": 6.825736818427686e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 347,
+   "cycles": 86338,
+   "reward_per_cycle": -0.054129707003534595,
+   "rate_ref": 106.0473685964767,
+   "entropy": 6.545899395860033e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 348,
+   "cycles": 86635,
+   "reward_per_cycle": -0.18468073124777099,
+   "rate_ref": 103.47427674362606,
+   "entropy": 1.6967074770946056e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 349,
+   "cycles": 86848,
+   "reward_per_cycle": 0.12923945313544424,
+   "rate_ref": 94.65715807254239,
+   "entropy": 1.337739286100259e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 350,
+   "cycles": 87155,
+   "reward_per_cycle": -0.07116471101142721,
+   "rate_ref": 100.94443120147166,
+   "entropy": 1.98046518562478e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 351,
+   "cycles": 87430,
+   "reward_per_cycle": -0.04194503228039317,
+   "rate_ref": 97.5129595135902,
+   "entropy": 8.64632056618575e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 352,
+   "cycles": 87646,
+   "reward_per_cycle": 0.10723141240949868,
+   "rate_ref": 95.51356187622227,
+   "entropy": 2.4618041152280057e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 353,
+   "cycles": 87887,
+   "reward_per_cycle": -0.010358134210102227,
+   "rate_ref": 100.74755561842721,
+   "entropy": 6.257573090806545e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 354,
+   "cycles": 88181,
+   "reward_per_cycle": -0.07221756193974734,
+   "rate_ref": 100.25100906470905,
+   "entropy": 0.0015848282491788268,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 355,
+   "cycles": 88441,
+   "reward_per_cycle": 0.004529699783412907,
+   "rate_ref": 96.82047000253456,
+   "entropy": 1.4454428765020566e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 356,
+   "cycles": 88652,
+   "reward_per_cycle": -0.03545339803521385,
+   "rate_ref": 97.03719293693607,
+   "entropy": 4.448488084562996e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 357,
+   "cycles": 88916,
+   "reward_per_cycle": 0.07912548540542383,
+   "rate_ref": 95.3189222522816,
+   "entropy": 1.5976107192727795e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 358,
+   "cycles": 89139,
+   "reward_per_cycle": 0.09551291816515528,
+   "rate_ref": 99.03564498224017,
+   "entropy": 2.155655920432764e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 359,
+   "cycles": 89435,
+   "reward_per_cycle": 0.059800031908004606,
+   "rate_ref": 103.59255201758025,
+   "entropy": 6.221628154889913e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 360,
+   "cycles": 89664,
+   "reward_per_cycle": -0.030235935004644613,
+   "rate_ref": 106.46620297398837,
+   "entropy": 1.2221937595313648e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 361,
+   "cycles": 89949,
+   "reward_per_cycle": -0.1188502787433814,
+   "rate_ref": 105.0132062051876,
+   "entropy": 6.173647852847353e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 362,
+   "cycles": 90222,
+   "reward_per_cycle": 0.05396583653851229,
+   "rate_ref": 99.36929972190437,
+   "entropy": 6.361791520248516e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 363,
+   "cycles": 90440,
+   "reward_per_cycle": -0.18762524503118558,
+   "rate_ref": 101.99510141471913,
+   "entropy": 7.689416815992445e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 364,
+   "cycles": 90664,
+   "reward_per_cycle": 0.026917140052679984,
+   "rate_ref": 92.91216489933731,
+   "entropy": 1.3843276747138589e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 365,
+   "cycles": 90877,
+   "reward_per_cycle": 0.20833286588902233,
+   "rate_ref": 94.2001743281653,
+   "entropy": 1.3396192116488237e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 366,
+   "cycles": 91084,
+   "reward_per_cycle": -0.10667816219602241,
+   "rate_ref": 103.983957613021,
+   "entropy": 1.6747694644436706e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 367,
+   "cycles": 91291,
+   "reward_per_cycle": -0.024266074171102006,
+   "rate_ref": 98.9336140896424,
+   "entropy": 1.4800560848016175e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 368,
+   "cycles": 91544,
+   "reward_per_cycle": 0.15683606718012352,
+   "rate_ref": 97.77803766839929,
+   "entropy": 1.4976627426221967e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 369,
+   "cycles": 91769,
+   "reward_per_cycle": -0.012640346445259716,
+   "rate_ref": 105.32419031336406,
+   "entropy": 3.6995572827436263e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 370,
+   "cycles": 92008,
+   "reward_per_cycle": 0.05825008824122807,
+   "rate_ref": 104.727105842128,
+   "entropy": 4.5489807121157355e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 371,
+   "cycles": 92246,
+   "reward_per_cycle": -0.05140906585030203,
+   "rate_ref": 107.53548233914074,
+   "entropy": 1.3766156371275429e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 372,
+   "cycles": 92545,
+   "reward_per_cycle": 0.004061618552018882,
+   "rate_ref": 105.01959559771379,
+   "entropy": 0.0032479637302458286,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 373,
+   "cycles": 92784,
+   "reward_per_cycle": -0.02428222769608359,
+   "rate_ref": 105.21266838237472,
+   "entropy": 3.614674994878442e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 374,
+   "cycles": 93022,
+   "reward_per_cycle": 0.0043121953580493345,
+   "rate_ref": 104.04093814966862,
+   "entropy": 1.9195458662579767e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 375,
+   "cycles": 93321,
+   "reward_per_cycle": -0.12144742775783095,
+   "rate_ref": 104.24890000801167,
+   "entropy": 9.951850188372191e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 376,
+   "cycles": 93527,
+   "reward_per_cycle": 0.04351007612098198,
+   "rate_ref": 98.50993583765887,
+   "entropy": 3.89919904364433e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 377,
+   "cycles": 93779,
+   "reward_per_cycle": 0.029419446357496753,
+   "rate_ref": 100.60933410765304,
+   "entropy": 5.843686494699796e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 378,
+   "cycles": 93990,
+   "reward_per_cycle": -0.1527155907158451,
+   "rate_ref": 102.00437000461437,
+   "entropy": 2.8301069505687337e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 379,
+   "cycles": 94278,
+   "reward_per_cycle": 0.13443094153457913,
+   "rate_ref": 94.78751903321944,
+   "entropy": 2.289413487233105e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 380,
+   "cycles": 94523,
+   "reward_per_cycle": 0.056607449775940386,
+   "rate_ref": 101.18572386007584,
+   "entropy": 1.613753056517453e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 381,
+   "cycles": 94806,
+   "reward_per_cycle": -0.016055110853910867,
+   "rate_ref": 103.93323866324741,
+   "entropy": 6.658429356320994e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 382,
+   "cycles": 95087,
+   "reward_per_cycle": -0.0831636711229539,
+   "rate_ref": 103.16798102763593,
+   "entropy": 5.089611931907712e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 383,
+   "cycles": 95374,
+   "reward_per_cycle": -0.0729112417958027,
+   "rate_ref": 99.22040981548555,
+   "entropy": 2.2305268885247642e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 384,
+   "cycles": 95642,
+   "reward_per_cycle": -0.05609382754944063,
+   "rate_ref": 95.69748524493605,
+   "entropy": 1.2153053603469743e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 385,
+   "cycles": 95911,
+   "reward_per_cycle": 0.056753184213108265,
+   "rate_ref": 93.04839015448633,
+   "entropy": 2.214188043581089e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 386,
+   "cycles": 96132,
+   "reward_per_cycle": 0.07064488230976519,
+   "rate_ref": 95.7909080124922,
+   "entropy": 8.244675200330676e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 387,
+   "cycles": 96392,
+   "reward_per_cycle": 0.2794733115098002,
+   "rate_ref": 99.19159586336934,
+   "entropy": 0.005826110951602459,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 388,
+   "cycles": 96614,
+   "reward_per_cycle": -0.022115286073639287,
+   "rate_ref": 112.48542146514438,
+   "entropy": 9.535982599118142e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 389,
+   "cycles": 96826,
+   "reward_per_cycle": -0.0002921803316941149,
+   "rate_ref": 111.41269980104069,
+   "entropy": 7.975849598551576e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 390,
+   "cycles": 97040,
+   "reward_per_cycle": -0.09024049401588057,
+   "rate_ref": 111.39837087896225,
+   "entropy": 1.8554651148861012e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 391,
+   "cycles": 97269,
+   "reward_per_cycle": -0.00020509015277344936,
+   "rate_ref": 107.0534583656709,
+   "entropy": 7.774179721309338e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 392,
+   "cycles": 97502,
+   "reward_per_cycle": -0.15018675406851925,
+   "rate_ref": 107.04345459442138,
+   "entropy": 1.9542389054549858e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 393,
+   "cycles": 97732,
+   "reward_per_cycle": -0.08422115781585511,
+   "rate_ref": 99.92193562241874,
+   "entropy": 1.1198554972224883e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 394,
+   "cycles": 98052,
+   "reward_per_cycle": -0.15476789644904115,
+   "rate_ref": 95.93715456438147,
+   "entropy": 4.264823473931756e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 395,
+   "cycles": 98264,
+   "reward_per_cycle": 0.061272202603650024,
+   "rate_ref": 88.58269806463588,
+   "entropy": 1.4277280570240691e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 396,
+   "cycles": 98535,
+   "reward_per_cycle": 0.28431996938300713,
+   "rate_ref": 91.51417052654955,
+   "entropy": 9.302905255026417e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 397,
+   "cycles": 98821,
+   "reward_per_cycle": -0.10970601326745186,
+   "rate_ref": 105.19529478683347,
+   "entropy": 3.755864554477739e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 398,
+   "cycles": 99087,
+   "reward_per_cycle": -0.03754553478514563,
+   "rate_ref": 99.95418404368147,
+   "entropy": 7.567184638901381e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 399,
+   "cycles": 99337,
+   "reward_per_cycle": 0.15558257217414712,
+   "rate_ref": 98.13909233264107,
+   "entropy": 1.0644105685742034e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 400,
+   "cycles": 99551,
+   "reward_per_cycle": -0.08524242753245645,
+   "rate_ref": 105.65014635333446,
+   "entropy": 1.760505909942367e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 401,
+   "cycles": 99836,
+   "reward_per_cycle": -0.2730866664800674,
+   "rate_ref": 101.60114845853619,
+   "entropy": 1.3213786587584764e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 402,
+   "cycles": 100110,
+   "reward_per_cycle": 0.19047898728645718,
+   "rate_ref": 88.67305988480518,
+   "entropy": 0.0002522224676795304,
+   "action_dist": [
+    0.002,
+    0.998
+   ]
+  },
+  {
+   "update": 403,
+   "cycles": 100377,
+   "reward_per_cycle": 0.29739719310592955,
+   "rate_ref": 97.74539525330599,
+   "entropy": 1.3384183716880216e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 404,
+   "cycles": 100668,
+   "reward_per_cycle": -0.20623094335676956,
+   "rate_ref": 112.14009750593962,
+   "entropy": 3.6776582419406623e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 405,
+   "cycles": 100936,
+   "reward_per_cycle": -0.125175941291514,
+   "rate_ref": 102.32298978043718,
+   "entropy": 0.0005061871488578618,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 406,
+   "cycles": 101174,
+   "reward_per_cycle": 0.033366280248414135,
+   "rate_ref": 96.40559860512232,
+   "entropy": 1.8108845551978447e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 407,
+   "cycles": 101432,
+   "reward_per_cycle": 0.052514516139195985,
+   "rate_ref": 97.99683870936548,
+   "entropy": 5.644337619514772e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 408,
+   "cycles": 101643,
+   "reward_per_cycle": -0.0006841649400662323,
+   "rate_ref": 100.50957127637383,
+   "entropy": 6.778563147236127e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 409,
+   "cycles": 101875,
+   "reward_per_cycle": 0.11294935693359075,
+   "rate_ref": 100.47669157481853,
+   "entropy": 2.6784788133227266e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 410,
+   "cycles": 102096,
+   "reward_per_cycle": -0.029033441708955613,
+   "rate_ref": 106.04792261781,
+   "entropy": 2.624098897285876e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 411,
+   "cycles": 102369,
+   "reward_per_cycle": -0.04770591246045371,
+   "rate_ref": 104.66864088022632,
+   "entropy": 3.9729375203023665e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 412,
+   "cycles": 102606,
+   "reward_per_cycle": -0.024994775671707888,
+   "rate_ref": 102.36227020811023,
+   "entropy": 5.14974908583099e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 413,
+   "cycles": 102917,
+   "reward_per_cycle": 0.001890606744922069,
+   "rate_ref": 101.16354988004979,
+   "entropy": 3.735229725521094e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 414,
+   "cycles": 103142,
+   "reward_per_cycle": 0.11269184742531353,
+   "rate_ref": 101.25410992117486,
+   "entropy": 1.703574525890872e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 415,
+   "cycles": 103415,
+   "reward_per_cycle": -0.12441116834994685,
+   "rate_ref": 106.71323647480412,
+   "entropy": 1.048599551722873e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 416,
+   "cycles": 103735,
+   "reward_per_cycle": -0.08150508493251943,
+   "rate_ref": 100.79992857149531,
+   "entropy": 1.534412064074786e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 417,
+   "cycles": 103957,
+   "reward_per_cycle": 0.010095113338437054,
+   "rate_ref": 96.95161539035549,
+   "entropy": 1.51411734350404e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 418,
+   "cycles": 104165,
+   "reward_per_cycle": 0.16076927509472094,
+   "rate_ref": 97.43768048639028,
+   "entropy": 1.657050461290055e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 419,
+   "cycles": 104400,
+   "reward_per_cycle": -0.17034770302779223,
+   "rate_ref": 105.00425211180095,
+   "entropy": 3.0084941045060987e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 420,
+   "cycles": 104655,
+   "reward_per_cycle": 0.11264544225064312,
+   "rate_ref": 96.95254876106281,
+   "entropy": 4.776930836669635e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 421,
+   "cycles": 104892,
+   "reward_per_cycle": 0.022793699586674408,
+   "rate_ref": 102.44494096809791,
+   "entropy": 1.0695326864151866e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 422,
+   "cycles": 105123,
+   "reward_per_cycle": -0.020021193500515625,
+   "rate_ref": 103.56138885332669,
+   "entropy": 6.750139164068969e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 423,
+   "cycles": 105415,
+   "reward_per_cycle": 0.17483325111934975,
+   "rate_ref": 102.59134161442985,
+   "entropy": 9.690783144833404e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 424,
+   "cycles": 105661,
+   "reward_per_cycle": -0.16019260683471104,
+   "rate_ref": 111.03338613700552,
+   "entropy": 3.0850608254695544e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 425,
+   "cycles": 105928,
+   "reward_per_cycle": 0.06252587620564322,
+   "rate_ref": 103.29338840083463,
+   "entropy": 6.613074106098793e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 426,
+   "cycles": 106143,
+   "reward_per_cycle": -0.0901984133456682,
+   "rate_ref": 106.33678415780724,
+   "entropy": 4.794318101630779e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 427,
+   "cycles": 106437,
+   "reward_per_cycle": -0.03333596917737124,
+   "rate_ref": 102.03422594433563,
+   "entropy": 4.843287115363637e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 428,
+   "cycles": 106692,
+   "reward_per_cycle": -0.05749591658837347,
+   "rate_ref": 100.45092633928502,
+   "entropy": 2.826429408742115e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 429,
+   "cycles": 107037,
+   "reward_per_cycle": 0.07913767868730912,
+   "rate_ref": 97.67121058448619,
+   "entropy": 0.0032494093757122755,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 430,
+   "cycles": 107252,
+   "reward_per_cycle": -0.0038302584258530135,
+   "rate_ref": 101.40136415573586,
+   "entropy": 4.152774693011452e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 431,
+   "cycles": 107485,
+   "reward_per_cycle": 0.11021534530303985,
+   "rate_ref": 101.21627019462555,
+   "entropy": 3.655323098428198e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 432,
+   "cycles": 107833,
+   "reward_per_cycle": -0.16613160582482975,
+   "rate_ref": 106.48175399917453,
+   "entropy": 1.9399658413021825e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 433,
+   "cycles": 108167,
+   "reward_per_cycle": 0.0022402797148196375,
+   "rate_ref": 98.53456140869338,
+   "entropy": 4.292126618565817e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 434,
+   "cycles": 108413,
+   "reward_per_cycle": -0.2510064571105473,
+   "rate_ref": 98.6411054128206,
+   "entropy": 2.9141252525732853e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 435,
+   "cycles": 108650,
+   "reward_per_cycle": 0.16805398472505975,
+   "rate_ref": 86.79109075323058,
+   "entropy": 2.1656260287272744e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 436,
+   "cycles": 108922,
+   "reward_per_cycle": -0.09338301272003513,
+   "rate_ref": 95.01482553510115,
+   "entropy": 4.406467724038521e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 437,
+   "cycles": 109153,
+   "reward_per_cycle": -0.02352117693193857,
+   "rate_ref": 90.58901949910464,
+   "entropy": 7.852292037568986e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 438,
+   "cycles": 109448,
+   "reward_per_cycle": 0.06932089423804819,
+   "rate_ref": 89.46492043416423,
+   "entropy": 6.799194238737982e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 439,
+   "cycles": 109662,
+   "reward_per_cycle": 0.09506615980237275,
+   "rate_ref": 92.8028611390769,
+   "entropy": 6.81103813349182e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 440,
+   "cycles": 109886,
+   "reward_per_cycle": 0.015260280020509057,
+   "rate_ref": 97.33791543269243,
+   "entropy": 1.5736075908989733e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 441,
+   "cycles": 110098,
+   "reward_per_cycle": -0.01061121029249857,
+   "rate_ref": 98.06177220587537,
+   "entropy": 5.739456128139864e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 442,
+   "cycles": 110322,
+   "reward_per_cycle": 0.07106582132287156,
+   "rate_ref": 97.54575371855906,
+   "entropy": 1.0667466995073482e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 443,
+   "cycles": 110547,
+   "reward_per_cycle": 0.010056298500627822,
+   "rate_ref": 100.9610471247185,
+   "entropy": 3.290771246611257e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 444,
+   "cycles": 110863,
+   "reward_per_cycle": -0.19959303447600366,
+   "rate_ref": 101.44454658539065,
+   "entropy": 4.374152467789827e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 445,
+   "cycles": 111084,
+   "reward_per_cycle": 0.09701216804232993,
+   "rate_ref": 91.96063971745852,
+   "entropy": 1.3629808563564438e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 446,
+   "cycles": 111298,
+   "reward_per_cycle": 0.010067124415011336,
+   "rate_ref": 96.6480169561862,
+   "entropy": 4.833668185710849e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 447,
+   "cycles": 111559,
+   "reward_per_cycle": 0.006394084039699795,
+   "rate_ref": 97.14002868511312,
+   "entropy": 8.187709710227864e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 448,
+   "cycles": 111817,
+   "reward_per_cycle": 0.16239829063133307,
+   "rate_ref": 97.4458080982559,
+   "entropy": 4.095518590929714e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 449,
+   "cycles": 112091,
+   "reward_per_cycle": -0.23364867705598594,
+   "rate_ref": 105.31709957808293,
+   "entropy": 7.970577826199587e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 450,
+   "cycles": 112303,
+   "reward_per_cycle": -0.004770851353132771,
+   "rate_ref": 94.2375010518582,
+   "entropy": 2.2036553559701133e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 451,
+   "cycles": 112547,
+   "reward_per_cycle": 0.12522671279815484,
+   "rate_ref": 94.01481728344552,
+   "entropy": 1.184568247936113e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 452,
+   "cycles": 112847,
+   "reward_per_cycle": 0.06281066137772733,
+   "rate_ref": 100.1088296859048,
+   "entropy": 2.2049914605304366e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 453,
+   "cycles": 113069,
+   "reward_per_cycle": 0.08031357711522229,
+   "rate_ref": 103.10395480100546,
+   "entropy": 3.2572572195022076e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 454,
+   "cycles": 113277,
+   "reward_per_cycle": -0.009541227639959708,
+   "rate_ref": 106.93502509867645,
+   "entropy": 4.1350142510054866e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 455,
+   "cycles": 113518,
+   "reward_per_cycle": -0.02639032466664197,
+   "rate_ref": 106.4685745394643,
+   "entropy": 7.423839747389138e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 456,
+   "cycles": 113784,
+   "reward_per_cycle": -0.10705795834806098,
+   "rate_ref": 105.19984331932176,
+   "entropy": 0.001017206348478794,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 457,
+   "cycles": 114010,
+   "reward_per_cycle": -0.03358101745970666,
+   "rate_ref": 100.007374823583,
+   "entropy": 7.949506084514724e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 458,
+   "cycles": 114240,
+   "reward_per_cycle": -0.05222035438944243,
+   "rate_ref": 98.38968183367994,
+   "entropy": 1.215795873577008e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 459,
+   "cycles": 114468,
+   "reward_per_cycle": 0.0646203043804578,
+   "rate_ref": 95.92272060071048,
+   "entropy": 1.6347488553947187e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 460,
+   "cycles": 114780,
+   "reward_per_cycle": 0.02083657408422205,
+   "rate_ref": 98.94878129539092,
+   "entropy": 1.2057392950737267e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 461,
+   "cycles": 114993,
+   "reward_per_cycle": -0.01920028496009078,
+   "rate_ref": 99.94687151309779,
+   "entropy": 7.127097342163324e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 462,
+   "cycles": 115298,
+   "reward_per_cycle": 0.0013933819138071775,
+   "rate_ref": 99.00868424531953,
+   "entropy": 0.004954657983034849,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 463,
+   "cycles": 115564,
+   "reward_per_cycle": 0.037983705194441664,
+   "rate_ref": 99.07561633002834,
+   "entropy": 3.177600547132897e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 464,
+   "cycles": 115874,
+   "reward_per_cycle": -0.009514466267059186,
+   "rate_ref": 100.89966929491894,
+   "entropy": 1.8779391552925517e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 465,
+   "cycles": 116216,
+   "reward_per_cycle": -0.08242010226828547,
+   "rate_ref": 100.44559165824973,
+   "entropy": 2.9295808872120688e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 466,
+   "cycles": 116476,
+   "reward_per_cycle": 0.0012586915183026895,
+   "rate_ref": 96.50155361515314,
+   "entropy": 8.710318297744379e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 467,
+   "cycles": 116745,
+   "reward_per_cycle": 0.24156182883515542,
+   "rate_ref": 96.5617257606869,
+   "entropy": 5.36121490313235e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 468,
+   "cycles": 116958,
+   "reward_per_cycle": -0.05401673651991007,
+   "rate_ref": 108.21285057366066,
+   "entropy": 5.369117843656568e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 469,
+   "cycles": 117263,
+   "reward_per_cycle": -0.011115396858745932,
+   "rate_ref": 105.5972605272198,
+   "entropy": 3.6400535918801324e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 470,
+   "cycles": 117494,
+   "reward_per_cycle": -0.03110644014665234,
+   "rate_ref": 105.06985075102152,
+   "entropy": 3.953128384637239e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 471,
+   "cycles": 117715,
+   "reward_per_cycle": -0.06986317442504807,
+   "rate_ref": 103.5640030645666,
+   "entropy": 3.902629941876512e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 472,
+   "cycles": 118001,
+   "reward_per_cycle": -0.036113040163435736,
+   "rate_ref": 100.20390153747391,
+   "entropy": 3.809412874034024e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 473,
+   "cycles": 118260,
+   "reward_per_cycle": -0.008383505691158684,
+   "rate_ref": 98.48945194837131,
+   "entropy": 6.288016862754375e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 474,
+   "cycles": 118556,
+   "reward_per_cycle": 0.007175067371636069,
+   "rate_ref": 98.09183956156,
+   "entropy": 3.3811429602792487e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 475,
+   "cycles": 118816,
+   "reward_per_cycle": 0.13952155277193456,
+   "rate_ref": 98.43490847111339,
+   "entropy": 6.563513306900859e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 476,
+   "cycles": 119038,
+   "reward_per_cycle": -0.0024390068238257447,
+   "rate_ref": 105.07886373052072,
+   "entropy": 6.772237526320168e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 477,
+   "cycles": 119247,
+   "reward_per_cycle": 0.12033887598947415,
+   "rate_ref": 104.96157254514061,
+   "entropy": 1.46351726471039e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 478,
+   "cycles": 119519,
+   "reward_per_cycle": -0.10988418108865895,
+   "rate_ref": 110.64851682730767,
+   "entropy": 5.728581982111791e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 479,
+   "cycles": 119903,
+   "reward_per_cycle": -0.2760006052830365,
+   "rate_ref": 105.35523951294672,
+   "entropy": 4.0111199268721975e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 480,
+   "cycles": 120130,
+   "reward_per_cycle": 0.0841991938437717,
+   "rate_ref": 92.29511548371393,
+   "entropy": 2.354763779521818e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 481,
+   "cycles": 120383,
+   "reward_per_cycle": 0.05038821826260846,
+   "rate_ref": 96.33857974103469,
+   "entropy": 4.116397576581221e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 482,
+   "cycles": 120613,
+   "reward_per_cycle": 0.015348659312275845,
+   "rate_ref": 98.74433246521488,
+   "entropy": 2.43754698203702e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 483,
+   "cycles": 120867,
+   "reward_per_cycle": 0.09639291566224462,
+   "rate_ref": 99.47598114621377,
+   "entropy": 5.450640401249984e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 484,
+   "cycles": 121077,
+   "reward_per_cycle": 0.07458058660353671,
+   "rate_ref": 104.11925978843922,
+   "entropy": 8.613540103397099e-08,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 485,
+   "cycles": 121293,
+   "reward_per_cycle": -0.08821374466280565,
+   "rate_ref": 107.70973418047001,
+   "entropy": 1.5626785625499906e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 486,
+   "cycles": 121571,
+   "reward_per_cycle": -0.1141787882602462,
+   "rate_ref": 103.47909268848392,
+   "entropy": 1.1589787391130812e-05,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 487,
+   "cycles": 121785,
+   "reward_per_cycle": 0.14700481306478583,
+   "rate_ref": 98.0182560192053,
+   "entropy": 4.995183076061949e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 488,
+   "cycles": 122006,
+   "reward_per_cycle": -0.1509818489854664,
+   "rate_ref": 105.03301021086398,
+   "entropy": 4.708479536930099e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 489,
+   "cycles": 122231,
+   "reward_per_cycle": 0.13910168662239736,
+   "rate_ref": 97.81044249850208,
+   "entropy": 2.8836875571869314e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 490,
+   "cycles": 122455,
+   "reward_per_cycle": 0.023363774705085837,
+   "rate_ref": 104.71443474526998,
+   "entropy": 6.615301231249759e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  },
+  {
+   "update": 491,
+   "cycles": 122674,
+   "reward_per_cycle": -0.06288470011049783,
+   "rate_ref": 105.85845080749363,
+   "entropy": 1.371557516449684e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 492,
+   "cycles": 122881,
+   "reward_per_cycle": -0.053917590779860955,
+   "rate_ref": 102.82152591949165,
+   "entropy": 6.572807933480362e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 493,
+   "cycles": 123118,
+   "reward_per_cycle": 0.2109374937503148,
+   "rate_ref": 100.22999858215852,
+   "entropy": 2.183499873353867e-06,
+   "action_dist": [
+    0.001,
+    0.999
+   ]
+  },
+  {
+   "update": 494,
+   "cycles": 123351,
+   "reward_per_cycle": -0.12956692810770248,
+   "rate_ref": 110.28127170726948,
+   "entropy": 3.981537020081305e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 495,
+   "cycles": 123650,
+   "reward_per_cycle": -0.08651591522785367,
+   "rate_ref": 104.07428608243919,
+   "entropy": 2.653192268553539e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 496,
+   "cycles": 123874,
+   "reward_per_cycle": 0.06410055994207804,
+   "rate_ref": 99.86595893729458,
+   "entropy": 1.0823887350852601e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 497,
+   "cycles": 124130,
+   "reward_per_cycle": -0.043134668984008556,
+   "rate_ref": 102.9182789785014,
+   "entropy": 1.2089205938536907e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 498,
+   "cycles": 124344,
+   "reward_per_cycle": 0.01721584493679882,
+   "rate_ref": 100.86534645505566,
+   "entropy": 1.4254327140861278e-07,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 499,
+   "cycles": 124636,
+   "reward_per_cycle": -0.08622446202582223,
+   "rate_ref": 101.7144788474931,
+   "entropy": 1.9823028196697123e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "update": 500,
+   "cycles": 124854,
+   "reward_per_cycle": 0.014322821467125017,
+   "rate_ref": 97.56626542102819,
+   "entropy": 1.8586517853691475e-06,
+   "action_dist": [
+    0.0,
+    1.0
+   ],
+   "validation_vs_fixed20": 0.9679078802772272,
+   "val_switch_per_cycle": 0.0006317119393556538,
+   "val_mean_depth": 5.999684144030322
+  }
+ ],
+ "seconds": 13.828538417816162
+}
