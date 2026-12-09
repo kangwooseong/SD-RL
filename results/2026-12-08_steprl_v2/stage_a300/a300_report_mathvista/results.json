@@ -1,0 +1,75 @@
+{
+  "gate1": {
+    "n": 300,
+    "acc_s": 0.6733333333333333,
+    "acc_l": 0.7366666666666667,
+    "acc_gap": 0.06333333333333335,
+    "acc_gap_ci": [
+      0.009916666666666681,
+      0.11674999999999958
+    ],
+    "time_s": 4.721985931087596,
+    "time_l": 35.032100690628866,
+    "time_ratio_l_over_s": 7.418933728707673,
+    "no_answer_s": 0.013333333333333334,
+    "no_answer_l": 0.0,
+    "format_fail_s": 0.013333333333333334,
+    "format_fail_l": 0.66,
+    "interim_stop": false,
+    "verdict": "fail",
+    "note": "pass: gap >= 0.08, interval above 0, L at least 3x slower, L unanswered <= 0.05. interim_stop: gap below 0.03, drop the task."
+  },
+  "main": {
+    "rows": [
+      {
+        "method": "l_only",
+        "n": 300,
+        "acc": 0.7366666666666667,
+        "time": 35.032100690628866,
+        "no_answer": 0.0,
+        "l_tokens": 322.0933333333333,
+        "keeps_accuracy": true
+      },
+      {
+        "method": "s_only",
+        "n": 300,
+        "acc": 0.6733333333333333,
+        "time": 4.721985931087596,
+        "no_answer": 0.013333333333333334,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 7.418933728707673,
+        "speedup_ci": [
+          5.973630877015499,
+          9.151107618644739
+        ],
+        "acc_minus_l": -0.06333333333333335,
+        "acc_minus_l_ci": [
+          -0.11675000000000002,
+          -0.00991666666666713
+        ],
+        "keeps_accuracy": false
+      },
+      {
+        "method": "x3b_only",
+        "n": 300,
+        "acc": 0.44666666666666666,
+        "time": 3.8740214244485833,
+        "no_answer": 0.19666666666666666,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 9.042825749373657,
+        "speedup_ci": [
+          7.8290896791334985,
+          10.403382942956494
+        ],
+        "acc_minus_l": -0.29000000000000004,
+        "acc_minus_l_ci": [
+          -0.35,
+          -0.22666666666666668
+        ],
+        "keeps_accuracy": false
+      }
+    ],
+    "fastest_within_tol": null,
+    "tol": 0.01
+  }
+}

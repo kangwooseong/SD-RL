@@ -1,0 +1,227 @@
+{
+  "gate1": {
+    "n": 600,
+    "acc_s": 0.615,
+    "acc_l": 0.685,
+    "acc_gap": 0.07000000000000006,
+    "acc_gap_ci": [
+      0.03166666666666673,
+      0.10833333333333339
+    ],
+    "time_s": 4.92862815847892,
+    "time_l": 50.01461056902578,
+    "time_ratio_l_over_s": 10.147775194398385,
+    "no_answer_s": 0.008333333333333333,
+    "no_answer_l": 0.0033333333333333335,
+    "format_fail_s": 0.01,
+    "format_fail_l": 0.7833333333333333,
+    "interim_stop": false,
+    "verdict": "fail",
+    "note": "pass: gap >= 0.08, interval above 0, L at least 3x slower, L unanswered <= 0.05. interim_stop: gap below 0.03, drop the task."
+  },
+  "main": {
+    "rows": [
+      {
+        "method": "l_only",
+        "n": 600,
+        "acc": 0.685,
+        "time": 50.01461056902578,
+        "no_answer": 0.0033333333333333335,
+        "l_tokens": 457.85,
+        "keeps_accuracy": true
+      },
+      {
+        "method": "s_only",
+        "n": 600,
+        "acc": 0.615,
+        "time": 4.92862815847892,
+        "no_answer": 0.008333333333333333,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 10.147775194398385,
+        "speedup_ci": [
+          8.930493696901816,
+          11.314622458692625
+        ],
+        "acc_minus_l": -0.07000000000000006,
+        "acc_minus_l_ci": [
+          -0.10833333333333339,
+          -0.03166666666666673
+        ],
+        "keeps_accuracy": false
+      },
+      {
+        "method": "x3b_only",
+        "n": 600,
+        "acc": 0.425,
+        "time": 4.86436462222909,
+        "no_answer": 0.2,
+        "l_tokens": 0.0,
+        "speedup_vs_l": 10.28183831871276,
+        "speedup_ci": [
+          9.418333346557962,
+          11.120491510752847
+        ],
+        "acc_minus_l": -0.26000000000000006,
+        "acc_minus_l_ci": [
+          -0.30333333333333334,
+          -0.21500000000000002
+        ],
+        "keeps_accuracy": false
+      }
+    ],
+    "fastest_within_tol": null,
+    "tol": 0.01
+  },
+  "by_dataset": {
+    "mathvista": {
+      "gate1": {
+        "n": 300,
+        "acc_s": 0.6733333333333333,
+        "acc_l": 0.7366666666666667,
+        "acc_gap": 0.06333333333333335,
+        "acc_gap_ci": [
+          0.009916666666666681,
+          0.11674999999999958
+        ],
+        "time_s": 4.721985931087596,
+        "time_l": 35.032100690628866,
+        "time_ratio_l_over_s": 7.418933728707673,
+        "no_answer_s": 0.013333333333333334,
+        "no_answer_l": 0.0,
+        "format_fail_s": 0.013333333333333334,
+        "format_fail_l": 0.66,
+        "interim_stop": false,
+        "verdict": "fail",
+        "note": "pass: gap >= 0.08, interval above 0, L at least 3x slower, L unanswered <= 0.05. interim_stop: gap below 0.03, drop the task."
+      },
+      "main": {
+        "rows": [
+          {
+            "method": "l_only",
+            "n": 300,
+            "acc": 0.7366666666666667,
+            "time": 35.032100690628866,
+            "no_answer": 0.0,
+            "l_tokens": 322.0933333333333,
+            "keeps_accuracy": true
+          },
+          {
+            "method": "s_only",
+            "n": 300,
+            "acc": 0.6733333333333333,
+            "time": 4.721985931087596,
+            "no_answer": 0.013333333333333334,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 7.418933728707673,
+            "speedup_ci": [
+              5.973630877015499,
+              9.151107618644739
+            ],
+            "acc_minus_l": -0.06333333333333335,
+            "acc_minus_l_ci": [
+              -0.11675000000000002,
+              -0.00991666666666713
+            ],
+            "keeps_accuracy": false
+          },
+          {
+            "method": "x3b_only",
+            "n": 300,
+            "acc": 0.44666666666666666,
+            "time": 3.8740214244485833,
+            "no_answer": 0.19666666666666666,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 9.042825749373657,
+            "speedup_ci": [
+              7.8290896791334985,
+              10.403382942956494
+            ],
+            "acc_minus_l": -0.29000000000000004,
+            "acc_minus_l_ci": [
+              -0.35,
+              -0.22666666666666668
+            ],
+            "keeps_accuracy": false
+          }
+        ],
+        "fastest_within_tol": null,
+        "tol": 0.01
+      }
+    },
+    "mmmu": {
+      "gate1": {
+        "n": 300,
+        "acc_s": 0.5566666666666666,
+        "acc_l": 0.6333333333333333,
+        "acc_gap": 0.07666666666666666,
+        "acc_gap_ci": [
+          0.013333333333333308,
+          0.1366666666666666
+        ],
+        "time_s": 5.135270385870244,
+        "time_l": 64.99712044742269,
+        "time_ratio_l_over_s": 12.657000617973887,
+        "no_answer_s": 0.0033333333333333335,
+        "no_answer_l": 0.006666666666666667,
+        "format_fail_s": 0.006666666666666667,
+        "format_fail_l": 0.9066666666666666,
+        "interim_stop": false,
+        "verdict": "fail",
+        "note": "pass: gap >= 0.08, interval above 0, L at least 3x slower, L unanswered <= 0.05. interim_stop: gap below 0.03, drop the task."
+      },
+      "main": {
+        "rows": [
+          {
+            "method": "l_only",
+            "n": 300,
+            "acc": 0.6333333333333333,
+            "time": 64.99712044742269,
+            "no_answer": 0.006666666666666667,
+            "l_tokens": 593.6066666666667,
+            "keeps_accuracy": true
+          },
+          {
+            "method": "s_only",
+            "n": 300,
+            "acc": 0.5566666666666666,
+            "time": 5.135270385870244,
+            "no_answer": 0.0033333333333333335,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 12.657000617973887,
+            "speedup_ci": [
+              11.749376189052748,
+              13.617266154236782
+            ],
+            "acc_minus_l": -0.07666666666666666,
+            "acc_minus_l_ci": [
+              -0.1366666666666666,
+              -0.013333333333333308
+            ],
+            "keeps_accuracy": false
+          },
+          {
+            "method": "x3b_only",
+            "n": 300,
+            "acc": 0.4033333333333333,
+            "time": 5.854707820009596,
+            "no_answer": 0.20333333333333334,
+            "l_tokens": 0.0,
+            "speedup_vs_l": 11.101684737414644,
+            "speedup_ci": [
+              10.090551895224545,
+              12.20459652144491
+            ],
+            "acc_minus_l": -0.22999999999999998,
+            "acc_minus_l_ci": [
+              -0.2966666666666667,
+              -0.16666666666666663
+            ],
+            "keeps_accuracy": false
+          }
+        ],
+        "fastest_within_tol": null,
+        "tol": 0.01
+      }
+    }
+  }
+}
